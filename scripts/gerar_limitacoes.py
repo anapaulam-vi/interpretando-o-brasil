@@ -14,6 +14,12 @@ RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "dados"
 SAIDA = DADOS / "limitacoes.csv"
 
+# texto acrescentado no começo da limitação dos exemplos que vieram de outra classe do PDF (coluna "origem"
+# de exemplos.csv). 05/12/2026: exemplos de Soja entram como Lavoura Temporária, com esta nota.
+POR_ORIGEM = {
+    "Soja": "Para identificar o tipo de cultivo é necessário usar mais de duas imagens por ano.",
+}
+
 GERAL = {
     "Formação Florestal": "O limite com a Formação Savânica é gradual (dossel mais aberto). Em florestas estacionais, a "
     "queda das folhas no período seco reduz o NDVI e pode lembrar savana. Florestas secundárias jovens, degradadas ou "
@@ -37,6 +43,25 @@ GERAL = {
     "limites com o mangue e com a água variam com a maré.",
     "Restinga Herbácea": "Quando a cobertura é esparsa, confunde-se com Formação Campestre e com Praia, Duna e Areal. "
     "Depende do contexto costeiro (cordões arenosos).",
+    "Savana Alagada": "Classe beta na Coleção 11. Separa-se da Formação Savânica pelo regime de inundação, pouco "
+    "visível sob as copas, e do Campo Alagado pela presença de árvores. Comparar as imagens de cheia e de seca.",
+    "Restinga Arbórea": "Pode ser confundida com Formação Florestal e com Mangue. A separação depende do contexto "
+    "(cordões arenosos costeiros) mais do que da resposta espectral.",
+    "Formação Herbáceo Arbustiva": "Os limites com Formação Savânica e Formação Campestre são graduais. No período seco "
+    "a vegetação perde folhas e se aproxima da resposta de pastagem ou solo exposto.",
+    "Marisma": "Classe beta na Coleção 11. Confunde-se com Campo Alagado e Área Pantanosa e com Restinga Herbácea. Os "
+    "limites com a água variam com a maré; usar o contexto estuarino ou lagunar.",
+    "Algodão": "Classe beta na Coleção 11. Difícil de separar das outras lavouras temporárias (soja, milho) em poucas "
+    "imagens. A identificação depende do calendário agrícola na série de NDVI.",
+    "Café": "Pode ser confundido com Citrus, outras lavouras perenes, Silvicultura jovem e Formação Savânica. As linhas de "
+    "plantio geralmente só aparecem em imagens de alta resolução.",
+    "Citrus": "Pode ser confundido com Café, outras lavouras perenes e Silvicultura jovem. As linhas de plantio "
+    "geralmente só aparecem em imagens de alta resolução.",
+    "Dendê": "Plantios adultos têm dossel fechado e podem ser confundidos com Formação Florestal e Silvicultura. O "
+    "padrão regular das linhas de plantio ajuda na separação em imagens de alta resolução.",
+    "Parque Eólico": "Classe beta na Coleção 11. As torres são pequenas demais para a resolução de 10–30 m; o que aparece "
+    "são as estradas de acesso e as bases. A área entre as torres mantém a cobertura original (vegetação, pastagem ou "
+    "lavoura). Usar imagens de alta resolução.",
     "Pastagem": "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura "
     "Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo "
     "exposto, podem parecer Outras Áreas não Vegetadas.",
@@ -79,7 +104,8 @@ def ler(arq):
 def main():
     classes = {c["classe"] for c in ler(DADOS / "classes.csv")}
     antigo = {(l["pagina"], l["ordem"]): l.get("equipe", "") for l in ler(SAIDA)}
-    linhas = [[e["pagina"], e["ordem"], e["bioma"], e["classe"], GERAL.get(e["classe"], ""),
+    linhas = [[e["pagina"], e["ordem"], e["bioma"], e["classe"],
+               " ".join(x for x in (POR_ORIGEM.get(e.get("origem", ""), ""), GERAL.get(e["classe"], "")) if x),
                antigo.get((e["pagina"], e["ordem"]), "")]
               for e in ler(DADOS / "exemplos.csv") if e["classe"] in classes]
     with SAIDA.open("w", newline="", encoding="utf-8-sig") as f:

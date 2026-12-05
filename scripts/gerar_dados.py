@@ -77,19 +77,11 @@ def main():
     arq_leg = DADOS / "legenda_mapbiomas.txt"
     legenda = ler_legenda(arq_leg) if arq_leg.exists() else {}
     # descrição oficial da legenda em inglês (scripts/ler_legenda_en.py --csv); "" no bioma = todos os biomas
-    leg_en = {(l["classe_legenda"], l["bioma"]): l["descricao"] for l in ler("legenda_mapbiomas_en.csv")}
+    norm = lambda s: re.sub(r"\s*\(beta\)", "", s).strip().lower()
+    leg_en = {(norm(l["classe_legenda"]), l["bioma"]): l["descricao"] for l in ler("legenda_mapbiomas_en.csv")}
     en = {l["pt"]: l["en"] for l in ler("traducao_en.csv") if l.get("pt") and l.get("en")}
     entradas = {}
     n_of = n_en = 0
-
-    # numeração do PDF corrigido (páginas retiradas mudam a numeração); gerado por corrigir_pdf.py
-    arq_pag = DADOS / "paginas_pdf.json"
-    mapa_pag = json.loads(arq_pag.read_text(encoding="utf-8")) if arq_pag.exists() else {}
-
-    def pag(v):
-        if not str(v).isdigit():
-            return None
-        return mapa_pag.get(str(v), int(v)) if mapa_pag else int(v)
 
     correcoes = {}
     for c in ler("correcoes.csv"):
@@ -99,24 +91,32 @@ def main():
         linha.update(correcoes.get(linha.get("pagina", ""), {}))
         return linha
 
+    def oficial(classe, bioma):
+        """Descrição oficial da legenda (e registra a versão oficial em inglês na tradução)."""
+        nonlocal n_of, n_en
+        if not leg_classe[classe]:
+            return None
+        of = descricao_oficial(legenda, leg_classe[classe], bioma)
+        if of:
+            of = re.sub(r"([a-zà-ú])\.([A-ZÁÉÍÓÚ])", r". ", of)  # "país.Em" -> "país. Em"
+            n_of += 1
+            lc = norm(leg_classe[classe])
+            of_en = leg_en.get((lc, bioma)) or leg_en.get((lc, ""))
+            if of_en:
+                en[of] = of_en  # a descrição oficial em inglês substitui a tradução da planilha
+                n_en += 1
+        return of
+
     for d in map(corrige, ler("descricoes.csv")):
         if d["classe"] not in id_classe:
             print(f"AVISO: classe '{d['classe']}' não está em classes.csv")
             continue
         k = f'{id_classe[d["classe"]]}|{d["bioma"]}'
-        of = descricao_oficial(legenda, leg_classe[d["classe"]], d["bioma"]) if leg_classe[d["classe"]] else None
-        if of:
-            of = re.sub(r"([a-zà-ú])\.([A-ZÁÉÍÓÚ])", r"\1. \2", of)  # "país.Em" -> "país. Em"
-            n_of += 1
-            lc = leg_classe[d["classe"]]
-            of_en = leg_en.get((lc, d["bioma"])) or leg_en.get((lc, ""))
-            if of_en:
-                en[of] = of_en  # a descrição oficial em inglês substitui a tradução da planilha
-                n_en += 1
+        of = oficial(d["classe"], d["bioma"])
         entradas[k] = {
             "descricao": of or d.get("descricao", ""), "fonte": "legenda" if of else "chave",
             "observacoes": d.get("observacoes", ""),
-            "pagina": pag(d.get("pagina", "")), "exemplos": [],
+            "pagina": None, "exemplos": [],
         }
 
     # limitação de interpretação da classe, por exemplo (scripts/gerar_limitacoes.py + coluna "equipe")
@@ -129,8 +129,11 @@ def main():
         if e["classe"] not in id_classe:
             continue
         k = f'{id_classe[e["classe"]]}|{e["bioma"]}'
-        ent = entradas.setdefault(k, {"descricao": "", "fonte": "chave", "observacoes": "", "pagina": None,
-                                      "exemplos": []})
+        if k not in entradas:  # ficha só com exemplo (sem página de descrição nos slides)
+            of = oficial(e["classe"], e["bioma"])
+            entradas[k] = {"descricao": of or "", "fonte": "legenda" if of else "chave", "observacoes": "",
+                           "pagina": None, "exemplos": []}
+        ent = entradas[k]
         lat, lon = coords(e.get("coords", ""))
         imgs = [{"src": e[q], "rotulo": r} for q, r in QUADROS if e.get(q)]
         n_img += len(imgs)
@@ -139,9 +142,25 @@ def main():
             "falsa_cor": e.get("falsa_cor", ""), "tonalidade": e.get("tonalidade", ""),
             "textura": e.get("textura", ""), "observacoes": e.get("observacoes", ""),
             "limitacao": limit.get((e.get("pagina", ""), e.get("ordem", "")), {}),
-            "pagina": pag(e.get("pagina", "")),
+            "pagina": None,
             "imagens": imgs, "grafico": e.get("grafico", ""), "mapa": e.get("mapa", ""),
         })
+
+    # páginas do PDF gerado por scripts/gerar_pdf.py: 1 capa, 2 apresentação, depois, para cada bioma, uma página de
+    # abertura e, para cada ficha (na ordem das classes), a página da descrição seguida de uma página por exemplo
+    n = 3
+    pag_bioma = {}
+    for b in biomas:
+        pag_bioma[b["id"]] = n
+        n += 1
+        for c in classes:
+            ent = entradas.get(f'{id_classe[c["classe"]]}|{b["id"]}')
+            if ent:
+                ent["pagina"] = n
+                n += 1
+                for ex in ent["exemplos"]:
+                    ex["pagina"] = n
+                    n += 1
 
     grupos = []
     for c in classes:
@@ -152,7 +171,7 @@ def main():
         "apresentacao": apres.read_text(encoding="utf-8").strip() if apres.exists() else "",
         "pdf": PDF if (RAIZ / PDF).exists() else "",
         "legenda": LEGENDA,
-        "biomas": [{"id": b["id"], "nome": b["bioma"], "cor": b["cor"]} for b in biomas],
+        "biomas": [{"id": b["id"], "nome": b["bioma"], "cor": b["cor"], "pagina": pag_bioma[b["id"]]} for b in biomas],
         "grupos": grupos,
         "classes": [{"id": id_classe[c["classe"]], "nome": c.get("nome") or c["classe"], "grupo": c["grupo"],
                      "cor": c["cor"], "codigo": c.get("codigo", "")} for c in classes],

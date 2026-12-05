@@ -17,11 +17,12 @@ A revisão do PDF em relação às Coleções 10 e 11 fica na pasta local `revis
 
 ## Correções automáticas (site e PDF)
 
-- `scripts/correcoes_automaticas.py` gera `dados/correcoes.csv`, com a padronização de tonalidade e textura, a falsa-cor da p. 57 e as observações revisadas.
+- `scripts/correcoes_automaticas.py` gera `dados/correcoes.csv`, com a padronização de tonalidade, textura e falsa-cor, as observações revisadas e a limpeza automática dos textos novos (rótulo "Observações:" repetido, observação digitada no campo da textura, digitação, decimal com vírgula).
 - `scripts/gerar_dados.py` aplica essas correções e as descrições oficiais da legenda no site.
 - **Português / inglês:** o botão PT | EN do site troca a interface e o conteúdo. As descrições das classes em inglês são as oficiais da legenda Coleção 11 (`dados/legenda_mapbiomas_en.csv`, extraídas por `scripts/ler_legenda_en.py --csv` do PDF da planilha "Descrição Detalhada", aba EN). Os demais textos (observações, limitações, apresentação, tonalidade, textura) vêm de `dados/traducao_en.csv` (colunas `pt;en`, editável no Excel). O que faltar na planilha aparece em português. Os rótulos gravados dentro das imagens e o PDF continuam em português.
+- **Soja:** os exemplos de Soja dos slides entram como Lavoura Temporária, e a limitação desses exemplos diz que, para identificar o tipo de cultivo, é necessário usar mais de duas imagens por ano (`POR_ORIGEM` em `scripts/gerar_limitacoes.py`).
 - `scripts/gerar_limitacoes.py` preenche com um texto-base por classe o campo "Limitação de interpretação da classe" de cada exemplo (`dados/limitacoes.csv`). A coluna `equipe` dessa planilha é o complemento da equipe e nunca é sobrescrita.
-- `scripts/corrigir_pdf.py "<PDF original>" Interpretando_o_Brasil.pdf` aplica as mesmas correções no PDF: nomes das classes, descrições oficiais, campos e observações. O texto novo sai em Montserrat (`scripts/fontes`, licença OFL), e as imagens não são tocadas. O PDF publicado no site é essa versão corrigida. O original fica fora do repositório.
+- `scripts/gerar_pdf.py` gera o PDF do site (`Interpretando_o_Brasil.pdf`) a partir dos mesmos dados do site (`dados/chave.js`), e não a partir do PDF exportado dos slides. O PDF tem capa, apresentação, como citar, sumário, uma abertura por bioma, a descrição de cada ficha e uma página por exemplo (imagens, série temporal, mapa, atributos, observações e limitação). A numeração é a mesma usada nos links "ver no PDF" do site. É impresso pelo Microsoft Edge em modo headless (rode no PowerShell ou no prompt do Windows).
 
 O que depende da equipe está na lista de pendências (pasta local `revisao/`, não publicada).
 
@@ -29,7 +30,7 @@ O que depende da equipe está na lista de pendências (pasta local `revisao/`, n
 
 ```
 index.html, assets/          site (HTML/CSS/JS estático, sem build)
-Interpretando_o_Brasil.pdf   PDF original (download e links "ver no PDF")
+Interpretando_o_Brasil.pdf   PDF gerado dos dados do site (download e links "ver no PDF")
 dados/biomas.csv             biomas
 dados/classes.csv            classes: grupo, cor e código da legenda MapBiomas
 dados/descricoes.csv         bioma x classe: descrição e observações
@@ -44,14 +45,17 @@ scripts/gerar_dados.py       CSVs -> dados/chave.js
 
 ## Atualizar o conteúdo
 
-**A partir de uma nova versão do PDF** (precisa de `pip install pymupdf pillow`):
+**A partir de uma nova versão dos slides:** no Google Slides, Arquivo → Fazer download → PDF. Depois (precisa de `pip install pymupdf pillow`):
 
 ```
 python scripts/importar_pdf.py "caminho/Interpretando o brasil.pdf"
+python scripts/correcoes_automaticas.py
+python scripts/gerar_limitacoes.py
 python scripts/gerar_dados.py
+python scripts/gerar_pdf.py
 ```
 
-Copie também o PDF novo para `Interpretando_o_Brasil.pdf`. O importador avisa sobre páginas sem imagem e classes que ele não conhece. Uma classe nova precisa ser acrescentada no dicionário `CLASSES` do script, com grupo, cor e código.
+O PDF exportado dos slides NÃO vai para o site: o `gerar_pdf.py` gera o PDF a partir dos dados do site. O importador avisa sobre páginas sem imagem e classes que ele não conhece. Uma classe nova precisa ser acrescentada no dicionário `CLASSES` do script, com grupo, cor e código (outros nomes da mesma classe vão em `SINONIMOS`).
 
 **Correções pontuais de texto:** edite `dados/descricoes.csv` ou `dados/exemplos.csv` no Excel (separador `;`) e rode `python scripts/gerar_dados.py`. Atenção: uma nova importação do PDF sobrescreve esses CSVs. O ideal é corrigir também no PDF.
 

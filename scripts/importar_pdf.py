@@ -45,29 +45,40 @@ BIOMAS = [  # id, nome, cor, como aparece no PDF (sem acento/espaço)
 # A ordem aqui é a ordem no site. Cores e códigos: legenda MapBiomas Coleção 11.
 CLASSES = {
     "Formação Florestal": ("Floresta", "#1f8d49", "3", "Formação Florestal", "Formação Florestal"),
-    "Formação Savânica": ("Floresta", "#7dc975", "4", "Formação Savânica", "Formação Savânica"),
     "Floresta Alagável": ("Floresta", "#007785", "6", "Floresta Alagável", "Floresta Alagável"),
+    "Formação Savânica": ("Floresta", "#7dc975", "4", "Formação Savânica", "Formação Savânica"),
+    "Savana Alagada": ("Floresta", "#228c70", "7", "Savana Alagada", "Savana Alagada"),
     "Mangue": ("Floresta", "#04381d", "5", "Mangue", "Mangue"),
+    "Restinga Arbórea": ("Floresta", "#02d659", "49", "Restinga Arbórea", "Restinga Arbórea"),
     "Formação Campestre": ("Vegetação Herbácea e Arbustiva", "#d6bc74", "12", "Formação Campestre", "Formação Campestre"),
+    "Formação Herbáceo Arbustiva": ("Vegetação Herbácea e Arbustiva", "#86b074", "77", "Formação Herbáceo Arbustiva", "Formação Herbáceo Arbustiva"),
     "Campo Alagado e Área Pantanosa": ("Vegetação Herbácea e Arbustiva", "#519799", "11", "Campo Alagado e Área Pantanosa", "Campo Alagado e Área Pantanosa"),
-    "Afloramento Rochoso": ("Vegetação Herbácea e Arbustiva", "#ffaa5f", "29", "Afloramento Rochoso", "Afloramento Rochoso"),
+    "Marisma": ("Vegetação Herbácea e Arbustiva", "#81dbbf", "84", "Marisma", "Marisma"),
+    "Restinga Herbácea": ("Vegetação Herbácea e Arbustiva", "#ffaa5f", "50", "Restinga Herbácea ou Arbustiva", "Restinga Herbácea"),
     "Apicum": ("Vegetação Herbácea e Arbustiva", "#fc8114", "32", "Apicum", "Apicum"),
-    "Restinga Herbácea": ("Vegetação Herbácea e Arbustiva", "#ad5100", "50", "Restinga Herbácea ou Arbustiva", "Restinga Herbácea"),
+    "Afloramento Rochoso": ("Vegetação Herbácea e Arbustiva", "#ad5100", "29", "Afloramento Rochoso", "Afloramento Rochoso"),
     "Pastagem": ("Agropecuária", "#edde8e", "15", "Pastagem", "Pastagem"),
     "Cultivo Temporário": ("Agropecuária", "#c27ba0", "19", "Lavoura Temporária", "Outras Lavouras Temporárias"),
-    "Soja": ("Agropecuária", "#f5b3c8", "39", "Soja", "Soja"),
-    "Arroz": ("Agropecuária", "#c71585", "40", "Arroz", "Arroz"),
     "Cana-de-açúcar": ("Agropecuária", "#db7093", "20", "Cana", "Cana"),
+    "Arroz": ("Agropecuária", "#c71585", "40", "Arroz", "Arroz"),
+    "Algodão": ("Agropecuária", "#ff69b4", "62", "Algodão", "Algodão"),
     "Cultivo Perene": ("Agropecuária", "#d082de", "36", "Lavoura Perene", "Outras Lavouras Perenes"),
+    "Café": ("Agropecuária", "#d68fe2", "46", "Café", "Café"),
+    "Citrus": ("Agropecuária", "#9932cc", "47", "Citrus", "Citrus"),
+    "Dendê": ("Agropecuária", "#9065d0", "35", "Dendê", "Dendê"),
     "Silvicultura": ("Agropecuária", "#7a5900", "9", "Silvicultura", "Silvicultura"),
     "Praia, Duna e Areial": ("Área não Vegetada", "#ffa07a", "23", "Praia, Duna e Areal", "Praia, Duna e Areal"),
     "Área Urbana": ("Área não Vegetada", "#d4271e", "24", "Área Urbanizada", "Área Urbanizada"),
     "Mineração": ("Área não Vegetada", "#9c0027", "30", "Mineração", "Mineração"),
     "Usina Fotovoltaica": ("Área não Vegetada", "#757272", "75", "Usina Fotovoltaica", "Usina Fotovoltaica"),
+    "Parque Eólico": ("Área não Vegetada", "#403d3e", "91", "Parque Eólico", "Parque eólico"),
     "Outras áreas não vegetadas": ("Área não Vegetada", "#db4d4f", "25", "Outras Áreas não Vegetadas", "Outras Áreas não Vegetadas"),
     "Rio, Lago e Oceano": ("Corpo d'Água", "#2532e4", "33", "Rio, Lago e Oceano", "Rio, Lago e Oceano"),
     "Aquicultura": ("Corpo d'Água", "#091077", "31", "Aquicultura", "Aquicultura"),
 }
+# outros nomes usados nos slides -> nome em CLASSES (05/12/2026: os slides passaram a usar os nomes da legenda)
+SINONIMOS = {"Lavoura Temporária": "Cultivo Temporário", "Lavoura Temporário": "Cultivo Temporário",
+             "Lavoura Perene": "Cultivo Perene"}
 
 # Recortes da página de exemplo (em pontos; página 720 x 405)
 QUADROS = [
@@ -173,6 +184,7 @@ def main(pdf):
     doc = fitz.open(pdf)
     por_lado = {b[3]: b[0] for b in BIOMAS}
     nome_classe = {sem_acento(k).lower(): k for k in CLASSES}
+    nome_classe.update({sem_acento(k).lower(): v for k, v in SINONIMOS.items()})
 
     descricoes, exemplos, avisos = {}, [], []
     cont = {}
@@ -200,6 +212,8 @@ def main(pdf):
 
         if "Descrição" in corpo and "Coords" not in corpo:
             c = campos(corpo, ROTULOS_DESC)
+            if (bioma, classe) in descricoes:
+                avisos.append(f"p{n}: segunda página de descrição de {bioma} / {classe} (a da p{descricoes[(bioma, classe)]['pagina']} é substituída)")
             descricoes[(bioma, classe)] = {
                 "bioma": bioma, "classe": classe,
                 "descricao": c["Descrição"], "observacoes": c["Observações"], "pagina": n,
@@ -214,6 +228,7 @@ def main(pdf):
                 "bioma": bioma, "classe": classe, "ordem": cont[k], "pagina": n,
                 "coords": c["Coords"], "falsa_cor": c["Falsa-Cor"], "tonalidade": c["Tonalidade"],
                 "textura": c["Textura"], "observacoes": c["Observações"],
+                "origem": next((k for k in JUNTAR if JUNTAR[k] == juntar), "") if juntar else "",
             }
             comp = [b for b in p.get_image_info(xrefs=True) if (b["width"], b["height"]) == COMPOSTA]
             if comp:
@@ -249,7 +264,7 @@ def main(pdf):
     escrever("descricoes.csv", ["bioma", "classe", "descricao", "observacoes", "pagina"],
              sorted(descricoes.values(), key=lambda d: (ordem_b[d["bioma"]], ordem_c[d["classe"]])))
     col_ex = ["bioma", "classe", "ordem", "pagina", "coords", "falsa_cor", "tonalidade", "textura",
-              "observacoes"] + [q[0] for q in QUADROS] + ["grafico", "mapa"]
+              "observacoes"] + [q[0] for q in QUADROS] + ["grafico", "mapa", "origem"]
     escrever("exemplos.csv", col_ex,
              sorted(exemplos, key=lambda e: (ordem_b[e["bioma"]], ordem_c[e["classe"]], e["ordem"])))
 
