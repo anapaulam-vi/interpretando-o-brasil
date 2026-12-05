@@ -162,17 +162,16 @@ def main():
                     ex["pagina"] = n
                     n += 1
 
-    # observações e limitações: reunidas na ficha (ao lado da descrição), sem repetição. Cada item diz a que
-    # exemplos se refere ("ex": [] = a ficha toda, ou vale para todos os exemplos).
+    # observações e limitação de cada exemplo (o site mostra as do exemplo aberto, ao lado da descrição): a
+    # observação da ficha + a do exemplo, sem repetir textos iguais; limitação = equipe + nota + texto-base.
     for ent in entradas.values():
-        exs = ent["exemplos"]
-        obs = [(None, ent["observacoes"])] + [(i + 1, x["observacoes"]) for i, x in enumerate(exs)]
-        lim = [(i + 1, x["limitacao"].get(c, "")) for c in ("equipe", "nota", "geral") for i, x in enumerate(exs)]
-        ent["observacoes"] = agrupar(obs, len(exs))
-        ent["limitacao"] = agrupar(lim, len(exs))
-        ent["limitacao_auto"] = not any(x["limitacao"].get("equipe") for x in exs)
-        for x in exs:
-            del x["observacoes"], x["limitacao"]
+        obs_ficha = ent["observacoes"]
+        ent["observacoes"] = [i["texto"] for i in agrupar([(None, obs_ficha)], 0)]
+        for x in ent["exemplos"]:
+            lim = x["limitacao"]
+            x["observacoes"] = [i["texto"] for i in agrupar([(None, obs_ficha), (1, x["observacoes"])], 1)]
+            x["limitacao"] = [i["texto"] for i in agrupar([(1, lim.get(c, "")) for c in ("equipe", "nota", "geral")], 1)]
+            x["limitacao_auto"] = not lim.get("equipe")
 
     grupos = []
     for c in classes:

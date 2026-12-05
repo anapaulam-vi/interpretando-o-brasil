@@ -237,7 +237,7 @@
     const nEx = f ? f.exemplos.length : 0;
     const qtd = nEx > 1 ? `<span class="qtd">${t("nEx", nEx)}</span>` : "";
     const texto = f
-      ? `<p>${esc(tc(f.descricao || (f.observacoes[0] || {}).texto) || t("descNI"))}</p>`
+      ? `<p>${esc(tc(f.descricao || f.observacoes[0]) || t("descNI"))}</p>`
       : `<p class="nao-ocorre">${t("semFichaBioma")}</p>`;
     const topo = porClasse ? `${swatch(b.cor, "ponto")}${esc(tc(c.nome))}` : `${swatch(c.cor)}${esc(tc(c.grupo))}`;
     const tag = f ? "button" : "div";
@@ -322,17 +322,19 @@
   const pdfLink = (pag, txt) => D.pdf && pag
     ? `<a class="link-pdf" href="${esc(D.pdf)}#page=${pag}" target="_blank" rel="noopener">${txt || "p. " + pag}</a>` : "";
 
-  // observações / limitações reunidas na ficha: [{ex: [nºs dos exemplos] ou [] = toda a ficha, texto}]
-  const htmlItens = (lista) => lista.map((it) =>
-    `<p>${it.ex.length ? `<strong class="ref-ex">${t("exRef", it.ex)}</strong> ` : ""}${esc(tc(it.texto))}</p>`).join("");
+  // observações e limitação do exemplo aberto (mudam com a aba do exemplo), ao lado da descrição
+  const htmlItens = (lista) => lista.map((s) => `<p>${esc(tc(s))}</p>`).join("");
 
-  function htmlNotas(f) {
+  function htmlNotas(f, ex) {
+    const x = f.exemplos[ex];
+    const obs = x ? x.observacoes : f.observacoes, lim = x ? x.limitacao : [];
     let h = "";
-    if (f.observacoes.length) h += `<h4>${t("obs")}</h4><div class="itens">${htmlItens(f.observacoes)}</div>`;
-    if (f.limitacao.length) {
-      h += `<h4 class="lim">${t("lim")}</h4><div class="itens limitacao">${htmlItens(f.limitacao)}`
-        + (f.limitacao_auto ? `<p class="fonte-desc aviso">${t("autoLim")}</p>` : "") + `</div>`;
+    if (obs.length) h += `<h4>${t("obs")}</h4><div class="itens">${htmlItens(obs)}</div>`;
+    if (lim.length) {
+      h += `<h4 class="lim">${t("lim")}</h4><div class="itens limitacao">${htmlItens(lim)}`
+        + (x.limitacao_auto ? `<p class="fonte-desc aviso">${t("autoLim")}</p>` : "") + `</div>`;
     }
+    if (h && f.exemplos.length > 1) h = `<p class="ref-ex">${t("exemplo", ex + 1)}</p>` + h;
     return h ? `<div>${h}</div>` : "";
   }
 
@@ -383,7 +385,7 @@
       : `<p class="fonte-desc aviso">${esc(t("semLeg", leg()))}</p>`;
     let h = `<section class="det-desc">
       <div><h4>${t("desc")}</h4><p>${f.descricao ? esc(tc(f.descricao)) : `<span class="pendente">${t("naoInfF")}</span>`}</p>${fonte}</div>
-      ${htmlNotas(f)}
+      ${htmlNotas(f, ex)}
     </section>`;
     if (f.exemplos.length > 1) {
       h += `<div class="abas" role="tablist">` + f.exemplos.map((_, i) =>

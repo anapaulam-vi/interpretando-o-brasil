@@ -105,11 +105,10 @@ a { color: #2f8f6f; }
 .quadros .vazio { width: 100%; aspect-ratio: 1; border-radius: 1mm; background: #eef1ee; color: #5b6560;
   display: flex; align-items: center; justify-content: center; font-size: 8pt; }
 .extras { display: grid; grid-template-columns: 1fr 52mm; gap: 3mm; margin-top: 2.5mm; }
-.extras img { width: 100%; height: 50mm; object-fit: contain; object-position: left center; display: block;
+.extras img { width: 100%; height: 38mm; object-fit: contain; object-position: left center; display: block;
   border: 0.3mm solid #dde2de; border-radius: 1mm; background: #fff; }
 .extras .mapa img { object-position: center; }
-.atrib { margin-top: 3mm; }
-.atrib dl { grid-template-columns: auto 1fr auto 1fr !important; gap: 1mm 5mm !important; }
+.atrib { display: grid; grid-template-columns: 68mm 1fr; gap: 6mm; margin-top: 3mm; }
 .atrib dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 1mm 3mm; font-size: 8.8pt; }
 .atrib dt { font-weight: 600; color: #5b6560; }
 .atrib dd { margin: 0; }
@@ -141,28 +140,15 @@ def pagina(n, corpo, classe="", rodape=True):
     return f'<section class="pag {classe}" id="p{n}">{corpo}{rod}</section>'
 
 
-def ref_ex(ex):
-    if not ex:
-        return ""
-    txt = f"Exemplos {', '.join(map(str, ex[:-1]))} e {ex[-1]}:" if len(ex) > 1 else f"Exemplo {ex[0]}:"
-    return f'<strong class="ref">{txt}</strong> '
-
-
-def observacoes(f):
-    """Observações reunidas da ficha (iguais às do site)."""
-    if not f["observacoes"]:
-        return ""
-    return "<h3>Observações</h3>" + "".join(f'<p>{ref_ex(i["ex"])}{e(i["texto"])}</p>' for i in f["observacoes"])
-
-
-def limitacao(f):
-    """Limitação reunida da ficha (igual à do site)."""
+def notas_exemplo(x):
+    """Observações e limitação do exemplo (iguais às do site)."""
     h = ""
-    if f["limitacao"]:
-        h += ('<div class="lim"><h3>Limitação de interpretação da classe</h3>'
-              + "".join(f'<p>{ref_ex(i["ex"])}{e(i["texto"])}</p>' for i in f["limitacao"])
+    if x["observacoes"]:
+        h += "<h4>Observações</h4>" + "".join(f"<p>{e(s)}</p>" for s in x["observacoes"])
+    if x["limitacao"]:
+        h += ('<div class="lim"><h4>Limitação de interpretação da classe</h4>' + "".join(f"<p>{e(s)}</p>" for s in x["limitacao"])
               + ('<p class="aviso">Preenchido automaticamente; a equipe vai revisar e complementar.</p>'
-                 if f.get("limitacao_auto") else "") + "</div>")
+                 if x.get("limitacao_auto") else "") + "</div>")
     return h
 
 
@@ -247,10 +233,8 @@ def montar(D):
               <div class="desc"><div>
                 <h3>Descrição</h3><p>{e(f["descricao"]) or '<span class="pend">não informada</span>'}</p>
                 <p class="fonte">{fonte}</p>
-                {limitacao(f)}
               </div><div>
-                {observacoes(f)}
-                <h3 style="margin-top:4mm">Exemplos</h3><div class="exs">{exs or '<span class="pend">nenhum</span>'}</div>
+                <h3>Exemplos</h3><div class="exs">{exs or '<span class="pend">nenhum</span>'}</div>
               </div></div>'''))
 
             for i, x in enumerate(f["exemplos"]):
@@ -278,6 +262,7 @@ def montar(D):
                   <div class="atrib">
                     <dl><dt>Coordenadas</dt><dd>{coord}</dd><dt>Falsa-cor</dt><dd>{val(x["falsa_cor"])}</dd>
                       <dt>Tonalidade</dt><dd>{val(x["tonalidade"])}</dd><dt>Textura</dt><dd>{val(x["textura"])}</dd></dl>
+                    <div>{notas_exemplo(x)}</div>
                   </div>'''))
     return paginas
 
