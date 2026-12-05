@@ -114,7 +114,7 @@ def main():
     linhas = [[e["pagina"], e["ordem"], e["bioma"], e["classe"],
                POR_ORIGEM.get(e.get("origem", ""), ""), GERAL_BIOMA.get((e["classe"], e["bioma"])) or GERAL.get(e.get("origem", "")) or GERAL.get(e["classe"], ""),
                antigo.get((e["pagina"], e["ordem"]), "")]
-              for e in ler(DADOS / "exemplos.csv") if e["classe"] in classes]
+              for e in ler(DADOS / "exemplos.csv") + ler(DADOS / "exemplos_pastagem.csv") if e["classe"] in classes]
     with SAIDA.open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f, delimiter=";")
         w.writerow(["pagina", "ordem", "bioma", "classe", "nota", "geral", "equipe"])

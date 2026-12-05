@@ -52,6 +52,8 @@ scripts/gerar_dados.py       CSVs -> dados/chave.js
 
 **Textos (planilha da equipe):** tonalidade, textura, observações e limitação de cada exemplo, em português e inglês, ficam na planilha Google [Interpretando o Brasil – textos do site](https://docs.google.com/spreadsheets/d/13tTp_KTONkgidRgE7Pg4CIIrBlPud5PFzTrWXREPZC4/edit), uma linha por exemplo. O que está nela vale mais que os slides e as correções automáticas. Para publicar, baixe a planilha como CSV (Arquivo → Fazer download → .csv) em `dados/textos_equipe.csv` e rode `gerar_dados.py` e `gerar_pdf.py`. O `gerar_dados.py` avisa sobre linhas sem exemplo correspondente e sobre textos editados sem tradução. Exemplos novos vindos dos slides precisam ganhar uma linha na planilha.
 
+**Pastagem cultivada:** as fichas de Pastagem recebem também os exemplos de pastagem cultivada da apresentação "Interpretando o brasil: pastagem" (Google Slides). Baixe o PDF e rode `python scripts/importar_pastagem.py "caminho/Interpretando o brasil_ pastagem.pdf"`, depois os passos de sempre (a partir de `correcoes_automaticas.py`). Saem `dados/exemplos_pastagem.csv` e `img/pastagem_cultivada/`. Ficam de fora repetidos, pontos fora do bioma da aba e as páginas em `PULAR`.
+
 **A partir de uma nova versão dos slides:** no Google Slides, Arquivo → Fazer download → PDF. Depois (precisa de `pip install pymupdf pillow`):
 
 ```

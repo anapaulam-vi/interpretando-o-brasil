@@ -314,3 +314,75 @@
 293;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 293;observacoes;"É um cultivo de arroz. Padrão de pequenos talhões; a coloração indica umidade (vermelho + azul) e há dutos de irrigação, características do plantio de arroz. O NDVI varia de 0,2 a 1 em alguns meses e volta a 0,2, indicando cultivo e colheita.";revisão do texto da observação
 295;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
+pastagem-25;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-25;observacoes;Pastagem cultivada até 2021 e agricultura no final da série.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
+pastagem-25;textura;Lisa e Heterogênea;concordância da textura
+pastagem-25;tonalidade;Clara;tonalidade no feminino
+pastagem-26;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-26;textura;Lisa e Heterogênea;concordância da textura
+pastagem-26;tonalidade;Clara;tonalidade no feminino
+pastagem-27;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-27;observacoes;Região com manejo da pastagem cultivada.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
+pastagem-27;textura;Lisa e Heterogênea;concordância da textura
+pastagem-27;tonalidade;Clara;tonalidade no feminino
+pastagem-28;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-28;textura;Lisa e Homogênea;concordância da textura
+pastagem-28;tonalidade;Clara;tonalidade no feminino
+pastagem-43;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-43;observacoes;NDVI alto (0,9) e baixa variação por sazonalidade.;revisão do texto da observação
+pastagem-43;textura;Lisa e Heterogênea;concordância da textura
+pastagem-43;tonalidade;Clara;tonalidade no feminino
+pastagem-44;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-44;observacoes;NDVI alto (0,9) e baixa variação por sazonalidade.;revisão do texto da observação
+pastagem-44;textura;Lisa e Heterogênea;concordância da textura
+pastagem-44;tonalidade;Clara;tonalidade no feminino
+pastagem-45;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-45;observacoes;Área de pastagem natural até 2009 e depois mantendo em pastagem cultivada.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
+pastagem-45;textura;Lisa e Heterogênea;concordância da textura
+pastagem-45;tonalidade;Clara;tonalidade no feminino
+pastagem-64;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-64;observacoes;Pastagem plantada dentro da matriz campestre.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
+pastagem-64;textura;Lisa e Heterogênea;concordância da textura
+pastagem-64;tonalidade;Clara;tonalidade no feminino
+pastagem-65;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-65;observacoes;NDVI alto (0,9) e baixa variação por sazonalidade.;revisão do texto da observação
+pastagem-65;textura;Lisa e Heterogênea;concordância da textura
+pastagem-65;tonalidade;Clara;tonalidade no feminino
+pastagem-66;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-66;observacoes;NDVI alto (0,9) e baixa variação por sazonalidade.;revisão do texto da observação
+pastagem-66;textura;Lisa e Heterogênea;concordância da textura
+pastagem-66;tonalidade;Clara;tonalidade no feminino
+pastagem-68;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-68;textura;Lisa e Homogênea;concordância da textura
+pastagem-68;tonalidade;Clara;tonalidade no feminino
+pastagem-69;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-69;observacoes;NDVI alto (0,9) e baixa variação por sazonalidade.;revisão do texto da observação
+pastagem-69;textura;Lisa e Homogênea;concordância da textura
+pastagem-69;tonalidade;Escura;tonalidade no feminino
+pastagem-76;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-76;observacoes;Pastagem plantada.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
+pastagem-76;textura;Rugosa e Heterogênea;concordância da textura
+pastagem-76;tonalidade;Clara;tonalidade no feminino
+pastagem-77;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-77;observacoes;Região de pastagem cultivada na região de Santa Catarina.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
+pastagem-77;textura;Rugosa e Heterogênea;concordância da textura
+pastagem-77;tonalidade;Clara;tonalidade no feminino
+pastagem-78;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
+pastagem-78;observacoes;NDVI alto (0,9) e baixa variação por sazonalidade.;revisão do texto da observação
+pastagem-78;textura;Rugosa e Heterogênea;concordância da textura
+pastagem-78;tonalidade;Escura;tonalidade no feminino
+pastagem-82;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
+pastagem-82;observacoes;NDVI alto (0,9) e baixa variação por sazonalidade.;revisão do texto da observação
+pastagem-82;textura;Rugosa e Heterogênea;concordância da textura
+pastagem-82;tonalidade;Escura;tonalidade no feminino
+pastagem-86;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-86;textura;Rugosa e Heterogênea;concordância da textura
+pastagem-86;tonalidade;Clara;tonalidade no feminino
+pastagem-87;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
+pastagem-87;observacoes;Gramínea nativa foi removida e plantada a exótica.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
+pastagem-87;textura;Rugosa e Heterogênea;concordância da textura
+pastagem-87;tonalidade;Escura;tonalidade no feminino
+pastagem-9;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";falsa-cor com a textura repetida
+pastagem-9;observacoes;NDVI entre (0,6 e 0,7) e baixa variação por sazonalidade.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
+pastagem-9;textura;Lisa e Heterogênea;concordância da textura
+pastagem-9;tonalidade;Clara;tonalidade no feminino

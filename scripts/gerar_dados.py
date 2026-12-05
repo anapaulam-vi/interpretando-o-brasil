@@ -125,7 +125,8 @@ def main():
     limit = {(l["pagina"], l["ordem"]): {c: l[c] for c in ("equipe", "nota", "geral") if l.get(c)}
              for l in ler("limitacoes.csv")}
 
-    exemplos = sorted(map(corrige, ler("exemplos.csv")), key=lambda e: int(e.get("ordem") or 0))
+    # + exemplos de pastagem cultivada da apresentação de pastagem (scripts/importar_pastagem.py), depois dos da chave
+    exemplos = sorted(map(corrige, ler("exemplos.csv") + ler("exemplos_pastagem.csv")), key=lambda e: int(e.get("ordem") or 0))
     n_img = 0
     for e in exemplos:
         if e["classe"] not in id_classe:
@@ -271,8 +272,9 @@ def aplicar_planilha(entradas, biomas, classes, id_classe, en):
             antigo_en = [en.get(s, "") for s in antigo]
             if len(ingl) == len(novo):
                 for pt, tr in zip(novo, ingl):
-                    if pt not in antigo and tr in antigo_en:
-                        sem_en.append(pt[:60])  # texto mudou e a tradução ficou a antiga
+                    if pt not in antigo and tr in antigo_en:  # texto mudou e a tradução ficou a antiga
+                        if pt not in en:
+                            sem_en.append(pt[:60])
                     elif tr:
                         en[pt] = tr
             elif novo != antigo:

@@ -90,7 +90,8 @@ def ler(nome):
 TEXTURA = re.compile(r"^\s*(rugos[ao]|lis[ao])\s+e\s+(heterog[êe]ne[ao]|homog[êe]ne[ao])\b[\s.,;:-]*(.*)$", re.I | re.S)
 # erros de digitação nas observações novas dos slides (05/12/2026)
 DIGITACAO = [(" esposta entre", " Resposta entre"), ("aguá", "água"), ("entre os hanks", "entre os tanques"),
-             ("colheita.Tonalidade", "colheita. Tonalidade"), ("do ndvi", "do NDVI")]
+             ("colheita.Tonalidade", "colheita. Tonalidade"), ("do ndvi", "do NDVI"),
+             ("plantada a exotica", "plantada a exótica"), ("Pastagem Plantada", "Pastagem plantada")]
 
 
 def _chave(s):
@@ -138,6 +139,8 @@ def separa_textura(t):
 def textura(t):
     if not t:
         return t
+    if " e " not in t and len(t.split()) == 2:  # "Rugosa heterogênea" -> "Rugosa e heterogênea"
+        t = " e ".join(t.split())
     partes = [p.strip().lower() for p in t.split(" e ")]
     if len(partes) != 2:
         return t
@@ -149,7 +152,8 @@ def textura(t):
 
 def main():
     linhas = []
-    for e in ler("exemplos.csv"):
+    extra = DADOS / "exemplos_pastagem.csv"  # pastagem cultivada (scripts/importar_pastagem.py)
+    for e in ler("exemplos.csv") + (ler("exemplos_pastagem.csv") if extra.exists() else []):
         p = e["pagina"]
         ton = TONALIDADE.get(e["tonalidade"].strip().lower(), e["tonalidade"])
         if ton != e["tonalidade"]:
@@ -200,7 +204,7 @@ def main():
     with (DADOS / "correcoes.csv").open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f, delimiter=";")
         w.writerow(["pagina", "campo", "para", "motivo"])
-        w.writerows(sorted(linhas, key=lambda l: (int(l[0]), l[1])))
+        w.writerows(sorted(linhas, key=lambda l: (int(l[0]) if str(l[0]).isdigit() else 10 ** 6, str(l[0]), l[1])))
     print(f"dados/correcoes.csv: {len(linhas)} correções")
 
 
