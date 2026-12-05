@@ -21,20 +21,19 @@
       fichaAnt: "Ficha anterior", fichaProx: "Próxima ficha", anterior: "Anterior (←)", proxima: "Próxima (→)",
       fechar: "Fechar", fecharEsc: "Fechar (Esc)", imgAnt: "Imagem anterior", imgProx: "Próxima imagem",
       comoLer: "Como ler cada ficha", baixarPdf: "Baixar o PDF completo",
+      autores: "Autores", autoresNomes: "Ana Paula Matos e Silva, Amanda Rosa Falcão, Ana Paula Carlos Assunção, Poliana Vieira e Guilherme Vaz",
       comoCitar: "Como citar", copiarCitacao: "copiar citação", citacaoCopiada: "citação copiada",
       lista: `<li><strong>Imagens:</strong> composições Landsat e Sentinel-2 nos períodos seco (jul–ago) e chuvoso (jan–fev), e imagem de alta resolução do Google Earth.</li>
         <li><strong>Falsa-cor (R-G-B):</strong> Landsat B5-B6-B4 (infravermelho próximo, SWIR 1, vermelho), em que a vegetação aparece em tons de vermelho; Sentinel-2 B11-B8-B4 (SWIR 1, infravermelho próximo, vermelho), em que a vegetação aparece verde.</li>
         <li><strong>Série temporal:</strong> NDVI do Sentinel-2 e precipitação acumulada mensal no ponto.</li>
         <li><strong>Tonalidade e textura:</strong> padrões de interpretação visual do alvo.</li>
         <li><strong>Classes e descrições:</strong> nomes, códigos, cores e descrições por bioma seguem a <a href="${LEGPDF}" target="_blank" rel="noopener">legenda MapBiomas Coleção 11</a>.</li>`,
-      rodape: 'Chave de interpretação elaborada com especialistas em interpretação visual no âmbito do projeto <a href="https://mapbiomas.org" target="_blank" rel="noopener">MapBiomas</a>.',
       semImg: "imagens em elaboração", semFicha: "sem ficha", nEx: (n) => `${n} exemplos`,
       descNI: "Descrição não informada.", semFichaBioma: "Sem ficha para este bioma",
       nClasses: (n) => `${n} classes com ficha de interpretação`, nadaFiltro: "Nenhuma classe encontrada com esses filtros.",
       biomasComFicha: "biomas com ficha", nada: "Nada encontrado.", codigoMB: "código MapBiomas", codigo: "código",
       fichaEm: (n, tot, l) => `Ficha em ${n} de ${tot} biomas: ${l}`,
       semFichaSel: "Esta classe não tem ficha nos biomas selecionados.", todos: "Todos",
-      autoLim: "Preenchido automaticamente; a equipe vai revisar e complementar.",
       lim: "Limitação de interpretação da classe:", ampliar: "Ampliar",
       semQuadros: "Imagens de satélite deste exemplo ainda em elaboração.",
       serieCap: "Série temporal Sentinel-2 — NDVI e precipitação acumulada mensal", serieAlt: "Série temporal de NDVI",
@@ -54,20 +53,19 @@
       fichaAnt: "Previous sheet", fichaProx: "Next sheet", anterior: "Previous (←)", proxima: "Next (→)",
       fechar: "Close", fecharEsc: "Close (Esc)", imgAnt: "Previous image", imgProx: "Next image",
       comoLer: "How to read each sheet", baixarPdf: "Download the full PDF (in Portuguese)",
+      autores: "Authors", autoresNomes: "Ana Paula Matos e Silva, Amanda Rosa Falcão, Ana Paula Carlos Assunção, Poliana Vieira and Guilherme Vaz",
       comoCitar: "How to cite", copiarCitacao: "copy citation", citacaoCopiada: "citation copied",
       lista: `<li><strong>Images:</strong> Landsat and Sentinel-2 composites for the dry (Jul–Aug) and rainy (Jan–Feb) seasons, and a high-resolution Google Earth image.</li>
         <li><strong>False color (R-G-B):</strong> Landsat B5-B6-B4 (near infrared, SWIR 1, red), where vegetation appears in shades of red; Sentinel-2 B11-B8-B4 (SWIR 1, near infrared, red), where vegetation appears green.</li>
         <li><strong>Time series:</strong> Sentinel-2 NDVI and monthly accumulated precipitation at the point.</li>
         <li><strong>Tone and texture:</strong> visual interpretation patterns of the target.</li>
         <li><strong>Classes and descriptions:</strong> names, codes, colors and descriptions by biome follow the <a href="${LEGPDF}" target="_blank" rel="noopener">MapBiomas Collection 11 legend</a>.</li>`,
-      rodape: 'Interpretation criteria developed with specialists in visual interpretation within the <a href="https://mapbiomas.org" target="_blank" rel="noopener">MapBiomas</a> project.',
       semImg: "images in preparation", semFicha: "no sheet", nEx: (n) => `${n} examples`,
       descNI: "Description not provided.", semFichaBioma: "No sheet for this biome",
       nClasses: (n) => `${n} classes with an interpretation sheet`, nadaFiltro: "No class found with these filters.",
       biomasComFicha: "biomes with a sheet", nada: "Nothing found.", codigoMB: "MapBiomas code", codigo: "code",
       fichaEm: (n, tot, l) => `Sheet in ${n} of ${tot} biomes: ${l}`,
       semFichaSel: "This class has no sheet in the selected biomes.", todos: "All",
-      autoLim: "Filled in automatically; the team will review and complete it.",
       lim: "Class interpretation limitations:", ampliar: "Enlarge",
       semQuadros: "Satellite images for this example are still in preparation.",
       serieCap: "Sentinel-2 time series — NDVI and monthly accumulated precipitation", serieAlt: "NDVI time series",
@@ -85,8 +83,9 @@
   // Para mudar a autoria ou o ano da citação, edite aqui.
   const CITACAO = {
     ano: 2026,
-    pt: (url, data) => `LABORATÓRIO DE SENSORIAMENTO REMOTO E GEOPROCESSAMENTO – LAPIG/UFG. <strong>Interpretando o Brasil</strong>: chave de interpretação visual para imagens de satélite. Goiânia: LAPIG/UFG, ${CITACAO.ano}. Disponível em: ${url}. Acesso em: ${data}.`,
-    en: (url, data) => `Remote Sensing and GIS Lab (LAPIG/UFG). (${CITACAO.ano}). <em>Interpreting Brazil: visual interpretation criteria for satellite images</em>. Federal University of Goiás. Retrieved ${data}, from ${url}`,
+    autores: "SILVA, Ana Paula Matos e; FALCÃO, Amanda Rosa; ASSUNÇÃO, Ana Paula Carlos; VIEIRA, Poliana; VAZ, Guilherme.",
+    pt: (url, data) => `${CITACAO.autores} <strong>Interpretando o Brasil</strong>: chave de interpretação visual para imagens de satélite. Goiânia: Laboratório de Sensoriamento Remoto e Geoprocessamento – LAPIG/UFG, ${CITACAO.ano}. Disponível em: ${url}. Acesso em: ${data}.`,
+    en: (url, data) => `Silva, A. P. M., Falcão, A. R., Assunção, A. P. C., Vieira, P., &amp; Vaz, G. (${CITACAO.ano}). <em>Interpreting Brazil: visual interpretation criteria for satellite images</em>. Remote Sensing and GIS Lab (LAPIG), Federal University of Goiás. Retrieved ${data}, from ${url}`,
   };
   const MESES_ABNT = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
   function htmlCitacao() {
@@ -332,7 +331,7 @@
     if (obs.length) h += `<h4>${t("obs")}</h4><div class="itens">${htmlItens(obs)}</div>`;
     if (lim.length) {
       h += `<h4 class="lim">${t("lim")}</h4><div class="itens limitacao">${htmlItens(lim)}`
-        + (x.limitacao_auto ? `<p class="fonte-desc aviso">${t("autoLim")}</p>` : "") + `</div>`;
+        + `</div>`;
     }
     if (h && f.exemplos.length > 1) h = `<p class="ref-ex">${t("exemplo", ex + 1)}</p>` + h;
     return h ? `<div>${h}</div>` : "";

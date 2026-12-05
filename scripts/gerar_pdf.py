@@ -21,7 +21,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "Interpretando_o_Brasil.pdf"
 TEMP = RAIZ / "_pdf.html"
-SITE = "https://anapaulam-vi.github.io/interpretando-o-brasil/"
+SITE = "https://lapig-ufg.github.io/interpretando-o-brasil/"
 EDGE = [Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),
         Path(r"C:\Program Files\Microsoft\Edge\Application\msedge.exe")]
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
@@ -52,6 +52,7 @@ a { color: #2f8f6f; }
 .capa .sub { font-size: 16pt; margin: 0 0 10mm; color: #2f8f6f; font-weight: 600; }
 .capa .faixa { display: flex; gap: 0; width: 120mm; height: 3mm; margin: 0 auto 10mm; border-radius: 2mm; overflow: hidden; }
 .capa .faixa span { flex: 1; }
+.capa .autores { font-size: 12pt; font-weight: 600; margin: 0 0 7mm; color: #1b1f1d; }
 .capa .info { font-size: 10.5pt; color: #5b6560; line-height: 1.6; }
 .capa .lab { font-weight: 600; color: #1b1f1d; }
 /* apresentação */
@@ -174,8 +175,7 @@ def lim_exemplo(x):
     if not x["limitacao"]:
         return ""
     return ('<div class="lim"><h4>Limitação de interpretação da classe</h4>' + "".join(f"<p>{e(s)}</p>" for s in x["limitacao"])
-            + ('<p class="aviso">Preenchido automaticamente; a equipe vai revisar e complementar.</p>'
-               if x.get("limitacao_auto") else "") + "</div>")
+            + "</div>")
 
 
 def montar(D):
@@ -190,6 +190,7 @@ def montar(D):
       <h1>Interpretando o Brasil</h1>
       <p class="sub">Chave de Interpretação Visual para Imagens de Satélite</p>
       <div class="faixa">{faixa}</div>
+      <div class="autores">Ana Paula Matos e Silva, Amanda Rosa Falcão, Ana Paula Carlos Assunção, Poliana Vieira e Guilherme Vaz</div>
       <div class="info"><div class="lab">LABORATÓRIO DE SENSORIAMENTO REMOTO E GEOPROCESSAMENTO – LAPIG/UFG</div>
       Classes de cobertura e uso da terra da legenda MapBiomas Coleção 11 nos seis biomas brasileiros<br>
       Goiânia, {date.today().year} · versão de {hoje()}<br><a href="{SITE}">{SITE}</a></div>''', "capa", False))
@@ -199,8 +200,8 @@ def montar(D):
     sumario = "".join(
         f'<tr><td><span class="bola" style="background:{b["cor"]}"></span><a href="#p{b["pagina"]}">{e(b["nome"])}</a>'
         f'</td><td class="n">{n_fichas[b["id"]]} fichas · p. {b["pagina"]}</td></tr>' for b in biomas)
-    citacao = (f'LABORATÓRIO DE SENSORIAMENTO REMOTO E GEOPROCESSAMENTO – LAPIG/UFG. <strong>Interpretando o '
-               f'Brasil</strong>: chave de interpretação visual para imagens de satélite. Goiânia: LAPIG/UFG, '
+    citacao = (f'SILVA, Ana Paula Matos e; FALCÃO, Amanda Rosa; ASSUNÇÃO, Ana Paula Carlos; VIEIRA, Poliana; VAZ, Guilherme. <strong>Interpretando o Brasil</strong>: chave de interpretação visual para imagens de '
+               f'satélite. Goiânia: Laboratório de Sensoriamento Remoto e Geoprocessamento – LAPIG/UFG, '
                f'{date.today().year}. Disponível em: {SITE}.')
     paginas.append(pagina(2, f'''
       <div class="apres"><div>

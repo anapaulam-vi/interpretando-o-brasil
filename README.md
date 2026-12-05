@@ -9,6 +9,10 @@ Há dois modos de navegação:
 
 Clicar num card abre a ficha completa. Ela traz a descrição, as observações, os exemplos (cada um com 5 imagens que podem ser ampliadas, a série temporal, o mapa de localização e as coordenadas com link para o Google Maps) e o link para a página correspondente do PDF. O endereço da página guarda o filtro e a ficha aberta, então dá para compartilhar o link de uma ficha específica.
 
+## Autores
+
+Ana Paula Matos e Silva, Amanda Rosa Falcão, Ana Paula Carlos Assunção, Poliana Vieira e Guilherme Vaz – Laboratório de Sensoriamento Remoto e Geoprocessamento (LAPIG/UFG). Site: https://lapig-ufg.github.io/interpretando-o-brasil/. Como citar: `CITATION.cff` (e o botão "Como citar" do site).
+
 ## Legenda
 
 O site segue a **legenda MapBiomas Coleção 11**: nomes, códigos, cores e descrições por bioma. A descrição exibida em cada ficha é a oficial (`dados/legenda_mapbiomas.txt`, extraída do PDF da legenda). O texto do PDF da chave só aparece quando a legenda não tem descrição para aquela classe e bioma, e nesse caso a ficha mostra um aviso. Para trocar de coleção, substitua `dados/legenda_mapbiomas.txt` e ajuste os nomes, cores e códigos em `dados/classes.csv` (e no dicionário `CLASSES` de `scripts/importar_pdf.py`).

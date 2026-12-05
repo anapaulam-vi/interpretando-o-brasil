@@ -216,3 +216,5 @@ figcaption { font-size: .76rem; font-weight: 600; color: var(--muted); margin-bo
 .marca span { min-width: 0; }
 .fonte-desc { margin: 6px 0 0 !important; font-size: .76rem !important; color: var(--muted); }
 .fonte-desc.aviso { color: #b45309; }
+
+.sobre .autores { font-size: .9rem; margin: 0 0 10px; }
