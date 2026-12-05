@@ -723,8 +723,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Lisa e Heterogênea",
      "observacoes": [
-      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea.",
-      "NDVI entre (0,6 e 0,7) e baixa variação por sazonalidade."
+      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -764,8 +763,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Lisa e Heterogênea",
      "observacoes": [
-      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea.",
-      "Pastagem cultivada até 2021 e agricultura no final da série."
+      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -805,8 +803,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Lisa e Heterogênea",
      "observacoes": [
-      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea.",
-      "Pastagem cultivada a partir de 2004."
+      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -846,8 +843,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Lisa e Heterogênea",
      "observacoes": [
-      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea.",
-      "Região com manejo da pastagem cultivada."
+      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -887,8 +883,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Lisa e Homogênea",
      "observacoes": [
-      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea.",
-      "Pastagem cultivada em uma região de meandro que era uma pastagem natural."
+      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -2149,8 +2144,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Lisa e Heterogênea",
      "observacoes": [
-      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea.",
-      "Pastagem plantada dentro da matriz campestre."
+      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -2190,8 +2184,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Lisa e Heterogênea",
      "observacoes": [
-      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea.",
-      "NDVI alto (0,9) e baixa variação por sazonalidade."
+      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -2231,8 +2224,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Lisa e Heterogênea",
      "observacoes": [
-      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea.",
-      "NDVI alto (0,9) e baixa variação por sazonalidade."
+      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -2272,8 +2264,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Lisa e Homogênea",
      "observacoes": [
-      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea.",
-      "Pastagem degradada que também é considerada uma pastagem."
+      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -2313,8 +2304,7 @@ window.CHAVE = {
      "tonalidade": "Escura",
      "textura": "Lisa e Homogênea",
      "observacoes": [
-      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea.",
-      "NDVI alto (0,9) e baixa variação por sazonalidade."
+      "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -3582,8 +3572,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Lisa e Heterogênea",
      "observacoes": [
-      "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo.",
-      "NDVI alto (0,9) e baixa variação por sazonalidade."
+      "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -3623,8 +3612,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Lisa e Heterogênea",
      "observacoes": [
-      "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo.",
-      "NDVI alto (0,9) e baixa variação por sazonalidade."
+      "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -3664,8 +3652,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Lisa e Heterogênea",
      "observacoes": [
-      "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo.",
-      "Área de pastagem natural até 2009 e depois mantendo em pastagem cultivada."
+      "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -5001,8 +4988,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Rugosa e Heterogênea",
      "observacoes": [
-      "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo.",
-      "Pastagem plantada."
+      "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -5042,8 +5028,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Rugosa e Heterogênea",
      "observacoes": [
-      "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo.",
-      "Região de pastagem cultivada na região de Santa Catarina."
+      "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -5083,8 +5068,7 @@ window.CHAVE = {
      "tonalidade": "Escura",
      "textura": "Rugosa e Heterogênea",
      "observacoes": [
-      "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo.",
-      "NDVI alto (0,9) e baixa variação por sazonalidade."
+      "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -6263,8 +6247,7 @@ window.CHAVE = {
      "tonalidade": "Escura",
      "textura": "Rugosa e Heterogênea",
      "observacoes": [
-      "Delimitação que indica que houve desmatamento da vegetação nativa. Manchas características de áreas que sofrem alagamento, típicas do bioma Pantanal. Solo exposto em regiões de alagamento em que a gramínea exótica não sobrevive. Bebedouros para gado. NDVI médio, típico de gramínea.",
-      "NDVI alto (0,9) e baixa variação por sazonalidade."
+      "Delimitação que indica que houve desmatamento da vegetação nativa. Manchas características de áreas que sofrem alagamento, típicas do bioma Pantanal. Solo exposto em regiões de alagamento em que a gramínea exótica não sobrevive. Bebedouros para gado. NDVI médio, típico de gramínea."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -6304,8 +6287,7 @@ window.CHAVE = {
      "tonalidade": "Clara",
      "textura": "Rugosa e Heterogênea",
      "observacoes": [
-      "Delimitação que indica que houve desmatamento da vegetação nativa. Manchas características de áreas que sofrem alagamento, típicas do bioma Pantanal. Solo exposto em regiões de alagamento em que a gramínea exótica não sobrevive. Bebedouros para gado. NDVI médio, típico de gramínea.",
-      "A gramínea nativa foi toda removida, permanecendo os arbustos."
+      "Delimitação que indica que houve desmatamento da vegetação nativa. Manchas características de áreas que sofrem alagamento, típicas do bioma Pantanal. Solo exposto em regiões de alagamento em que a gramínea exótica não sobrevive. Bebedouros para gado. NDVI médio, típico de gramínea."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -6345,8 +6327,7 @@ window.CHAVE = {
      "tonalidade": "Escura",
      "textura": "Rugosa e Heterogênea",
      "observacoes": [
-      "Delimitação que indica que houve desmatamento da vegetação nativa. Manchas características de áreas que sofrem alagamento, típicas do bioma Pantanal. Solo exposto em regiões de alagamento em que a gramínea exótica não sobrevive. Bebedouros para gado. NDVI médio, típico de gramínea.",
-      "Gramínea nativa foi removida e plantada a exótica."
+      "Delimitação que indica que houve desmatamento da vegetação nativa. Manchas características de áreas que sofrem alagamento, típicas do bioma Pantanal. Solo exposto em regiões de alagamento em que a gramínea exótica não sobrevive. Bebedouros para gado. NDVI médio, típico de gramínea."
      ],
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
@@ -7120,7 +7101,7 @@ window.CHAVE = {
    "observacoes": [
     "Formato regular, homogênea e os picos podem variar de acordo com os cultivos que forem feitos, variando de 0,2 a 0,8 nos valores de NDVI."
    ],
-   "pagina": 157,
+   "pagina": 158,
    "exemplos": [
     {
      "lat": -29.982,
@@ -7135,7 +7116,7 @@ window.CHAVE = {
      "limitacao": [
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 157,
+     "pagina": 158,
      "imagens": [
       {
        "src": "img/pampa/cultivo_temporario/ex1_landsat_seco.jpg",
@@ -7175,7 +7156,7 @@ window.CHAVE = {
      "limitacao": [
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 158,
+     "pagina": 159,
      "imagens": [
       {
        "src": "img/pampa/cultivo_temporario/ex2_landsat_seco.jpg",
@@ -7217,7 +7198,7 @@ window.CHAVE = {
       "Para identificar o tipo de cultivo é necessário usar mais de duas imagens por ano.",
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 159,
+     "pagina": 160,
      "imagens": [
       {
        "src": "img/pampa/cultivo_temporario/ex3_landsat_seco.jpg",
@@ -7258,7 +7239,7 @@ window.CHAVE = {
      "limitacao": [
       "O arroz irrigado por inundação pode parecer água ou Campo Alagado no início do ciclo. O arroz de sequeiro é difícil de separar das outras lavouras temporárias sem informação de campo."
      ],
-     "pagina": 160,
+     "pagina": 161,
      "imagens": [
       {
        "src": "img/pampa/cultivo_temporario/ex4_landsat_seco.jpg",
@@ -7293,7 +7274,7 @@ window.CHAVE = {
    "observacoes": [
     "Cultivo maior que o de 1 ano, sem reforma de talhão frequente, plantio seguindo linhas e padronizado."
    ],
-   "pagina": 161,
+   "pagina": 162,
    "exemplos": [
     {
      "lat": -29.928513,
@@ -7308,7 +7289,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundida com Silvicultura e com Formação Savânica ou Florestal (pomares adultos, café sombreado, dendê), e com Pastagem nas fases iniciais. As linhas de plantio geralmente só aparecem em imagens de alta resolução."
      ],
-     "pagina": 161,
+     "pagina": 162,
      "imagens": [
       {
        "src": "img/pampa/cultivo_perene/ex1_landsat_seco.jpg",
@@ -7343,7 +7324,7 @@ window.CHAVE = {
    "observacoes": [
     "Delimitação com textura lisa (para este nível de detalhe da imagem) e homogênea; ver a diferença em relação à formação florestal ao lado. NDVI baixo com aumento para acima de 0,8, indicando o cultivo de espécie arbórea. Esse formato de silvicultura em meio a formações florestais é comum no bioma Mata Atlântica."
    ],
-   "pagina": 162,
+   "pagina": 163,
    "exemplos": [
     {
      "lat": -30.175486,
@@ -7358,7 +7339,7 @@ window.CHAVE = {
      "limitacao": [
       "Plantios jovens ou recém-cortados parecem pastagem ou solo exposto. Plantios adultos parecem floresta. Usar o formato dos talhões, os carreadores e a série histórica (corte e rebrota)."
      ],
-     "pagina": 162,
+     "pagina": 163,
      "imagens": [
       {
        "src": "img/pampa/silvicultura/ex1_landsat_seco.jpg",
@@ -7393,7 +7374,7 @@ window.CHAVE = {
    "observacoes": [
     "Resposta entre tons de violeta e branco nas imagens falsa cor. Geralmente localizadas próximas a costa litorânea e recursos hídricos."
    ],
-   "pagina": 163,
+   "pagina": 164,
    "exemplos": [
     {
      "lat": -30.37574,
@@ -7408,7 +7389,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Outras Áreas não Vegetadas, Apicum e Restinga Herbácea esparsa. O areal (Pampa) pode lembrar o solo exposto de lavouras."
      ],
-     "pagina": 163,
+     "pagina": 164,
      "imagens": [
       {
        "src": "img/pampa/praia_duna_e_areial/ex1_landsat_seco.jpg",
@@ -7443,7 +7424,7 @@ window.CHAVE = {
    "observacoes": [
     "Heterogeneidade e rugosidade alta com resposta baixa ao NDVI. Forma geralmente irregular e próxima de estradas bem definidas com manchas de tamanhos variados."
    ],
-   "pagina": 164,
+   "pagina": 165,
    "exemplos": [
     {
      "lat": -31.7722,
@@ -7458,7 +7439,7 @@ window.CHAVE = {
      "limitacao": [
       "Bairros muito arborizados, loteamentos não ocupados e pequenos núcleos rurais são difíceis de delimitar. Telhados e solo exposto podem ser confundidos com Mineração ou Outras Áreas não Vegetadas."
      ],
-     "pagina": 164,
+     "pagina": 165,
      "imagens": [
       {
        "src": "img/pampa/area_urbana/ex1_landsat_seco.jpg",
@@ -7493,7 +7474,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente serão encontradas áreas de mineração de grande porte com áreas muito grandes abertas."
    ],
-   "pagina": 165,
+   "pagina": 166,
    "exemplos": [
     {
      "lat": -31.586689,
@@ -7508,7 +7489,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Outras Áreas não Vegetadas, solo exposto e áreas urbanas em expansão. Pela legenda, a mineração subterrânea ou subaquática não é detectável."
      ],
-     "pagina": 165,
+     "pagina": 166,
      "imagens": [
       {
        "src": "img/pampa/mineracao/ex1_landsat_seco.jpg",
@@ -7543,7 +7524,7 @@ window.CHAVE = {
    "observacoes": [
     "É possível observar linhas com largura variando (entre pontos sem e com turbinas eólicas) o que torna possível observar em composição falsa cor. O sombreamento causado pela turbina também torna possível identificar o padrão."
    ],
-   "pagina": 166,
+   "pagina": 167,
    "exemplos": [
     {
      "lat": -29.942209,
@@ -7558,7 +7539,7 @@ window.CHAVE = {
      "limitacao": [
       "Classe beta na Coleção 11. As torres são pequenas demais para a resolução de 10–30 m; o que aparece são as estradas de acesso e as bases. A área entre as torres mantém a cobertura original (vegetação, pastagem ou lavoura). Usar imagens de alta resolução."
      ],
-     "pagina": 166,
+     "pagina": 167,
      "imagens": [
       {
        "src": "img/pampa/parque_eolico/ex1_landsat_seco.jpg",
@@ -7593,7 +7574,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente são áreas de caráter antrópico que podem responder de forma semelhante a solo exposto de forma homogênea, porém pode ser facilmente confundida com afloramento rochoso, areia, praia ou duna."
    ],
-   "pagina": 167,
+   "pagina": 168,
    "exemplos": [
     {
      "lat": -30.220108,
@@ -7608,7 +7589,7 @@ window.CHAVE = {
      "limitacao": [
       "É uma classe residual: reúne superfícies não vegetadas que não se encaixam nas demais. Por isso, confunde-se com Mineração, Área Urbanizada, Praia, Duna e Areal, Afloramento Rochoso e lavouras em solo exposto."
      ],
-     "pagina": 167,
+     "pagina": 168,
      "imagens": [
       {
        "src": "img/pampa/outras_areas_nao_vegetadas/ex1_landsat_seco.jpg",
@@ -7643,7 +7624,7 @@ window.CHAVE = {
    "observacoes": [
     "Valores de NDVI podem chegar abaixo de 0."
    ],
-   "pagina": 168,
+   "pagina": 169,
    "exemplos": [
     {
      "lat": -29.7683,
@@ -7658,7 +7639,7 @@ window.CHAVE = {
      "limitacao": [
       "A lâmina d'água varia entre seca e cheia. Rios estreitos (< 30 m) e lagos pequenos podem não aparecer. Água turva ou coberta por plantas aquáticas pode parecer solo ou vegetação."
      ],
-     "pagina": 168,
+     "pagina": 169,
      "imagens": [
       {
        "src": "img/pampa/rio_lago_e_oceano/ex1_landsat_seco.jpg",
@@ -7693,7 +7674,7 @@ window.CHAVE = {
    "observacoes": [
     "Presença de delimitação dos tanques com NDVI mais próximo de zero. Pode haver alguma interferência de vegetação entre os tanques."
    ],
-   "pagina": 169,
+   "pagina": 170,
    "exemplos": [
     {
      "lat": -29.993878,
@@ -7708,7 +7689,7 @@ window.CHAVE = {
      "limitacao": [
       "Tanques escavados parecem pequenos reservatórios e açudes (Rio, Lago e Oceano) e salinas. Tanques pequenos ficam abaixo da resolução de 30 m. O formato retangular e o agrupamento dos tanques ajudam."
      ],
-     "pagina": 169,
+     "pagina": 170,
      "imagens": [
       {
        "src": "img/pampa/aquicultura/ex1_landsat_seco.jpg",
@@ -7781,6 +7762,52 @@ window.CHAVE = {
      ],
      "grafico": "img/cerrado/parque_eolico/ex1_grafico.jpg",
      "mapa": "img/cerrado/parque_eolico/ex1_mapa.jpg",
+     "limitacao_auto": true
+    }
+   ]
+  },
+  "pastagem|pampa": {
+   "descricao": "Áreas de pastagem plantadas, diretamente relacionadas à atividade agropecuária. As áreas de pastagem natural, por sua vez, são predominantemente caracterizadas como formações campestres ou campo alagado, podendo ser submetidas ou não a práticas de pastejo. Podem ocorrer áreas desmatadas recentemente, sem ainda ter iniciado a atividade agropecuária. Pode conter também áreas em estágios iniciais de regeneração. Pequenas áreas agrícolas podem estar contidas.",
+   "fonte": "legenda",
+   "observacoes": [],
+   "pagina": 157,
+   "exemplos": [
+    {
+     "lat": -31.454824,
+     "lon": -53.726488,
+     "coords": "-31.454824, -53.726488",
+     "falsa_cor": "Landsat (B5, B6, B4); Sentinel (B11, B8, B4)",
+     "tonalidade": "Clara",
+     "textura": "Lisa e Homogênea",
+     "observacoes": [],
+     "limitacao": [
+      "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
+     ],
+     "pagina": 157,
+     "imagens": [
+      {
+       "src": "img/pastagem_cultivada/pampa/cult1_landsat_seco.jpg",
+       "rotulo": "Landsat – seco"
+      },
+      {
+       "src": "img/pastagem_cultivada/pampa/cult1_landsat_chuvoso.jpg",
+       "rotulo": "Landsat – chuvoso"
+      },
+      {
+       "src": "img/pastagem_cultivada/pampa/cult1_sentinel_seco.jpg",
+       "rotulo": "Sentinel-2 – seco"
+      },
+      {
+       "src": "img/pastagem_cultivada/pampa/cult1_sentinel_chuvoso.jpg",
+       "rotulo": "Sentinel-2 – chuvoso"
+      },
+      {
+       "src": "img/pastagem_cultivada/pampa/cult1_google_earth.jpg",
+       "rotulo": "Google Earth"
+      }
+     ],
+     "grafico": "img/pastagem_cultivada/pampa/cult1_grafico.jpg",
+     "mapa": "img/pastagem_cultivada/pampa/cult1_mapa.jpg",
      "limitacao_auto": true
     }
    ]

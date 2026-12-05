@@ -6,7 +6,8 @@ Gera:
   dados/exemplos_pastagem.csv           mesmas colunas de dados/exemplos.csv (+ "fonte")
   img/pastagem_cultivada/<bioma>/*.jpg  recortes das imagens (fora de img/<bioma>/, que o importar_pdf.py apaga)
 
-Ficam de fora: exemplos repetidos (mesma coordenada), pontos fora do bioma da aba e as páginas em PULAR.
+As observações dos slides de pastagem NÃO entram (pedido de 05/12/2026): o exemplo fica com a observação
+da ficha de Pastagem. Ficam de fora: exemplos repetidos (mesma coordenada), pontos fora do bioma da aba e as páginas em PULAR.
 
 Uso: python scripts/importar_pastagem.py "C:/caminho/Interpretando o brasil_ pastagem.pdf"
      (depois: correcoes_automaticas.py, gerar_limitacoes.py, gerar_dados.py, gerar_pdf.py)
@@ -30,8 +31,8 @@ from importar_pdf import (BIOMAS, COMPOSTA, GRAFICO, MAPA, PX_GRAFICO, PX_MAPA, 
 RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "dados"
 PASTA = RAIZ / "img" / "pastagem_cultivada"
-# páginas do PDF de pastagem retiradas (05/12/2026): p. 92 (Pampa) marcada "CONFIRMAR" pela equipe
-PULAR = {92: "marcada CONFIRMAR nos slides"}
+# páginas do PDF de pastagem retiradas (a p. 92, do Pampa, entrou em 05/12/2026 a pedido da Ana Paula)
+PULAR = {}
 LIXO = re.compile(r"\b\d{4}:\s*-?\d+\.\d+,\s*-?\d+\.\d+")  # "6977: -3.6733, -65.3024" solto nos slides
 
 
@@ -75,7 +76,7 @@ def main(pdf):
         base = PASTA / bioma / f"cult{cont[bioma]}"
         linha = {"bioma": bioma, "classe": "Pastagem", "ordem": 100 + cont[bioma], "pagina": f"pastagem-{n}",
                  "coords": f"{lat}, {lon}", "falsa_cor": c["Falsa-Cor"], "tonalidade": c["Tonalidade"],
-                 "textura": c["Textura"], "observacoes": c["Observações"], "origem": "", "fonte": "pastagem"}
+                 "textura": c["Textura"], "observacoes": "", "origem": "", "fonte": "pastagem"}
         # captura de tela única da ferramenta (2048 px de largura): 2048 x 984/981 = layout padrão; 2048 x 924 = o
         # mesmo layout deslocado para cima (quadros -16 px, gráfico e mapa -28 px)
         comp = [b for b in p.get_image_info(xrefs=True) if b["width"] == COMPOSTA[0] and 900 <= b["height"] <= 1000]
