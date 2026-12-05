@@ -200,8 +200,8 @@ def montar(D):
     sumario = "".join(
         f'<tr><td><span class="bola" style="background:{b["cor"]}"></span><a href="#p{b["pagina"]}">{e(b["nome"])}</a>'
         f'</td><td class="n">{n_fichas[b["id"]]} fichas · p. {b["pagina"]}</td></tr>' for b in biomas)
-    citacao = (f'SILVA, Ana Paula Matos e; FALCÃO, Amanda Rosa; ASSUNÇÃO, Ana Paula Carlos; VIEIRA, Poliana; VAZ, Guilherme. <strong>Interpretando o Brasil</strong>: chave de interpretação visual para imagens de '
-               f'satélite. Goiânia: Laboratório de Sensoriamento Remoto e Geoprocessamento – LAPIG/UFG, '
+    citacao = (f'LABORATÓRIO DE SENSORIAMENTO REMOTO E GEOPROCESSAMENTO – LAPIG/UFG. <strong>Interpretando o '
+               f'Brasil</strong>: chave de interpretação visual para imagens de satélite. Goiânia: LAPIG/UFG, '
                f'{date.today().year}. Disponível em: {SITE}.')
     paginas.append(pagina(2, f'''
       <div class="apres"><div>

@@ -11,7 +11,7 @@ Clicar num card abre a ficha completa. Ela traz a descrição, as observações,
 
 ## Autores
 
-Ana Paula Matos e Silva, Amanda Rosa Falcão, Ana Paula Carlos Assunção, Poliana Vieira e Guilherme Vaz – Laboratório de Sensoriamento Remoto e Geoprocessamento (LAPIG/UFG). Site: https://lapig-ufg.github.io/interpretando-o-brasil/. Como citar: `CITATION.cff` (e o botão "Como citar" do site).
+Ana Paula Matos e Silva, Amanda Rosa Falcão, Ana Paula Carlos Assunção, Poliana Vieira e Guilherme Vaz – Laboratório de Sensoriamento Remoto e Geoprocessamento (LAPIG/UFG). Site: https://lapig-ufg.github.io/interpretando-o-brasil/.
 
 ## Legenda
 

@@ -83,9 +83,8 @@
   // Para mudar a autoria ou o ano da citação, edite aqui.
   const CITACAO = {
     ano: 2026,
-    autores: "SILVA, Ana Paula Matos e; FALCÃO, Amanda Rosa; ASSUNÇÃO, Ana Paula Carlos; VIEIRA, Poliana; VAZ, Guilherme.",
-    pt: (url, data) => `${CITACAO.autores} <strong>Interpretando o Brasil</strong>: chave de interpretação visual para imagens de satélite. Goiânia: Laboratório de Sensoriamento Remoto e Geoprocessamento – LAPIG/UFG, ${CITACAO.ano}. Disponível em: ${url}. Acesso em: ${data}.`,
-    en: (url, data) => `Silva, A. P. M., Falcão, A. R., Assunção, A. P. C., Vieira, P., &amp; Vaz, G. (${CITACAO.ano}). <em>Interpreting Brazil: visual interpretation criteria for satellite images</em>. Remote Sensing and GIS Lab (LAPIG), Federal University of Goiás. Retrieved ${data}, from ${url}`,
+    pt: (url, data) => `LABORATÓRIO DE SENSORIAMENTO REMOTO E GEOPROCESSAMENTO – LAPIG/UFG. <strong>Interpretando o Brasil</strong>: chave de interpretação visual para imagens de satélite. Goiânia: LAPIG/UFG, ${CITACAO.ano}. Disponível em: ${url}. Acesso em: ${data}.`,
+    en: (url, data) => `Remote Sensing and GIS Lab (LAPIG/UFG). (${CITACAO.ano}). <em>Interpreting Brazil: visual interpretation criteria for satellite images</em>. Federal University of Goiás. Retrieved ${data}, from ${url}`,
   };
   const MESES_ABNT = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
   function htmlCitacao() {
