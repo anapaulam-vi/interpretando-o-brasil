@@ -31,8 +31,9 @@ from importar_pdf import (BIOMAS, COMPOSTA, GRAFICO, MAPA, PX_GRAFICO, PX_MAPA, 
 RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "dados"
 PASTA = RAIZ / "img" / "pastagem_cultivada"
-# páginas do PDF de pastagem retiradas (a p. 92, do Pampa, entrou em 05/12/2026 a pedido da Ana Paula)
-PULAR = {}
+# páginas do PDF de pastagem retiradas: p. 92 (Pampa), marcada "CONFIRMAR" nos slides; fica fora por enquanto
+# (pedido de 05/12/2026)
+PULAR = {92: "Pampa, fora por enquanto"}
 LIXO = re.compile(r"\b\d{4}:\s*-?\d+\.\d+,\s*-?\d+\.\d+")  # "6977: -3.6733, -65.3024" solto nos slides
 
 
