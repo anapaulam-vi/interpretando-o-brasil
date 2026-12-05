@@ -46,6 +46,8 @@ scripts/gerar_dados.py       CSVs -> dados/chave.js
 
 ## Atualizar o conteúdo
 
+**Textos (planilha da equipe):** tonalidade, textura, observações e limitação de cada exemplo, em português e inglês, ficam na planilha Google [Interpretando o Brasil – textos do site](https://docs.google.com/spreadsheets/d/13tTp_KTONkgidRgE7Pg4CIIrBlPud5PFzTrWXREPZC4/edit), uma linha por exemplo. O que está nela vale mais que os slides e as correções automáticas. Para publicar, baixe a planilha como CSV (Arquivo → Fazer download → .csv) em `dados/textos_equipe.csv` e rode `gerar_dados.py` e `gerar_pdf.py`. O `gerar_dados.py` avisa sobre linhas sem exemplo correspondente e sobre textos editados sem tradução. Exemplos novos vindos dos slides precisam ganhar uma linha na planilha.
+
 **A partir de uma nova versão dos slides:** no Google Slides, Arquivo → Fazer download → PDF. Depois (precisa de `pip install pymupdf pillow`):
 
 ```

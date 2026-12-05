@@ -12,6 +12,8 @@ Gera dados/chave.js (lido pelo site) a partir das planilhas em dados/:
   apresentacao.txt  texto da janela "Sobre"
   legenda_mapbiomas_en.csv  descrição oficial da legenda em inglês (scripts/ler_legenda_en.py --csv)
   traducao_en.csv   pt;en — tradução dos textos para o botão EN do site (o que faltar aparece em português)
+  textos_equipe.csv planilha Google da equipe (CSV baixado): tonalidade, textura, observações e limitação de cada
+                    exemplo, em PT e EN; vale mais que tudo (ver aplicar_planilha)
   correcoes.csv     pagina;campo;para;motivo — correções de texto aplicadas por cima do que veio do PDF
                     (sobrevivem a uma nova importação). Campos: descricao, observacoes, coords,
                     falsa_cor, tonalidade, textura.
@@ -173,6 +175,8 @@ def main():
             x["limitacao"] = [i["texto"] for i in agrupar([(1, lim.get(c, "")) for c in ("equipe", "nota", "geral")], 1)]
             x["limitacao_auto"] = not lim.get("equipe")
 
+    aplicar_planilha(entradas, biomas, classes, id_classe, en)
+
     grupos = []
     for c in classes:
         if c["grupo"] not in grupos:
@@ -202,6 +206,66 @@ def main():
           f"{len(entradas)} fichas ({n_of} com descrição da legenda {LEGENDA}), {n_ex} exemplos, "
           f"{n_img} imagens de satélite; {n_en} descrições com o texto oficial em inglês")
     versionar()
+
+
+PLANILHA = "https://docs.google.com/spreadsheets/d/13tTp_KTONkgidRgE7Pg4CIIrBlPud5PFzTrWXREPZC4/edit"
+
+
+def aplicar_planilha(entradas, biomas, classes, id_classe, en):
+    """Textos editados pela equipe na planilha Google "Interpretando o Brasil – textos do site" (PLANILHA), baixada
+    como CSV em dados/textos_equipe.csv. O que está na planilha vale mais que os slides e as correções automáticas.
+    Cada linha é um exemplo, achado pelas coordenadas (ou, se não achar, por bioma + classe + nº do exemplo).
+    Observações e limitação: um parágrafo por linha da célula. A coluna EN só é usada se tiver o mesmo número de
+    linhas e não for a tradução antiga de um texto que mudou."""
+    arq = DADOS / "textos_equipe.csv"
+    if not arq.exists():
+        return
+    with arq.open(encoding="utf-8-sig", newline="") as f:
+        linhas = list(csv.reader(f))
+    cab, linhas = linhas[0], linhas[1:]
+    col = {n: i for i, n in enumerate(cab)}
+    id_bioma = {b["bioma"]: b["id"] for b in biomas}
+    id_nome = {c.get("nome") or c["classe"]: id_classe[c["classe"]] for c in classes}
+    norm = lambda s: re.sub(r"\s+", "", s or "")  # noqa: E731
+    paras = lambda s: [x.strip() for x in (s or "").splitlines() if x.strip()]  # noqa: E731
+    n_alt, sem_en, nao_achou = 0, [], []
+    for r in linhas:
+        g = lambda n: r[col[n]] if col.get(n) is not None and col[n] < len(r) else ""  # noqa: E731
+        k = f'{id_nome.get(g("classe"), "?")}|{id_bioma.get(g("bioma"), "?")}'
+        ent = entradas.get(k)
+        exs = ent["exemplos"] if ent else []
+        x = next((x for x in exs if norm(f'{x["lat"]}, {x["lon"]}') == norm(g("coordenadas (não editar)"))), None)
+        if x is None and g("exemplo").isdigit() and 0 < int(g("exemplo")) <= len(exs):
+            x = exs[int(g("exemplo")) - 1]
+        if x is None:
+            nao_achou.append(f'{g("bioma")} / {g("classe")} / exemplo {g("exemplo")}')
+            continue
+        for campo, nome in (("tonalidade", "tonalidade"), ("textura", "textura")):
+            if g(nome).strip() and g(nome).strip() != x[campo]:
+                x[campo] = g(nome).strip()
+                n_alt += 1
+        for campo, nome in (("observacoes", "observações"), ("limitacao", "limitação de interpretação")):
+            novo, antigo = paras(g(nome)), x[campo]
+            if novo != antigo:
+                x[campo] = novo
+                n_alt += 1
+                if campo == "limitacao":
+                    x["limitacao_auto"] = False
+            ingl = paras(g(nome + " (EN)"))
+            antigo_en = [en.get(s, "") for s in antigo]
+            if len(ingl) == len(novo):
+                for pt, tr in zip(novo, ingl):
+                    if pt not in antigo and tr in antigo_en:
+                        sem_en.append(pt[:60])  # texto mudou e a tradução ficou a antiga
+                    elif tr:
+                        en[pt] = tr
+            elif novo != antigo:
+                sem_en.extend(s[:60] for s in novo if s not in en)
+    print(f"planilha da equipe: {n_alt} campos alterados")
+    for s in nao_achou:
+        print("AVISO: linha da planilha sem exemplo correspondente:", s)
+    for s in sem_en:
+        print("AVISO: texto editado sem tradução (aparece em português no EN):", s)
 
 
 def _chave(s):
