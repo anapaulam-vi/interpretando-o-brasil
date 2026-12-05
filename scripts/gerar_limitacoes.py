@@ -16,9 +16,9 @@ SAIDA = DADOS / "limitacoes.csv"
 
 # texto acrescentado no começo da limitação dos exemplos que vieram de outra classe do PDF (coluna "origem"
 # de exemplos.csv). 05/12/2026: exemplos de Soja entram como Lavoura Temporária, com esta nota.
-POR_ORIGEM = {
-    "Soja": "Para identificar o tipo de cultivo é necessário usar mais de duas imagens por ano.",
-}
+# Arroz, Cana, Café e Citrus usam o texto-base da classe de origem (GERAL) em vez do da Lavoura Temporária/Perene.
+SEPARAR = "Para identificar o tipo de cultivo é necessário usar mais de duas imagens por ano."
+POR_ORIGEM = {"Soja": SEPARAR, "Algodão": SEPARAR}
 
 GERAL = {
     "Formação Florestal": "O limite com a Formação Savânica é gradual (dossel mais aberto). Em florestas estacionais, a "
@@ -51,7 +51,7 @@ GERAL = {
     "a vegetação perde folhas e se aproxima da resposta de pastagem ou solo exposto.",
     "Marisma": "Classe beta na Coleção 11. Confunde-se com Campo Alagado e Área Pantanosa e com Restinga Herbácea. Os "
     "limites com a água variam com a maré; usar o contexto estuarino ou lagunar.",
-    "Algodão": "Classe beta na Coleção 11. Difícil de separar das outras lavouras temporárias (soja, milho) em poucas "
+    "Algodão": "Difícil de separar das outras lavouras temporárias (soja, milho) em poucas "
     "imagens. A identificação depende do calendário agrícola na série de NDVI.",
     "Café": "Pode ser confundido com Citrus, outras lavouras perenes, Silvicultura jovem e Formação Savânica. As linhas de "
     "plantio geralmente só aparecem em imagens de alta resolução.",
@@ -105,7 +105,7 @@ def main():
     classes = {c["classe"] for c in ler(DADOS / "classes.csv")}
     antigo = {(l["pagina"], l["ordem"]): l.get("equipe", "") for l in ler(SAIDA)}
     linhas = [[e["pagina"], e["ordem"], e["bioma"], e["classe"],
-               " ".join(x for x in (POR_ORIGEM.get(e.get("origem", ""), ""), GERAL.get(e["classe"], "")) if x),
+               " ".join(x for x in (POR_ORIGEM.get(e.get("origem", ""), ""), GERAL.get(e.get("origem", "")) or GERAL.get(e["classe"], "")) if x),
                antigo.get((e["pagina"], e["ordem"]), "")]
               for e in ler(DADOS / "exemplos.csv") if e["classe"] in classes]
     with SAIDA.open("w", newline="", encoding="utf-8-sig") as f:

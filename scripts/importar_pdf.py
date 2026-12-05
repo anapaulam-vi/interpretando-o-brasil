@@ -59,12 +59,7 @@ CLASSES = {
     "Afloramento Rochoso": ("Vegetação Herbácea e Arbustiva", "#ad5100", "29", "Afloramento Rochoso", "Afloramento Rochoso"),
     "Pastagem": ("Agropecuária", "#edde8e", "15", "Pastagem", "Pastagem"),
     "Cultivo Temporário": ("Agropecuária", "#c27ba0", "19", "Lavoura Temporária", "Outras Lavouras Temporárias"),
-    "Cana-de-açúcar": ("Agropecuária", "#db7093", "20", "Cana", "Cana"),
-    "Arroz": ("Agropecuária", "#c71585", "40", "Arroz", "Arroz"),
-    "Algodão": ("Agropecuária", "#ff69b4", "62", "Algodão", "Algodão"),
     "Cultivo Perene": ("Agropecuária", "#d082de", "36", "Lavoura Perene", "Outras Lavouras Perenes"),
-    "Café": ("Agropecuária", "#d68fe2", "46", "Café", "Café"),
-    "Citrus": ("Agropecuária", "#9932cc", "47", "Citrus", "Citrus"),
     "Dendê": ("Agropecuária", "#9065d0", "35", "Dendê", "Dendê"),
     "Silvicultura": ("Agropecuária", "#7a5900", "9", "Silvicultura", "Silvicultura"),
     "Praia, Duna e Areial": ("Área não Vegetada", "#ffa07a", "23", "Praia, Duna e Areal", "Praia, Duna e Areal"),
@@ -103,7 +98,9 @@ PX_MAPA = (1542, 640, 2034, 980)
 EXCLUIR = {"Vegetação Urbana"}
 # Classes do PDF cujos EXEMPLOS passam para outra classe (a página de descrição é descartada).
 # 09/11/2026: Soja é subclasse de Lavoura Temporária na Col. 11; os exemplos entram como Lavoura Temporária.
-JUNTAR = {"Soja": "Cultivo Temporário"}
+# 05/12/2026: Algodão, Arroz e Cana também viram exemplos de Lavoura Temporária; Café e Citrus, de Lavoura Perene.
+JUNTAR = {"Soja": "Cultivo Temporário", "Algodão": "Cultivo Temporário", "Arroz": "Cultivo Temporário",
+          "Cana-de-açúcar": "Cultivo Temporário", "Café": "Cultivo Perene", "Citrus": "Cultivo Perene"}
 # (classe no PDF, bioma) retirados: Cana não ocorre no Pampa nem no Pantanal no mapa MapBiomas Col. 11
 EXCLUIR_BIOMA = {("Cana-de-açúcar", "pampa"), ("Cana-de-açúcar", "pantanal")}
 
@@ -200,7 +197,8 @@ def main(pdf):
             continue
         if any(sem_acento(titulo).lower() == sem_acento(x).lower() for x in EXCLUIR):
             continue
-        juntar = next((v for k, v in JUNTAR.items() if sem_acento(titulo).lower() == sem_acento(k).lower()), None)
+        origem = next((k for k in JUNTAR if sem_acento(titulo).lower() == sem_acento(k).lower()), "")
+        juntar = JUNTAR.get(origem)
         if juntar and "Coords" not in corpo:
             continue
         classe = juntar or nome_classe.get(sem_acento(titulo).lower())
@@ -228,7 +226,7 @@ def main(pdf):
                 "bioma": bioma, "classe": classe, "ordem": cont[k], "pagina": n,
                 "coords": c["Coords"], "falsa_cor": c["Falsa-Cor"], "tonalidade": c["Tonalidade"],
                 "textura": c["Textura"], "observacoes": c["Observações"],
-                "origem": next((k for k in JUNTAR if JUNTAR[k] == juntar), "") if juntar else "",
+                "origem": origem,
             }
             comp = [b for b in p.get_image_info(xrefs=True) if (b["width"], b["height"]) == COMPOSTA]
             if comp:

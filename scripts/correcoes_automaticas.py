@@ -71,6 +71,17 @@ OBS = {  # texto original do PDF -> observação revisada (vale onde quer que o 
 DECIMAL = re.compile(r"(\d)\.(\d)")  # "NDVI 0.8" -> "NDVI 0,8" nas observações
 
 
+# 05/12/2026, pedidos da Ana Paula:
+# nota no começo da observação dos exemplos que vieram de outra classe dos slides (coluna "origem")
+NOTA_ORIGEM = {"Arroz": "É um cultivo de arroz.",
+               "Cana-de-açúcar": "É um cultivo de cana-de-açúcar, que é do tipo semi-perene."}
+# frase acrescentada no fim da observação da ficha (página de descrição), por classe
+ACRESCENTAR_OBS = {"Afloramento Rochoso": "Pode apresentar vegetação rupestre."}
+# observação substituída na ficha e nos exemplos de (bioma, classe)
+TROCAR_OBS = {("pampa", "Campo Alagado e Área Pantanosa"):
+              "Área pantanosa. Não são considerados os campos com alagamentos sazonais nem os campos úmidos."}
+
+
 def ler(nome):
     return list(csv.DictReader((DADOS / nome).open(encoding="utf-8-sig"), delimiter=";"))
 
@@ -171,11 +182,17 @@ def main():
             else:
                 linhas.append((p, "mapa", "", "mapa de localização de outro bioma retirado"))
         nova = revisada(obs) or limpar_obs(obs)
+        nova = TROCAR_OBS.get((e["bioma"], e["classe"]), nova)
+        if e.get("origem") in NOTA_ORIGEM:
+            nova = " ".join(x for x in (NOTA_ORIGEM[e["origem"]], nova) if x)
         if nova != e["observacoes"]:
             linhas.append((p, "observacoes", nova, "revisão do texto da observação" if revisada(obs) else
                            "revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)"))
     for d in ler("descricoes.csv"):
         nova = revisada(d["observacoes"]) or limpar_obs(d["observacoes"])
+        nova = TROCAR_OBS.get((d["bioma"], d["classe"]), nova)
+        if d["classe"] in ACRESCENTAR_OBS and ACRESCENTAR_OBS[d["classe"]] not in nova:
+            nova = " ".join(x for x in (nova, ACRESCENTAR_OBS[d["classe"]]) if x)
         if nova != d["observacoes"]:
             linhas.append((d["pagina"], "observacoes", nova, "revisão do texto da observação" if revisada(d["observacoes"])
                            else "revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)"))

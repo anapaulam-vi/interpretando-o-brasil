@@ -21,6 +21,7 @@
 16;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 16;observacoes;Área campestre que sazonalmente sofre alagamentos observáveis, geralmente em áreas mais baixas do relevo.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 16;tonalidade;Média;tonalidade no feminino
+17;observacoes;Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno. Pode apresentar vegetação rupestre.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 18;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 18;observacoes;Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 18;tonalidade;Escura;tonalidade no feminino
@@ -45,6 +46,7 @@
 36;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 36;tonalidade;Escura;tonalidade no feminino
 38;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
+38;observacoes;É um cultivo de cana-de-açúcar, que é do tipo semi-perene. Cultivo de aproximadamente 1 ano e pode variar na composição em vermelho de tons muito fortes de laranja avermelhado para tons mais azulados ou roxo. Talhões bem caracterizados com divisões marcantes e a cana apresenta caráter homogêneo. Os talhões podem ter divisa reta ou seguindo curvas de nível.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 38;tonalidade;Escura;tonalidade no feminino
 40;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 40;tonalidade;Média;tonalidade no feminino
@@ -79,6 +81,7 @@
 64;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 64;observacoes;Formações que tem os murunduns onde não há morrotes se encontra um solo mais encharcado o que caracteriza a área como campo alagado.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 64;tonalidade;Média;tonalidade no feminino
+65;observacoes;Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno. Pode apresentar vegetação rupestre.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 66;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 66;tonalidade;Clara;tonalidade no feminino
 68;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
@@ -109,6 +112,7 @@
 86;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 86;tonalidade;Média;tonalidade no feminino
 88;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
+88;observacoes;É um cultivo de cana-de-açúcar, que é do tipo semi-perene. Cultivo de aproximadamente 1 ano e pode variar na composição em vermelho de tons muito fortes de laranja avermelhado para tons mais azulados ou roxo. Talhões bem caracterizados com divisões marcantes e a cana apresenta caráter homogêneo. Os talhões podem ter divisa reta ou seguindo curvas de nível.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 88;tonalidade;Média;tonalidade no feminino
 89;observacoes;Delimitação (em talhões) com textura rugosa e homogênea, indicando uma mesma espécie. Essas ‘falhas’ na área podem significar espécies de silvicultura que perdem as folhas ou uma plantação que não teve um bom manejo (plantas que não se desenvolveram). NDVI subindo de 0,2 para 0,8, indicando o plantio, estável em 0,8 por anos, indicando espécie arbórea, e uma queda brusca, indicando a colheita. Tonalidade muito escura, puxada para o marrom, na silvicultura pode significar uma silvicultura velha.;revisão do texto da observação
 90;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
@@ -146,6 +150,7 @@
 115;observacoes;Pouca ou nenhuma presença de árvores, geralmente composta por arbustos e gramíneas de forma heterogênea. NDVI varia entre 0,2 e 0,5.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 116;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 116;observacoes;Pouca ou nenhuma presença de árvores, geralmente composta por arbustos e gramíneas de forma heterogênea. NDVI varia entre 0,2 e 0,5.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
+117;observacoes;Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno. Pode apresentar vegetação rupestre.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 118;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 118;observacoes;Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 118;tonalidade;Média;tonalidade no feminino
@@ -177,6 +182,7 @@
 142;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 142;tonalidade;Média;tonalidade no feminino
 144;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
+144;observacoes;É um cultivo de cana-de-açúcar, que é do tipo semi-perene. Cultivo de aproximadamente 1 ano e pode variar na composição em vermelho de tons muito fortes de laranja avermelhado para tons mais azulados ou roxo. Talhões bem caracterizados com divisões marcantes e a cana apresenta caráter homogêneo. Os talhões podem ter divisa reta ou seguindo curvas de nível.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 145;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 145;textura;Rugosa e Homogênea;concordância da textura
 148;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
@@ -197,6 +203,7 @@
 170;observacoes;Relevo montanhoso e altas altitudes, uma das características da Mata Atlântica. NDVI médio, típico de gramínea.;revisão do texto da observação
 170;tonalidade;Clara;tonalidade no feminino
 172;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
+173;observacoes;Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno. Pode apresentar vegetação rupestre.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 174;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 174;observacoes;Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 175;observacoes;Resposta entre tons de violeta e branco nas imagens falsa cor. Geralmente localizadas próximas a costa litorânea e recursos hídricos.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
@@ -215,6 +222,7 @@
 194;observacoes;Formato regular, homogênea e os picos podem variar de acordo com os cultivos que forem feitos, variando de 0,2 a 0,7 nos valores de NDVI.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 196;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 198;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
+198;observacoes;É um cultivo de cana-de-açúcar, que é do tipo semi-perene. Cultivo de aproximadamente 1 ano e pode variar na composição em vermelho de tons muito fortes de laranja avermelhado para tons mais azulados ou roxo. Talhões bem caracterizados com divisões marcantes e a cana apresenta caráter homogêneo. Os talhões podem ter divisa reta ou seguindo curvas de nível.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 199;observacoes;"Delimitação com textura lisa (para este nível de detalhe da imagem) e homogênea; ver a diferença em relação à formação florestal ao lado. NDVI baixo com aumento para acima de 0,8, indicando o cultivo de espécie arbórea. Esse formato de silvicultura em meio a formações florestais é comum no bioma Mata Atlântica.";revisão do texto da observação
 200;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 200;observacoes;"Delimitação com textura lisa (para este nível de detalhe da imagem) e homogênea; ver a diferença em relação à formação florestal ao lado. NDVI baixo com aumento para acima de 0,8, indicando o cultivo de espécie arbórea. Esse formato de silvicultura em meio a formações florestais é comum no bioma Mata Atlântica.";revisão do texto da observação
@@ -232,9 +240,8 @@
 211;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 213;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 215;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
-216;observacoes;"Padrão de pequenos talhões; a coloração indica umidade (vermelho + azul) e há dutos de irrigação, características do plantio de arroz. O NDVI varia de 0,2 a 1 em alguns meses e volta a 0,2, indicando cultivo e colheita.";revisão do texto da observação
 217;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
-217;observacoes;"Padrão de pequenos talhões; a coloração indica umidade (vermelho + azul) e há dutos de irrigação, características do plantio de arroz. O NDVI varia de 0,2 a 1 em alguns meses e volta a 0,2, indicando cultivo e colheita.";revisão do texto da observação
+217;observacoes;"É um cultivo de arroz. Padrão de pequenos talhões; a coloração indica umidade (vermelho + azul) e há dutos de irrigação, características do plantio de arroz. O NDVI varia de 0,2 a 1 em alguns meses e volta a 0,2, indicando cultivo e colheita.";revisão do texto da observação
 220;observacoes;NDVI alto (0,9) e baixa variação por sazonalidade.;revisão do texto da observação
 221;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 221;observacoes;NDVI alto (0,9) e baixa variação por sazonalidade.;revisão do texto da observação
@@ -246,6 +253,7 @@
 227;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 227;tonalidade;Escura;tonalidade no feminino
 229;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
+230;observacoes;A Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno. Pode apresentar vegetação rupestre.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 231;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 233;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 233;observacoes;Área com a presença de construções e índice de NDVI baixo.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
@@ -263,17 +271,18 @@
 246;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 248;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 250;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
-251;observacoes;"Padrão de pequenos talhões; a coloração indica umidade (vermelho + azul) e há dutos de irrigação, características do plantio de arroz. O NDVI varia de 0,2 a 1 em alguns meses e volta a 0,2, indicando cultivo e colheita.";revisão do texto da observação
 252;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
-252;observacoes;"Padrão de pequenos talhões; a coloração indica umidade (vermelho + azul) e há dutos de irrigação, características do plantio de arroz. O NDVI varia de 0,2 a 1 em alguns meses e volta a 0,2, indicando cultivo e colheita.";revisão do texto da observação
+252;observacoes;"É um cultivo de arroz. Padrão de pequenos talhões; a coloração indica umidade (vermelho + azul) e há dutos de irrigação, características do plantio de arroz. O NDVI varia de 0,2 a 1 em alguns meses e volta a 0,2, indicando cultivo e colheita.";revisão do texto da observação
 252;tonalidade;Escura;tonalidade no feminino
 256;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 257;observacoes;Pouca ou nenhuma presença de árvores, geralmente composta por arbustos e gramíneas de forma heterogênea. NDVI varia entre 0,2 e 0,5.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 258;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 258;observacoes;Pouca ou nenhuma presença de árvores, geralmente composta por arbustos e gramíneas de forma heterogênea. NDVI varia entre 0,2 e 0,5.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
+259;observacoes;Área pantanosa. Não são considerados os campos com alagamentos sazonais nem os campos úmidos.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 260;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
-260;observacoes;Área campestre que sazonalmente sofre alagamentos observáveis, geralmente em áreas mais baixas do relevo.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
+260;observacoes;Área pantanosa. Não são considerados os campos com alagamentos sazonais nem os campos úmidos.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 262;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
+263;observacoes;Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno. Pode apresentar vegetação rupestre.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 264;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 264;observacoes;Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 265;observacoes;Resposta entre tons de violeta e branco nas imagens falsa cor. Geralmente localizadas próximas a costa litorânea e recursos hídricos.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
@@ -301,7 +310,6 @@
 291;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 291;observacoes;Geralmente caracterizado como um cultivo de primeira safra tende a ter até 3 meses de cultivo. Possui forma geométrica e a escala do NDVI varia conforme o plantio e a colheita.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 291;textura;Lisa e Homogênea;observação digitada no campo da textura
-292;observacoes;"Padrão de pequenos talhões; a coloração indica umidade (vermelho + azul) e há dutos de irrigação, características do plantio de arroz. O NDVI varia de 0,2 a 1 em alguns meses e volta a 0,2, indicando cultivo e colheita.";revisão do texto da observação
 293;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
-293;observacoes;"Padrão de pequenos talhões; a coloração indica umidade (vermelho + azul) e há dutos de irrigação, características do plantio de arroz. O NDVI varia de 0,2 a 1 em alguns meses e volta a 0,2, indicando cultivo e colheita.";revisão do texto da observação
+293;observacoes;"É um cultivo de arroz. Padrão de pequenos talhões; a coloração indica umidade (vermelho + azul) e há dutos de irrigação, características do plantio de arroz. O NDVI varia de 0,2 a 1 em alguns meses e volta a 0,2, indicando cultivo e colheita.";revisão do texto da observação
 295;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
