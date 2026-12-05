@@ -60,7 +60,6 @@ CLASSES = {
     "Pastagem": ("Agropecuária", "#edde8e", "15", "Pastagem", "Pastagem"),
     "Cultivo Temporário": ("Agropecuária", "#c27ba0", "19", "Lavoura Temporária", "Outras Lavouras Temporárias"),
     "Cultivo Perene": ("Agropecuária", "#d082de", "36", "Lavoura Perene", "Outras Lavouras Perenes"),
-    "Dendê": ("Agropecuária", "#9065d0", "35", "Dendê", "Dendê"),
     "Silvicultura": ("Agropecuária", "#7a5900", "9", "Silvicultura", "Silvicultura"),
     "Praia, Duna e Areial": ("Área não Vegetada", "#ffa07a", "23", "Praia, Duna e Areal", "Praia, Duna e Areal"),
     "Área Urbana": ("Área não Vegetada", "#d4271e", "24", "Área Urbanizada", "Área Urbanizada"),
@@ -100,7 +99,8 @@ EXCLUIR = {"Vegetação Urbana"}
 # 09/11/2026: Soja é subclasse de Lavoura Temporária na Col. 11; os exemplos entram como Lavoura Temporária.
 # 05/12/2026: Algodão, Arroz e Cana também viram exemplos de Lavoura Temporária; Café e Citrus, de Lavoura Perene.
 JUNTAR = {"Soja": "Cultivo Temporário", "Algodão": "Cultivo Temporário", "Arroz": "Cultivo Temporário",
-          "Cana-de-açúcar": "Cultivo Temporário", "Café": "Cultivo Perene", "Citrus": "Cultivo Perene"}
+          "Cana-de-açúcar": "Cultivo Temporário", "Café": "Cultivo Perene", "Citrus": "Cultivo Perene",
+          "Dendê": "Cultivo Perene"}
 # (classe no PDF, bioma) retirados: Cana não ocorre no Pampa nem no Pantanal no mapa MapBiomas Col. 11
 EXCLUIR_BIOMA = {("Cana-de-açúcar", "pampa"), ("Cana-de-açúcar", "pantanal")}
 

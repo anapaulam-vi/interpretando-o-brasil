@@ -59,6 +59,7 @@
 48;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 48;tonalidade;Clara;tonalidade no feminino
 49;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
+49;observacoes;É um cultivo de dendê. Perene caracterizado por palmeiras, cultivo com caráter homogêneo em linhas.;revisão automática (rótulo repetido, digitação, pontuação, decimal com vírgula)
 53;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor
 53;tonalidade;Escura;tonalidade no feminino
 55;falsa_cor;"Landsat (B5, B6, B4); Sentinel (B11, B8, B4)";ordem R-G-B das bandas da falsa-cor

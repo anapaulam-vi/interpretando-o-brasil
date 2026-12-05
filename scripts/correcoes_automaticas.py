@@ -74,7 +74,8 @@ DECIMAL = re.compile(r"(\d)\.(\d)")  # "NDVI 0.8" -> "NDVI 0,8" nas observaçõe
 # 05/12/2026, pedidos da Ana Paula:
 # nota no começo da observação dos exemplos que vieram de outra classe dos slides (coluna "origem")
 NOTA_ORIGEM = {"Arroz": "É um cultivo de arroz.",
-               "Cana-de-açúcar": "É um cultivo de cana-de-açúcar, que é do tipo semi-perene."}
+               "Cana-de-açúcar": "É um cultivo de cana-de-açúcar, que é do tipo semi-perene.",
+               "Dendê": "É um cultivo de dendê."}
 # frase acrescentada no fim da observação da ficha (página de descrição), por classe
 ACRESCENTAR_OBS = {"Afloramento Rochoso": "Pode apresentar vegetação rupestre."}
 # observação substituída na ficha e nos exemplos de (bioma, classe)
