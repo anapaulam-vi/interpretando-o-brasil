@@ -5,7 +5,7 @@ Preenche automaticamente o campo "Limitação de interpretação da classe" de c
           legenda Coleção 11 declara). Sugestão: a equipe deve revisar.
   equipe  complemento da equipe, escrito à mão na planilha. NUNCA é sobrescrito por este script.
 
-Saída: dados/limitacoes.csv (pagina;ordem;bioma;classe;geral;equipe). Depois rode scripts/gerar_dados.py.
+Saída: dados/limitacoes.csv (pagina;ordem;bioma;classe;nota;geral;equipe). "nota" = POR_ORIGEM. Depois rode scripts/gerar_dados.py.
 """
 import csv
 from pathlib import Path
@@ -14,11 +14,18 @@ RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "dados"
 SAIDA = DADOS / "limitacoes.csv"
 
-# texto acrescentado no começo da limitação dos exemplos que vieram de outra classe do PDF (coluna "origem"
+# nota da limitação (coluna "nota") dos exemplos que vieram de outra classe do PDF (coluna "origem"
 # de exemplos.csv). 05/12/2026: exemplos de Soja entram como Lavoura Temporária, com esta nota.
 # Arroz, Cana, Café e Citrus usam o texto-base da classe de origem (GERAL) em vez do da Lavoura Temporária/Perene.
 SEPARAR = "Para identificar o tipo de cultivo é necessário usar mais de duas imagens por ano."
 POR_ORIGEM = {"Soja": SEPARAR, "Algodão": SEPARAR}
+# texto-base próprio de (classe, bioma), no lugar do texto da classe
+GERAL_BIOMA = {
+    ("Campo Alagado e Área Pantanosa", "pampa"): "No Pampa, a classe corresponde a áreas pantanosas (banhados). Campos com "
+    "alagamento sazonal e campos úmidos, que não entram nesta classe, podem ter resposta parecida; usar a permanência da "
+    "água e da vegetação aquática nas imagens de seca e de chuva. Nas bordas, o limite com a água de lagoas e reservatórios "
+    "varia com o nível da água.",
+}
 
 GERAL = {
     "Formação Florestal": "O limite com a Formação Savânica é gradual (dossel mais aberto). Em florestas estacionais, a "
@@ -105,12 +112,12 @@ def main():
     classes = {c["classe"] for c in ler(DADOS / "classes.csv")}
     antigo = {(l["pagina"], l["ordem"]): l.get("equipe", "") for l in ler(SAIDA)}
     linhas = [[e["pagina"], e["ordem"], e["bioma"], e["classe"],
-               " ".join(x for x in (POR_ORIGEM.get(e.get("origem", ""), ""), GERAL.get(e.get("origem", "")) or GERAL.get(e["classe"], "")) if x),
+               POR_ORIGEM.get(e.get("origem", ""), ""), GERAL_BIOMA.get((e["classe"], e["bioma"])) or GERAL.get(e.get("origem", "")) or GERAL.get(e["classe"], ""),
                antigo.get((e["pagina"], e["ordem"]), "")]
               for e in ler(DADOS / "exemplos.csv") if e["classe"] in classes]
     with SAIDA.open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f, delimiter=";")
-        w.writerow(["pagina", "ordem", "bioma", "classe", "geral", "equipe"])
+        w.writerow(["pagina", "ordem", "bioma", "classe", "nota", "geral", "equipe"])
         w.writerows(linhas)
     print(f"{SAIDA.relative_to(RAIZ)}: {len(linhas)} exemplos")
 

@@ -44,6 +44,7 @@
       ton: "Tonalidade", tex: "Textura", obs: "Observações", desc: "Descrição",
       verPdf: (p) => `Ver esta página no PDF (p. ${p})`, fonteLeg: (l) => `Descrição da legenda MapBiomas ${l}`,
       semLeg: (l) => `Classe ou bioma sem descrição na legenda MapBiomas ${l}`, exemplo: (i) => `Exemplo ${i}`,
+      exRef: (l) => l.length > 1 ? `Exemplos ${l.slice(0, -1).join(", ")} e ${l[l.length - 1]}:` : `Exemplo ${l[0]}:`,
       nenhumEx: "Nenhum exemplo cadastrado.", legenda: (l) => l,
     },
     en: {
@@ -76,6 +77,7 @@
       ton: "Tone", tex: "Texture", obs: "Notes", desc: "Description",
       verPdf: (p) => `See this page in the PDF (p. ${p}, in Portuguese)`, fonteLeg: (l) => `MapBiomas ${l} legend description`,
       semLeg: (l) => `Class or biome without a description in the MapBiomas ${l} legend`, exemplo: (i) => `Example ${i}`,
+      exRef: (l) => l.length > 1 ? `Examples ${l.slice(0, -1).join(", ")} and ${l[l.length - 1]}:` : `Example ${l[0]}:`,
       nenhumEx: "No examples registered.", legenda: (l) => l.replace("Coleção", "Collection"),
     },
   };
@@ -235,7 +237,7 @@
     const nEx = f ? f.exemplos.length : 0;
     const qtd = nEx > 1 ? `<span class="qtd">${t("nEx", nEx)}</span>` : "";
     const texto = f
-      ? `<p>${esc(tc(f.descricao || f.observacoes) || t("descNI"))}</p>`
+      ? `<p>${esc(tc(f.descricao || (f.observacoes[0] || {}).texto) || t("descNI"))}</p>`
       : `<p class="nao-ocorre">${t("semFichaBioma")}</p>`;
     const topo = porClasse ? `${swatch(b.cor, "ponto")}${esc(tc(c.nome))}` : `${swatch(c.cor)}${esc(tc(c.grupo))}`;
     const tag = f ? "button" : "div";
@@ -320,13 +322,18 @@
   const pdfLink = (pag, txt) => D.pdf && pag
     ? `<a class="link-pdf" href="${esc(D.pdf)}#page=${pag}" target="_blank" rel="noopener">${txt || "p. " + pag}</a>` : "";
 
-  function htmlLimitacao(l) {
-    if (!l || !(l.equipe || l.geral)) return "";
+  // observações / limitações reunidas na ficha: [{ex: [nºs dos exemplos] ou [] = toda a ficha, texto}]
+  const htmlItens = (lista) => lista.map((it) =>
+    `<p>${it.ex.length ? `<strong class="ref-ex">${t("exRef", it.ex)}</strong> ` : ""}${esc(tc(it.texto))}</p>`).join("");
+
+  function htmlNotas(f) {
     let h = "";
-    if (l.equipe) h += `<p>${esc(tc(l.equipe))}</p>`;
-    if (l.geral) h += `<p>${esc(tc(l.geral))}</p>`;
-    if (!l.equipe) h += `<p class="fonte-desc aviso">${t("autoLim")}</p>`;
-    return `<dt class="lim">${t("lim")}</dt><dd class="limitacao">${h}</dd>`;
+    if (f.observacoes.length) h += `<h4>${t("obs")}</h4><div class="itens">${htmlItens(f.observacoes)}</div>`;
+    if (f.limitacao.length) {
+      h += `<h4 class="lim">${t("lim")}</h4><div class="itens limitacao">${htmlItens(f.limitacao)}`
+        + (f.limitacao_auto ? `<p class="fonte-desc aviso">${t("autoLim")}</p>` : "") + `</div>`;
+    }
+    return h ? `<div>${h}</div>` : "";
   }
 
   function htmlExemplo(c, b, ex, i, total) {
@@ -356,8 +363,7 @@
     }
     h += `<dl class="atributos">${linha(t("coord"), coord)}${linha(t("falsa"), esc(tc(ex.falsa_cor)))}
       ${linha(t("ton"), esc(tc(ex.tonalidade)))}${linha(t("tex"), esc(tc(ex.textura)))}
-      ${ex.observacoes ? linha(t("obs"), esc(tc(ex.observacoes))) : ""}
-      ${htmlLimitacao(ex.limitacao)}</dl>`;
+</dl>`;
     if (ex.pagina) h += `<p class="fonte">${pdfLink(ex.pagina, t("verPdf", ex.pagina))}</p>`;
     return h;
   }
@@ -377,7 +383,7 @@
       : `<p class="fonte-desc aviso">${esc(t("semLeg", leg()))}</p>`;
     let h = `<section class="det-desc">
       <div><h4>${t("desc")}</h4><p>${f.descricao ? esc(tc(f.descricao)) : `<span class="pendente">${t("naoInfF")}</span>`}</p>${fonte}</div>
-      ${f.observacoes ? `<div><h4>${t("obs")}</h4><p>${esc(tc(f.observacoes))}</p></div>` : ""}
+      ${htmlNotas(f)}
     </section>`;
     if (f.exemplos.length > 1) {
       h += `<div class="abas" role="tablist">` + f.exemplos.map((_, i) =>

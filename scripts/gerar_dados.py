@@ -120,7 +120,7 @@ def main():
         }
 
     # limitação de interpretação da classe, por exemplo (scripts/gerar_limitacoes.py + coluna "equipe")
-    limit = {(l["pagina"], l["ordem"]): {c: l[c] for c in ("equipe", "geral") if l.get(c)}
+    limit = {(l["pagina"], l["ordem"]): {c: l[c] for c in ("equipe", "nota", "geral") if l.get(c)}
              for l in ler("limitacoes.csv")}
 
     exemplos = sorted(map(corrige, ler("exemplos.csv")), key=lambda e: int(e.get("ordem") or 0))
@@ -162,6 +162,18 @@ def main():
                     ex["pagina"] = n
                     n += 1
 
+    # observações e limitações: reunidas na ficha (ao lado da descrição), sem repetição. Cada item diz a que
+    # exemplos se refere ("ex": [] = a ficha toda, ou vale para todos os exemplos).
+    for ent in entradas.values():
+        exs = ent["exemplos"]
+        obs = [(None, ent["observacoes"])] + [(i + 1, x["observacoes"]) for i, x in enumerate(exs)]
+        lim = [(i + 1, x["limitacao"].get(c, "")) for c in ("equipe", "nota", "geral") for i, x in enumerate(exs)]
+        ent["observacoes"] = agrupar(obs, len(exs))
+        ent["limitacao"] = agrupar(lim, len(exs))
+        ent["limitacao_auto"] = not any(x["limitacao"].get("equipe") for x in exs)
+        for x in exs:
+            del x["observacoes"], x["limitacao"]
+
     grupos = []
     for c in classes:
         if c["grupo"] not in grupos:
@@ -191,6 +203,31 @@ def main():
           f"{len(entradas)} fichas ({n_of} com descrição da legenda {LEGENDA}), {n_ex} exemplos, "
           f"{n_img} imagens de satélite; {n_en} descrições com o texto oficial em inglês")
     versionar()
+
+
+def _chave(s):
+    return re.sub(r"\W+", "", s.lower())
+
+
+def agrupar(itens, n_ex):
+    """[(nº do exemplo ou None = ficha, texto)] -> [{"ex": [...], "texto": ...}], juntando textos iguais (ou quase,
+    p. ex. só a pontuação diferente). "ex" vazio = vale para a ficha toda."""
+    import difflib
+    grupos = []
+    for ex, txt in itens:
+        if not txt:
+            continue
+        k = _chave(txt)
+        g = next((g for g in grupos if difflib.SequenceMatcher(None, k, g["k"]).ratio() >= 0.95), None)
+        if g is None:
+            g = {"k": k, "texto": txt, "ex": set()}
+            grupos.append(g)
+        g["ex"].add(ex)
+    out = []
+    for g in grupos:
+        ex = [] if None in g["ex"] or len(g["ex"]) == n_ex or n_ex <= 1 else sorted(g["ex"])
+        out.append({"ex": ex, "texto": g["texto"]})
+    return out
 
 
 def versionar():

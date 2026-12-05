@@ -87,7 +87,11 @@ a { color: #2f8f6f; }
 .cab h2 { font-size: 19pt; margin: 0.5mm 0 0; line-height: 1.15; }
 .cab .ex { margin-left: auto; font-size: 10pt; color: #5b6560; font-weight: 600; white-space: nowrap; }
 /* página de descrição */
-.desc { display: grid; grid-template-columns: 1.6fr 1fr; gap: 9mm; }
+.desc { display: grid; grid-template-columns: 1fr 1fr; gap: 9mm; }
+.desc .lim { border-left: 0.8mm solid #d9a24a; padding-left: 3mm; margin-top: 5mm; }
+.desc .lim p, .desc > div:last-child p { font-size: 9.3pt; }
+.desc .ref { color: #5b6560; }
+.desc .aviso { font-size: 7.5pt !important; color: #5b6560; font-style: italic; }
 .desc h3 { font-size: 10.5pt; color: #2f8f6f; margin: 0 0 1.5mm; }
 .desc p { margin: 0 0 2mm; text-align: justify; font-size: 10.5pt; line-height: 1.5; }
 .desc .fonte { font-size: 8pt; color: #5b6560; }
@@ -101,10 +105,11 @@ a { color: #2f8f6f; }
 .quadros .vazio { width: 100%; aspect-ratio: 1; border-radius: 1mm; background: #eef1ee; color: #5b6560;
   display: flex; align-items: center; justify-content: center; font-size: 8pt; }
 .extras { display: grid; grid-template-columns: 1fr 52mm; gap: 3mm; margin-top: 2.5mm; }
-.extras img { width: 100%; height: 36mm; object-fit: contain; object-position: left center; display: block;
+.extras img { width: 100%; height: 50mm; object-fit: contain; object-position: left center; display: block;
   border: 0.3mm solid #dde2de; border-radius: 1mm; background: #fff; }
 .extras .mapa img { object-position: center; }
-.atrib { display: grid; grid-template-columns: 68mm 1fr; gap: 6mm; margin-top: 3mm; }
+.atrib { margin-top: 3mm; }
+.atrib dl { grid-template-columns: auto 1fr auto 1fr !important; gap: 1mm 5mm !important; }
 .atrib dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 1mm 3mm; font-size: 8.8pt; }
 .atrib dt { font-weight: 600; color: #5b6560; }
 .atrib dd { margin: 0; }
@@ -134,6 +139,31 @@ def pagina(n, corpo, classe="", rodape=True):
     rod = (f'<div class="rodape"><span><a href="#p2">Interpretando o Brasil</a> · LAPIG/UFG · legenda MapBiomas '
            f'Coleção 11</span><span>{n}</span></div>') if rodape else ""
     return f'<section class="pag {classe}" id="p{n}">{corpo}{rod}</section>'
+
+
+def ref_ex(ex):
+    if not ex:
+        return ""
+    txt = f"Exemplos {', '.join(map(str, ex[:-1]))} e {ex[-1]}:" if len(ex) > 1 else f"Exemplo {ex[0]}:"
+    return f'<strong class="ref">{txt}</strong> '
+
+
+def observacoes(f):
+    """Observações reunidas da ficha (iguais às do site)."""
+    if not f["observacoes"]:
+        return ""
+    return "<h3>Observações</h3>" + "".join(f'<p>{ref_ex(i["ex"])}{e(i["texto"])}</p>' for i in f["observacoes"])
+
+
+def limitacao(f):
+    """Limitação reunida da ficha (igual à do site)."""
+    h = ""
+    if f["limitacao"]:
+        h += ('<div class="lim"><h3>Limitação de interpretação da classe</h3>'
+              + "".join(f'<p>{ref_ex(i["ex"])}{e(i["texto"])}</p>' for i in f["limitacao"])
+              + ('<p class="aviso">Preenchido automaticamente; a equipe vai revisar e complementar.</p>'
+                 if f.get("limitacao_auto") else "") + "</div>")
+    return h
 
 
 def montar(D):
@@ -217,8 +247,9 @@ def montar(D):
               <div class="desc"><div>
                 <h3>Descrição</h3><p>{e(f["descricao"]) or '<span class="pend">não informada</span>'}</p>
                 <p class="fonte">{fonte}</p>
+                {limitacao(f)}
               </div><div>
-                {f'<h3>Observações</h3><p>{e(f["observacoes"])}</p>' if f["observacoes"] else ""}
+                {observacoes(f)}
                 <h3 style="margin-top:4mm">Exemplos</h3><div class="exs">{exs or '<span class="pend">nenhum</span>'}</div>
               </div></div>'''))
 
@@ -240,15 +271,6 @@ def montar(D):
                 coord = (f'<a href="https://www.google.com/maps/@?api=1&map_action=map&center={x["lat"]},{x["lon"]}'
                          f'&zoom=15&basemap=satellite">{x["lat"]}, {x["lon"]}</a>' if x["lat"] is not None
                          else val(x["coords"]))
-                lim = x.get("limitacao") or {}
-                lim_html = ""
-                if lim.get("equipe") or lim.get("geral"):
-                    lim_html = ('<div class="lim"><h4>Limitação de interpretação da classe</h4>'
-                                + (f'<p>{e(lim["equipe"])}</p>' if lim.get("equipe") else "")
-                                + (f'<p>{e(lim["geral"])}</p>' if lim.get("geral") else "")
-                                + ('' if lim.get("equipe") else
-                                   '<p class="aviso">Preenchido automaticamente; a equipe vai revisar e complementar.</p>')
-                                + "</div>")
                 n_ex = len(f["exemplos"])
                 paginas.append(pagina(x["pagina"], cab(f'<span class="ex">Exemplo {i + 1} de {n_ex}</span>' if n_ex > 1
                                                        else "") + f'''
@@ -256,7 +278,6 @@ def montar(D):
                   <div class="atrib">
                     <dl><dt>Coordenadas</dt><dd>{coord}</dd><dt>Falsa-cor</dt><dd>{val(x["falsa_cor"])}</dd>
                       <dt>Tonalidade</dt><dd>{val(x["tonalidade"])}</dd><dt>Textura</dt><dd>{val(x["textura"])}</dd></dl>
-                    <div>{f'<h4>Observações</h4><p>{e(x["observacoes"])}</p>' if x["observacoes"] else ""}{lim_html}</div>
                   </div>'''))
     return paginas
 
