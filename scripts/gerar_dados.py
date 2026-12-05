@@ -149,7 +149,8 @@ def main():
         })
 
     # páginas do PDF gerado por scripts/gerar_pdf.py: 1 capa, 2 apresentação, depois, para cada bioma, uma página de
-    # abertura e, para cada ficha (na ordem das classes), a página da descrição seguida de uma página por exemplo
+    # abertura e, para cada ficha (na ordem das classes), uma página por exemplo, com a descrição da ficha, as imagens,
+    # os atributos, as observações e a limitação (ficha sem exemplo: uma página só com a descrição)
     n = 3
     pag_bioma = {}
     for b in biomas:
@@ -159,9 +160,10 @@ def main():
             ent = entradas.get(f'{id_classe[c["classe"]]}|{b["id"]}')
             if ent:
                 ent["pagina"] = n
-                n += 1
                 for ex in ent["exemplos"]:
                     ex["pagina"] = n
+                    n += 1
+                if not ent["exemplos"]:
                     n += 1
 
     # observações e limitação de cada exemplo (o site mostra as do exemplo aberto, ao lado da descrição): a
@@ -182,8 +184,14 @@ def main():
         if c["grupo"] not in grupos:
             grupos.append(c["grupo"])
     apres = DADOS / "apresentacao.txt"
+    texto_apres = apres.read_text(encoding="utf-8").strip() if apres.exists() else ""
+    for pt, ing in REMOVER_APRESENTACAO:  # frases retiradas da apresentação (vale também para a tradução)
+        if pt in texto_apres:
+            antigo, texto_apres = texto_apres, re.sub(r"\s{2,}", " ", texto_apres.replace(pt, "")).strip()
+            if antigo in en:
+                en[texto_apres] = re.sub(r"\s{2,}", " ", en[antigo].replace(ing, "")).strip()
     dados = {
-        "apresentacao": apres.read_text(encoding="utf-8").strip() if apres.exists() else "",
+        "apresentacao": texto_apres,
         "pdf": PDF if (RAIZ / PDF).exists() else "",
         "legenda": LEGENDA,
         "biomas": [{"id": b["id"], "nome": b["bioma"], "cor": b["cor"], "pagina": pag_bioma[b["id"]]} for b in biomas],
@@ -207,6 +215,14 @@ def main():
           f"{n_img} imagens de satélite; {n_en} descrições com o texto oficial em inglês")
     versionar()
 
+
+# 05/12/2026: frase retirada da apresentação a pedido da Ana Paula (português, inglês)
+REMOVER_APRESENTACAO = [
+    ("A construção da chave foi realizada em colaboração com especialistas em interpretação visual de imagens de "
+     "satélite no âmbito do projeto MapBiomas.",
+     "The criteria were built in collaboration with specialists in visual interpretation of satellite images within "
+     "the MapBiomas project."),
+]
 
 PLANILHA = "https://docs.google.com/spreadsheets/d/13tTp_KTONkgidRgE7Pg4CIIrBlPud5PFzTrWXREPZC4/edit"
 

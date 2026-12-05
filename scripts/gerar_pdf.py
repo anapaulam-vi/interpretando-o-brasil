@@ -5,7 +5,7 @@ correções de texto, limitação de interpretação, logo LAPIG/UFG.
 
 Estrutura (a numeração é a mesma calculada em gerar_dados.py, usada nos links "ver no PDF" do site):
   1 capa · 2 apresentação, como ler, como citar e sumário · para cada bioma: abertura com a lista de fichas ·
-  para cada ficha: descrição + uma página por exemplo.
+  para cada ficha: uma página por exemplo, com a descrição, imagens, atributos, observações e limitação.
 
 O HTML é montado aqui e impresso pelo Microsoft Edge em modo headless (A4 paisagem).
 
@@ -105,10 +105,18 @@ a { color: #2f8f6f; }
 .quadros .vazio { width: 100%; aspect-ratio: 1; border-radius: 1mm; background: #eef1ee; color: #5b6560;
   display: flex; align-items: center; justify-content: center; font-size: 8pt; }
 .extras { display: grid; grid-template-columns: 1fr 52mm; gap: 3mm; margin-top: 2.5mm; }
-.extras img { width: 100%; height: 38mm; object-fit: contain; object-position: left center; display: block;
+.extras img { width: 100%; height: 31mm; object-fit: contain; object-position: left center; display: block;
   border: 0.3mm solid #dde2de; border-radius: 1mm; background: #fff; }
 .extras .mapa img { object-position: center; }
-.atrib { display: grid; grid-template-columns: 68mm 1fr; gap: 6mm; margin-top: 3mm; }
+.textos { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6mm; margin-top: 3mm; font-size: 8.6pt; }
+.textos h4 { font-size: 1em; margin: 0 0 0.6mm; color: #2f8f6f; }
+.textos p { margin: 0 0 1.5mm; text-align: justify; }
+.textos .fonte { font-size: 0.85em; color: #5b6560; }
+.textos dl { margin: 2mm 0 0; display: grid; grid-template-columns: auto 1fr; gap: 0.6mm 3mm; }
+.textos dt { font-weight: 600; color: #5b6560; }
+.textos dd { margin: 0; }
+.textos .lim { border-left: 0.8mm solid #d9a24a; padding-left: 2.5mm; }
+.textos .aviso { font-size: 0.85em; color: #5b6560; font-style: italic; }
 .atrib dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 1mm 3mm; font-size: 8.8pt; }
 .atrib dt { font-weight: 600; color: #5b6560; }
 .atrib dd { margin: 0; }
@@ -118,6 +126,20 @@ a { color: #2f8f6f; }
 .atrib .aviso { font-size: 7.5pt; color: #5b6560; font-style: italic; }
 .pend { color: #a0a8a3; font-style: italic; }
 """
+
+
+# reduz a fonte dos textos de uma página até caber (mínimo 6,8 pt)
+AJUSTE = """<script>
+function ajustar() {
+  document.querySelectorAll('.pag').forEach(p => {
+    const t = p.querySelector('.textos'); if (!t) return;
+    let s = 8.6; t.style.fontSize = '';
+    while (p.scrollHeight > p.clientHeight + 1 && s > 6.8) { s -= 0.2; t.style.fontSize = s.toFixed(1) + 'pt'; }
+  });
+}
+ajustar();
+document.fonts.ready.then(ajustar);
+</script>"""
 
 
 def e(t):
@@ -140,16 +162,20 @@ def pagina(n, corpo, classe="", rodape=True):
     return f'<section class="pag {classe}" id="p{n}">{corpo}{rod}</section>'
 
 
-def notas_exemplo(x):
-    """Observações e limitação do exemplo (iguais às do site)."""
-    h = ""
-    if x["observacoes"]:
-        h += "<h4>Observações</h4>" + "".join(f"<p>{e(s)}</p>" for s in x["observacoes"])
-    if x["limitacao"]:
-        h += ('<div class="lim"><h4>Limitação de interpretação da classe</h4>' + "".join(f"<p>{e(s)}</p>" for s in x["limitacao"])
-              + ('<p class="aviso">Preenchido automaticamente; a equipe vai revisar e complementar.</p>'
-                 if x.get("limitacao_auto") else "") + "</div>")
-    return h
+def obs_exemplo(x):
+    """Observações do exemplo (iguais às do site)."""
+    if not x["observacoes"]:
+        return ""
+    return "<h4>Observações</h4>" + "".join(f"<p>{e(s)}</p>" for s in x["observacoes"])
+
+
+def lim_exemplo(x):
+    """Limitação do exemplo (igual à do site)."""
+    if not x["limitacao"]:
+        return ""
+    return ('<div class="lim"><h4>Limitação de interpretação da classe</h4>' + "".join(f"<p>{e(s)}</p>" for s in x["limitacao"])
+            + ('<p class="aviso">Preenchido automaticamente; a equipe vai revisar e complementar.</p>'
+               if x.get("limitacao_auto") else "") + "</div>")
 
 
 def montar(D):
@@ -227,15 +253,10 @@ def montar(D):
 
             fonte = (f"Descrição da legenda MapBiomas {D['legenda']}" if f["fonte"] == "legenda"
                      else f"Classe ou bioma sem descrição na legenda MapBiomas {D['legenda']}")
-            exs = "".join(f'<a href="#p{x["pagina"]}">Exemplo {i + 1}<span>p. {x["pagina"]}</span></a>'
-                          for i, x in enumerate(f["exemplos"]))
-            paginas.append(pagina(f["pagina"], cab() + f'''
-              <div class="desc"><div>
-                <h3>Descrição</h3><p>{e(f["descricao"]) or '<span class="pend">não informada</span>'}</p>
-                <p class="fonte">{fonte}</p>
-              </div><div>
-                <h3>Exemplos</h3><div class="exs">{exs or '<span class="pend">nenhum</span>'}</div>
-              </div></div>'''))
+            desc_html = (f'<h4>Descrição</h4><p>{e(f["descricao"]) or '<span class="pend">não informada</span>'}</p>'
+                         f'<p class="fonte">{fonte}</p>')
+            if not f["exemplos"]:
+                paginas.append(pagina(f["pagina"], cab() + f'<div class="textos"><div>{desc_html}</div></div>'))
 
             for i, x in enumerate(f["exemplos"]):
                 srcs = {im["rotulo"]: im["src"] for im in x["imagens"]}
@@ -259,10 +280,13 @@ def montar(D):
                 paginas.append(pagina(x["pagina"], cab(f'<span class="ex">Exemplo {i + 1} de {n_ex}</span>' if n_ex > 1
                                                        else "") + f'''
                   <div class="quadros">{quadros}</div>{extras}
-                  <div class="atrib">
-                    <dl><dt>Coordenadas</dt><dd>{coord}</dd><dt>Falsa-cor</dt><dd>{val(x["falsa_cor"])}</dd>
+                  <div class="textos">
+                    <div>{desc_html}
+                      <dl><dt>Coordenadas</dt><dd>{coord}</dd><dt>Falsa-cor</dt><dd>{val(x["falsa_cor"])}</dd>
                       <dt>Tonalidade</dt><dd>{val(x["tonalidade"])}</dd><dt>Textura</dt><dd>{val(x["textura"])}</dd></dl>
-                    <div>{notas_exemplo(x)}</div>
+                    </div>
+                    <div>{obs_exemplo(x)}</div>
+                    <div>{lim_exemplo(x)}</div>
                   </div>'''))
     return paginas
 
@@ -273,7 +297,7 @@ def main():
     TEMP.write_text(
         '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Interpretando o Brasil</title>'
         '<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600'
-        f'&display=block" rel="stylesheet"><style>{CSS}</style></head><body>' + "".join(paginas) + "</body></html>",
+        f'&display=block" rel="stylesheet"><style>{CSS}</style></head><body>' + "".join(paginas) + AJUSTE + "</body></html>",
         encoding="utf-8")
     if "--html" in sys.argv:  # só o HTML, para conferir no navegador
         print(TEMP)

@@ -1,6 +1,6 @@
 // Gerado por scripts/gerar_dados.py — não edite à mão; edite as planilhas em dados/
 window.CHAVE = {
- "apresentacao": "A Chave de Interpretação Visual para Imagens de Satélite – Interpretando o Brasil foi elaborada a partir da análise de imagens dos satélites Landsat e Sentinel-2. A metodologia consistiu na avaliação do comportamento espectral e dos índices de vegetação das diferentes classes de uso e cobertura da terra no Brasil e em seus biomas, considerando tanto o período seco quanto o período chuvoso. Para cada classe temática, apresenta-se a descrição do alvo, contemplando seu contexto espacial, suas características vegetacionais e os principais padrões de interpretação, como coloração, tonalidade, textura e variação sazonal. A construção da chave foi realizada em colaboração com especialistas em interpretação visual de imagens de satélite no âmbito do projeto MapBiomas.",
+ "apresentacao": "A Chave de Interpretação Visual para Imagens de Satélite – Interpretando o Brasil foi elaborada a partir da análise de imagens dos satélites Landsat e Sentinel-2. A metodologia consistiu na avaliação do comportamento espectral e dos índices de vegetação das diferentes classes de uso e cobertura da terra no Brasil e em seus biomas, considerando tanto o período seco quanto o período chuvoso. Para cada classe temática, apresenta-se a descrição do alvo, contemplando seu contexto espacial, suas características vegetacionais e os principais padrões de interpretação, como coloração, tonalidade, textura e variação sazonal.",
  "pdf": "Interpretando_o_Brasil.pdf",
  "legenda": "Coleção 11",
  "biomas": [
@@ -14,31 +14,31 @@ window.CHAVE = {
    "id": "cerrado",
    "nome": "Cerrado",
    "cor": "#9c8a3b",
-   "pagina": 44
+   "pagina": 26
   },
   {
    "id": "caatinga",
    "nome": "Caatinga",
    "cor": "#d9a24a",
-   "pagina": 94
+   "pagina": 57
   },
   {
    "id": "mata_atlantica",
    "nome": "Mata Atlântica",
    "cor": "#2f9e6e",
-   "pagina": 143
+   "pagina": 86
   },
   {
    "id": "pantanal",
    "nome": "Pantanal",
    "cor": "#3d8fb3",
-   "pagina": 190
+   "pagina": 113
   },
   {
    "id": "pampa",
    "nome": "Pampa",
    "cor": "#8fb35a",
-   "pagina": 220
+   "pagina": 130
   }
  ],
  "grupos": [
@@ -248,7 +248,7 @@ window.CHAVE = {
      "limitacao": [
       "O limite com a Formação Savânica é gradual (dossel mais aberto). Em florestas estacionais, a queda das folhas no período seco reduz o NDVI e pode lembrar savana. Florestas secundárias jovens, degradadas ou com corte seletivo são difíceis de separar da floresta madura na resolução de 10–30 m."
      ],
-     "pagina": 5,
+     "pagina": 4,
      "imagens": [
       {
        "src": "img/amazonia/formacao_florestal/ex1_landsat_seco.jpg",
@@ -283,7 +283,7 @@ window.CHAVE = {
    "observacoes": [
     "Tende a ter uma tonalidade mais forte que a formação florestal normalmente apresenta, e proximidade a corpos hídricos. Ocorre distantes das zonas costeiras."
    ],
-   "pagina": 6,
+   "pagina": 5,
    "exemplos": [
     {
      "lat": -7.740239,
@@ -298,7 +298,7 @@ window.CHAVE = {
      "limitacao": [
       "A diferença em relação à Formação Florestal depende do regime de inundação, pouco visível em imagens ópticas sob o dossel. Usar o contexto (várzea, igapó, planície fluvial) e imagens do período de cheia."
      ],
-     "pagina": 7,
+     "pagina": 5,
      "imagens": [
       {
        "src": "img/amazonia/floresta_alagavel/ex1_landsat_seco.jpg",
@@ -333,7 +333,7 @@ window.CHAVE = {
    "observacoes": [
     "Savanas alagadas são consideradas na classe “Campo Alagado e Área Pantanosa”."
    ],
-   "pagina": 8,
+   "pagina": 6,
    "exemplos": [
     {
      "lat": -1.040892,
@@ -348,7 +348,7 @@ window.CHAVE = {
      "limitacao": [
       "A densidade de árvores varia de forma contínua, por isso os limites com Formação Florestal e Formação Campestre são subjetivos. No período seco, a resposta se aproxima da de pastagem. Comparar as imagens de seca e de chuva e a série de NDVI."
      ],
-     "pagina": 9,
+     "pagina": 6,
      "imagens": [
       {
        "src": "img/amazonia/formacao_savanica/ex1_landsat_seco.jpg",
@@ -383,7 +383,7 @@ window.CHAVE = {
    "observacoes": [
     "Sempre próximo de zonas costeiras e tende a ter uma resposta de vermelho intenso que se difere da vegetação padrão. Geralmente associadas a outras classes como apicum, rios, lagos e oceanos."
    ],
-   "pagina": 10,
+   "pagina": 7,
    "exemplos": [
     {
      "lat": -2.2378,
@@ -398,7 +398,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundido com Floresta Alagável e Restinga Arbórea. Os limites com Apicum e com a água variam com a maré. Usar o contexto estuarino."
      ],
-     "pagina": 11,
+     "pagina": 7,
      "imagens": [
       {
        "src": "img/amazonia/mangue/ex1_landsat_seco.jpg",
@@ -433,7 +433,7 @@ window.CHAVE = {
    "observacoes": [
     "Pode ser caracterizada como lavrado que é um ecossistema localizado no extremo norte do Brasil e é caracterizado por uma paisagem aberta com campos, arbustos e ilhas de mata, mantida pela combinação de solo arenoso e uma estação seca bem definida."
    ],
-   "pagina": 12,
+   "pagina": 8,
    "exemplos": [
     {
      "lat": 3.8363,
@@ -448,7 +448,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Pastagem, principalmente pastagem em campo nativo ou com gramíneas exóticas. A separação depende de sinais de manejo (cercas, bebedouros, talhões) e do histórico da área. Queimadas e senescência no período seco alteram a resposta espectral."
      ],
-     "pagina": 13,
+     "pagina": 8,
      "imagens": [
       {
        "src": "img/amazonia/formacao_campestre/ex1_landsat_seco.jpg",
@@ -488,7 +488,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Pastagem, principalmente pastagem em campo nativo ou com gramíneas exóticas. A separação depende de sinais de manejo (cercas, bebedouros, talhões) e do histórico da área. Queimadas e senescência no período seco alteram a resposta espectral."
      ],
-     "pagina": 14,
+     "pagina": 9,
      "imagens": [
       {
        "src": "img/amazonia/formacao_campestre/ex2_landsat_seco.jpg",
@@ -523,7 +523,7 @@ window.CHAVE = {
    "observacoes": [
     "Área campestre que sazonalmente sofre alagamentos observáveis, geralmente em áreas mais baixas do relevo."
    ],
-   "pagina": 15,
+   "pagina": 10,
    "exemplos": [
     {
      "lat": -3.222,
@@ -538,7 +538,7 @@ window.CHAVE = {
      "limitacao": [
       "A inundação é sazonal: no período seco a área pode parecer Formação Campestre ou Pastagem e, na cheia, água. Comparar as imagens de seca e de chuva."
      ],
-     "pagina": 16,
+     "pagina": 10,
      "imagens": [
       {
        "src": "img/amazonia/campo_alagado_e_area_pantanosa/ex1_landsat_seco.jpg",
@@ -573,7 +573,7 @@ window.CHAVE = {
    "observacoes": [
     "Variando entre tons de cinza, azul ou roxo em composições falsa cor, está ligado a zonas de mangue, com salinidade alta e pouca vegetação. Associados a uma zona topograficamente mais alta da planície costeira."
    ],
-   "pagina": 17,
+   "pagina": 11,
    "exemplos": [
     {
      "lat": -2.718739,
@@ -588,7 +588,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Praia, Duna e Areal, Outras Áreas não Vegetadas, salinas e tanques de aquicultura. Os limites com o mangue e com a água variam com a maré."
      ],
-     "pagina": 18,
+     "pagina": 11,
      "imagens": [
       {
        "src": "img/amazonia/apicum/ex1_landsat_seco.jpg",
@@ -623,7 +623,7 @@ window.CHAVE = {
    "observacoes": [
     "Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno. Pode apresentar vegetação rupestre."
    ],
-   "pagina": 19,
+   "pagina": 12,
    "exemplos": [
     {
      "lat": -11.53979,
@@ -638,7 +638,7 @@ window.CHAVE = {
      "limitacao": [
       "Afloramentos pequenos ou entremeados de vegetação ficam abaixo da resolução de 30 m e se misturam com Formação Campestre ou Savânica. A rocha exposta pode lembrar solo exposto ou Outras Áreas não Vegetadas."
      ],
-     "pagina": 20,
+     "pagina": 12,
      "imagens": [
       {
        "src": "img/amazonia/afloramento_rochoso/ex1_landsat_seco.jpg",
@@ -673,7 +673,7 @@ window.CHAVE = {
    "observacoes": [
     "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea."
    ],
-   "pagina": 21,
+   "pagina": 13,
    "exemplos": [
     {
      "lat": -7.771182,
@@ -688,7 +688,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
      ],
-     "pagina": 22,
+     "pagina": 13,
      "imagens": [
       {
        "src": "img/amazonia/pastagem/ex1_landsat_seco.jpg",
@@ -723,7 +723,7 @@ window.CHAVE = {
    "observacoes": [
     "Picos seguindo o ano agrícola no NDVI e pode ter mais de uma safra no ano a depender do cultivo."
    ],
-   "pagina": 23,
+   "pagina": 14,
    "exemplos": [
     {
      "lat": -14.7165,
@@ -738,7 +738,7 @@ window.CHAVE = {
      "limitacao": [
       "Para identificar o tipo de cultivo é necessário usar mais de duas imagens por ano. Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 24,
+     "pagina": 14,
      "imagens": [
       {
        "src": "img/amazonia/cultivo_temporario/ex1_landsat_seco.jpg",
@@ -778,7 +778,7 @@ window.CHAVE = {
      "limitacao": [
       "A separação de outras lavouras temporárias e de pastagem depende do ciclo longo (colheita anual e rebrota) na série de NDVI. Áreas em reforma ou recém-colhidas parecem solo exposto."
      ],
-     "pagina": 25,
+     "pagina": 15,
      "imagens": [
       {
        "src": "img/amazonia/cultivo_temporario/ex2_landsat_seco.jpg",
@@ -818,7 +818,7 @@ window.CHAVE = {
      "limitacao": [
       "Para identificar o tipo de cultivo é necessário usar mais de duas imagens por ano. Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 26,
+     "pagina": 16,
      "imagens": [
       {
        "src": "img/amazonia/cultivo_temporario/ex3_landsat_seco.jpg",
@@ -853,7 +853,7 @@ window.CHAVE = {
    "observacoes": [
     "Cultivo maior que o de 1 ano, sem reforma de talhão frequente, plantio seguindo linhas e padronizado."
    ],
-   "pagina": 27,
+   "pagina": 17,
    "exemplos": [
     {
      "lat": -1.543,
@@ -868,7 +868,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundida com Silvicultura e com Formação Savânica ou Florestal, e com Pastagem nas fases iniciais. As linhas de plantio geralmente só aparecem em imagens de alta resolução."
      ],
-     "pagina": 28,
+     "pagina": 17,
      "imagens": [
       {
        "src": "img/amazonia/cultivo_perene/ex1_landsat_seco.jpg",
@@ -908,7 +908,7 @@ window.CHAVE = {
      "limitacao": [
       "Plantios adultos têm dossel fechado e podem ser confundidos com Formação Florestal e Silvicultura. O padrão regular das linhas de plantio ajuda na separação em imagens de alta resolução."
      ],
-     "pagina": 29,
+     "pagina": 18,
      "imagens": [
       {
        "src": "img/amazonia/cultivo_perene/ex2_landsat_seco.jpg",
@@ -943,7 +943,7 @@ window.CHAVE = {
    "observacoes": [
     "Resposta semelhante a formação florestal entretanto é homogênea e plantada de forma padronizada."
    ],
-   "pagina": 30,
+   "pagina": 19,
    "exemplos": [
     {
      "lat": -8.557116,
@@ -958,7 +958,7 @@ window.CHAVE = {
      "limitacao": [
       "Plantios jovens ou recém-cortados parecem pastagem ou solo exposto. Plantios adultos parecem floresta. Usar o formato dos talhões, os carreadores e a série histórica (corte e rebrota)."
      ],
-     "pagina": 31,
+     "pagina": 19,
      "imagens": [
       {
        "src": "img/amazonia/silvicultura/ex1_landsat_seco.jpg",
@@ -993,7 +993,7 @@ window.CHAVE = {
    "observacoes": [
     "Resposta entre tons de violeta e branco nas imagens falsa cor. Geralmente localizadas próximas à costa litorânea e recursos hídricos."
    ],
-   "pagina": 32,
+   "pagina": 20,
    "exemplos": [
     {
      "lat": -1.294971,
@@ -1008,7 +1008,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Outras Áreas não Vegetadas, Apicum e Restinga Herbácea esparsa."
      ],
-     "pagina": 33,
+     "pagina": 20,
      "imagens": [
       {
        "src": "img/amazonia/praia_duna_e_areial/ex1_landsat_seco.jpg",
@@ -1043,7 +1043,7 @@ window.CHAVE = {
    "observacoes": [
     "Heterogeneidade e rugosidade alta com resposta baixa ao NDVI. Forma geralmente irregular e próxima de estradas bem definidas com manchas de tamanhos variados."
    ],
-   "pagina": 34,
+   "pagina": 21,
    "exemplos": [
     {
      "lat": -13.072,
@@ -1058,7 +1058,7 @@ window.CHAVE = {
      "limitacao": [
       "Bairros muito arborizados, loteamentos não ocupados e pequenos núcleos rurais são difíceis de delimitar. Telhados e solo exposto podem ser confundidos com Mineração ou Outras Áreas não Vegetadas."
      ],
-     "pagina": 35,
+     "pagina": 21,
      "imagens": [
       {
        "src": "img/amazonia/area_urbana/ex1_landsat_seco.jpg",
@@ -1093,7 +1093,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente é encontrada no formato de garimpo próxima a recursos hídricos e uma de suas principais características são as lagoas de rejeitos facilmente identificáveis."
    ],
-   "pagina": 36,
+   "pagina": 22,
    "exemplos": [
     {
      "lat": -8.5844,
@@ -1108,7 +1108,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Outras Áreas não Vegetadas, solo exposto e áreas urbanas em expansão. Pela legenda, a mineração subterrânea ou subaquática não é detectável."
      ],
-     "pagina": 37,
+     "pagina": 22,
      "imagens": [
       {
        "src": "img/amazonia/mineracao/ex1_landsat_seco.jpg",
@@ -1143,7 +1143,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente são áreas de caráter antrópico que podem responder de forma semelhante a solo exposto de forma homogênea, porém pode ser facilmente confundida com afloramento rochoso, areia, praia ou duna."
    ],
-   "pagina": 38,
+   "pagina": 23,
    "exemplos": [
     {
      "lat": 4.1632,
@@ -1158,7 +1158,7 @@ window.CHAVE = {
      "limitacao": [
       "É uma classe residual: reúne superfícies não vegetadas que não se encaixam nas demais. Por isso, confunde-se com Mineração, Área Urbanizada, Praia, Duna e Areal, Afloramento Rochoso e lavouras em solo exposto."
      ],
-     "pagina": 39,
+     "pagina": 23,
      "imagens": [
       {
        "src": "img/amazonia/outras_areas_nao_vegetadas/ex1_landsat_seco.jpg",
@@ -1193,7 +1193,7 @@ window.CHAVE = {
    "observacoes": [
     "NDVI abaixo de 0 e com cor mais escura. Mesmo que no período seco não tenha água, ainda é considerado Rio, Lago e Oceano."
    ],
-   "pagina": 40,
+   "pagina": 24,
    "exemplos": [
     {
      "lat": -5.062,
@@ -1208,7 +1208,7 @@ window.CHAVE = {
      "limitacao": [
       "A lâmina d'água varia entre seca e cheia. Rios estreitos (< 30 m) e lagos pequenos podem não aparecer. Água turva ou coberta por plantas aquáticas pode parecer solo ou vegetação."
      ],
-     "pagina": 41,
+     "pagina": 24,
      "imagens": [
       {
        "src": "img/amazonia/rio_lago_e_oceano/ex1_landsat_seco.jpg",
@@ -1243,7 +1243,7 @@ window.CHAVE = {
    "observacoes": [
     "Áreas delimitadas com tanques para criação de peixes, geralmente em barragens artificiais podendo ter mais tanques próximos."
    ],
-   "pagina": 42,
+   "pagina": 25,
    "exemplos": [
     {
      "lat": -10.723728,
@@ -1258,7 +1258,7 @@ window.CHAVE = {
      "limitacao": [
       "Tanques escavados parecem pequenos reservatórios e açudes (Rio, Lago e Oceano) e salinas. Tanques pequenos ficam abaixo da resolução de 30 m. O formato retangular e o agrupamento dos tanques ajudam."
      ],
-     "pagina": 43,
+     "pagina": 25,
      "imagens": [
       {
        "src": "img/amazonia/aquicultura/ex1_landsat_seco.jpg",
@@ -1293,7 +1293,7 @@ window.CHAVE = {
    "observacoes": [
     "Formação densa de vegetação de copa fechada, podendo estar sujeita a resposta sazonal."
    ],
-   "pagina": 45,
+   "pagina": 27,
    "exemplos": [
     {
      "lat": -19.6288,
@@ -1308,7 +1308,7 @@ window.CHAVE = {
      "limitacao": [
       "O limite com a Formação Savânica é gradual (dossel mais aberto). Em florestas estacionais, a queda das folhas no período seco reduz o NDVI e pode lembrar savana. Florestas secundárias jovens, degradadas ou com corte seletivo são difíceis de separar da floresta madura na resolução de 10–30 m."
      ],
-     "pagina": 46,
+     "pagina": 27,
      "imagens": [
       {
        "src": "img/cerrado/formacao_florestal/ex1_landsat_seco.jpg",
@@ -1343,7 +1343,7 @@ window.CHAVE = {
    "observacoes": [
     "Presença de vegetação herbácea e arbustiva maior com densidade de árvores, não fecha copas altas e pode variar densidade do componente florestal. Resposta variando entre 0,4 e 0,6 no NDVI."
    ],
-   "pagina": 47,
+   "pagina": 28,
    "exemplos": [
     {
      "lat": -6.6082,
@@ -1358,7 +1358,7 @@ window.CHAVE = {
      "limitacao": [
       "A densidade de árvores varia de forma contínua, por isso os limites com Formação Florestal e Formação Campestre são subjetivos. No período seco, a resposta se aproxima da de pastagem. Comparar as imagens de seca e de chuva e a série de NDVI."
      ],
-     "pagina": 48,
+     "pagina": 28,
      "imagens": [
       {
        "src": "img/cerrado/formacao_savanica/ex1_landsat_seco.jpg",
@@ -1398,7 +1398,7 @@ window.CHAVE = {
      "limitacao": [
       "A densidade de árvores varia de forma contínua, por isso os limites com Formação Florestal e Formação Campestre são subjetivos. No período seco, a resposta se aproxima da de pastagem. Comparar as imagens de seca e de chuva e a série de NDVI."
      ],
-     "pagina": 49,
+     "pagina": 29,
      "imagens": [
       {
        "src": "img/cerrado/formacao_savanica/ex2_landsat_seco.jpg",
@@ -1438,7 +1438,7 @@ window.CHAVE = {
      "limitacao": [
       "A densidade de árvores varia de forma contínua, por isso os limites com Formação Florestal e Formação Campestre são subjetivos. No período seco, a resposta se aproxima da de pastagem. Comparar as imagens de seca e de chuva e a série de NDVI."
      ],
-     "pagina": 50,
+     "pagina": 30,
      "imagens": [
       {
        "src": "img/cerrado/formacao_savanica/ex3_landsat_seco.jpg",
@@ -1473,7 +1473,7 @@ window.CHAVE = {
    "observacoes": [
     "Vegetação florestal bem marcada em torno de grandes rios e em área rebaixada (com bastante umidade). NDVI acima de 0,8 e sem variação com a sazonalidade. Apicuns associados."
    ],
-   "pagina": 51,
+   "pagina": 31,
    "exemplos": [
     {
      "lat": -2.57117012,
@@ -1488,7 +1488,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundido com Floresta Alagável e Restinga Arbórea. Os limites com Apicum e com a água variam com a maré. Usar o contexto estuarino."
      ],
-     "pagina": 52,
+     "pagina": 31,
      "imagens": [
       {
        "src": "img/cerrado/mangue/ex1_landsat_seco.jpg",
@@ -1523,7 +1523,7 @@ window.CHAVE = {
    "observacoes": [
     "Pouca ou nenhuma presença de árvores, geralmente composta por arbustos e gramíneas de forma heterogênea. NDVI varia entre 0,2 e 0,5."
    ],
-   "pagina": 53,
+   "pagina": 32,
    "exemplos": [
     {
      "lat": -7.276167,
@@ -1538,7 +1538,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Pastagem, principalmente pastagem em campo nativo ou com gramíneas exóticas. A separação depende de sinais de manejo (cercas, bebedouros, talhões) e do histórico da área. Queimadas e senescência no período seco alteram a resposta espectral."
      ],
-     "pagina": 54,
+     "pagina": 32,
      "imagens": [
       {
        "src": "img/cerrado/formacao_campestre/ex1_landsat_seco.jpg",
@@ -1578,7 +1578,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Pastagem, principalmente pastagem em campo nativo ou com gramíneas exóticas. A separação depende de sinais de manejo (cercas, bebedouros, talhões) e do histórico da área. Queimadas e senescência no período seco alteram a resposta espectral."
      ],
-     "pagina": 55,
+     "pagina": 33,
      "imagens": [
       {
        "src": "img/cerrado/formacao_campestre/ex2_landsat_seco.jpg",
@@ -1618,7 +1618,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Pastagem, principalmente pastagem em campo nativo ou com gramíneas exóticas. A separação depende de sinais de manejo (cercas, bebedouros, talhões) e do histórico da área. Queimadas e senescência no período seco alteram a resposta espectral."
      ],
-     "pagina": 56,
+     "pagina": 34,
      "imagens": [
       {
        "src": "img/cerrado/formacao_campestre/ex3_landsat_seco.jpg",
@@ -1653,7 +1653,7 @@ window.CHAVE = {
    "observacoes": [
     "Área que sazonalmente sofre alagamento ou se encontra alagada quase o ano inteiro."
    ],
-   "pagina": 57,
+   "pagina": 35,
    "exemplos": [
     {
      "lat": -9.865564,
@@ -1668,7 +1668,7 @@ window.CHAVE = {
      "limitacao": [
       "A inundação é sazonal: no período seco a área pode parecer Formação Campestre ou Pastagem e, na cheia, água. Comparar as imagens de seca e de chuva."
      ],
-     "pagina": 58,
+     "pagina": 35,
      "imagens": [
       {
        "src": "img/cerrado/campo_alagado_e_area_pantanosa/ex1_landsat_seco.jpg",
@@ -1708,7 +1708,7 @@ window.CHAVE = {
      "limitacao": [
       "A inundação é sazonal: no período seco a área pode parecer Formação Campestre ou Pastagem e, na cheia, água. Comparar as imagens de seca e de chuva."
      ],
-     "pagina": 59,
+     "pagina": 36,
      "imagens": [
       {
        "src": "img/cerrado/campo_alagado_e_area_pantanosa/ex2_landsat_seco.jpg",
@@ -1743,7 +1743,7 @@ window.CHAVE = {
    "observacoes": [
     "Vegetação herbácea e arbustiva que se encontra em regiões de areial."
    ],
-   "pagina": 60,
+   "pagina": 37,
    "exemplos": [
     {
      "lat": -2.689217,
@@ -1758,7 +1758,7 @@ window.CHAVE = {
      "limitacao": [
       "Quando a cobertura é esparsa, confunde-se com Formação Campestre e com Praia, Duna e Areal. Depende do contexto costeiro (cordões arenosos)."
      ],
-     "pagina": 61,
+     "pagina": 37,
      "imagens": [
       {
        "src": "img/cerrado/restinga_herbacea/ex1_landsat_seco.jpg",
@@ -1793,7 +1793,7 @@ window.CHAVE = {
    "observacoes": [
     "Variando entre tons de cinza, azul ou roxo em composições falsa cor, está ligado a zonas de mangue, com salinidade alta e pouca vegetação."
    ],
-   "pagina": 62,
+   "pagina": 38,
    "exemplos": [
     {
      "lat": -2.7894,
@@ -1808,7 +1808,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Praia, Duna e Areal, Outras Áreas não Vegetadas, salinas e tanques de aquicultura. Os limites com o mangue e com a água variam com a maré."
      ],
-     "pagina": 63,
+     "pagina": 38,
      "imagens": [
       {
        "src": "img/cerrado/apicum/ex1_landsat_seco.jpg",
@@ -1843,7 +1843,7 @@ window.CHAVE = {
    "observacoes": [
     "Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno. Pode apresentar vegetação rupestre."
    ],
-   "pagina": 64,
+   "pagina": 39,
    "exemplos": [
     {
      "lat": -18.166147,
@@ -1859,7 +1859,7 @@ window.CHAVE = {
      "limitacao": [
       "Afloramentos pequenos ou entremeados de vegetação ficam abaixo da resolução de 30 m e se misturam com Formação Campestre ou Savânica. A rocha exposta pode lembrar solo exposto ou Outras Áreas não Vegetadas."
      ],
-     "pagina": 65,
+     "pagina": 39,
      "imagens": [
       {
        "src": "img/cerrado/afloramento_rochoso/ex1_landsat_seco.jpg",
@@ -1894,7 +1894,7 @@ window.CHAVE = {
    "observacoes": [
     "Responde a sazonalidade e pode ocorrer após desmatamento. Tem formato geométrico e geralmente é homogênea."
    ],
-   "pagina": 66,
+   "pagina": 40,
    "exemplos": [
     {
      "lat": -13.2014,
@@ -1909,7 +1909,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
      ],
-     "pagina": 67,
+     "pagina": 40,
      "imagens": [
       {
        "src": "img/cerrado/pastagem/ex1_landsat_seco.jpg",
@@ -1944,7 +1944,7 @@ window.CHAVE = {
    "observacoes": [
     "Formato regular, homogênea e os picos podem variar de acordo com os cultivos que forem feitos, variando de 0,2 a 0,8 nos valores de NDVI."
    ],
-   "pagina": 68,
+   "pagina": 41,
    "exemplos": [
     {
      "lat": -13.3038,
@@ -1959,7 +1959,7 @@ window.CHAVE = {
      "limitacao": [
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 69,
+     "pagina": 41,
      "imagens": [
       {
        "src": "img/cerrado/cultivo_temporario/ex1_landsat_seco.jpg",
@@ -2000,7 +2000,7 @@ window.CHAVE = {
      "limitacao": [
       "A separação de outras lavouras temporárias e de pastagem depende do ciclo longo (colheita anual e rebrota) na série de NDVI. Áreas em reforma ou recém-colhidas parecem solo exposto."
      ],
-     "pagina": 70,
+     "pagina": 42,
      "imagens": [
       {
        "src": "img/cerrado/cultivo_temporario/ex2_landsat_seco.jpg",
@@ -2042,7 +2042,7 @@ window.CHAVE = {
       "Para identificar o tipo de cultivo é necessário usar mais de duas imagens por ano.",
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 71,
+     "pagina": 43,
      "imagens": [
       {
        "src": "img/cerrado/cultivo_temporario/ex3_landsat_seco.jpg",
@@ -2084,7 +2084,7 @@ window.CHAVE = {
       "Para identificar o tipo de cultivo é necessário usar mais de duas imagens por ano.",
       "Difícil de separar das outras lavouras temporárias (soja, milho) em poucas imagens. A identificação depende do calendário agrícola na série de NDVI."
      ],
-     "pagina": 72,
+     "pagina": 44,
      "imagens": [
       {
        "src": "img/cerrado/cultivo_temporario/ex4_landsat_seco.jpg",
@@ -2119,7 +2119,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente tem período maior do que de uma lavoura temporária e a resposta se torna mais constante. Costuma ter tonalidade mais clara do que uma silvicultura."
    ],
-   "pagina": 73,
+   "pagina": 45,
    "exemplos": [
     {
      "lat": -12.1865,
@@ -2134,7 +2134,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundida com Silvicultura e com Formação Savânica ou Florestal (pomares adultos, café sombreado, dendê), e com Pastagem nas fases iniciais. As linhas de plantio geralmente só aparecem em imagens de alta resolução."
      ],
-     "pagina": 74,
+     "pagina": 45,
      "imagens": [
       {
        "src": "img/cerrado/cultivo_perene/ex1_landsat_seco.jpg",
@@ -2175,7 +2175,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundido com Citrus, outras lavouras perenes, Silvicultura jovem e Formação Savânica. As linhas de plantio geralmente só aparecem em imagens de alta resolução."
      ],
-     "pagina": 75,
+     "pagina": 46,
      "imagens": [
       {
        "src": "img/cerrado/cultivo_perene/ex2_landsat_seco.jpg",
@@ -2216,7 +2216,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundido com Café, outras lavouras perenes e Silvicultura jovem. As linhas de plantio geralmente só aparecem em imagens de alta resolução."
      ],
-     "pagina": 76,
+     "pagina": 47,
      "imagens": [
       {
        "src": "img/cerrado/cultivo_perene/ex3_landsat_seco.jpg",
@@ -2251,7 +2251,7 @@ window.CHAVE = {
    "observacoes": [
     "Delimitação (em talhões) com textura rugosa e homogênea, indicando uma mesma espécie. Essas ‘falhas’ na área podem significar espécies de silvicultura que perdem as folhas ou uma plantação que não teve um bom manejo (plantas que não se desenvolveram). NDVI subindo de 0,2 para 0,8, indicando o plantio, estável em 0,8 por anos, indicando espécie arbórea, e uma queda brusca, indicando a colheita. Tonalidade muito escura, puxada para o marrom, na silvicultura pode significar uma silvicultura velha."
    ],
-   "pagina": 77,
+   "pagina": 48,
    "exemplos": [
     {
      "lat": -17.212,
@@ -2266,7 +2266,7 @@ window.CHAVE = {
      "limitacao": [
       "Plantios jovens ou recém-cortados parecem pastagem ou solo exposto. Plantios adultos parecem floresta. Usar o formato dos talhões, os carreadores e a série histórica (corte e rebrota)."
      ],
-     "pagina": 78,
+     "pagina": 48,
      "imagens": [
       {
        "src": "img/cerrado/silvicultura/ex1_landsat_seco.jpg",
@@ -2301,7 +2301,7 @@ window.CHAVE = {
    "observacoes": [
     "Resposta entre tons de violeta e branco nas imagens falsa cor. Geralmente localizadas próximas a costa litorânea e recursos hídricos."
    ],
-   "pagina": 79,
+   "pagina": 49,
    "exemplos": [
     {
      "lat": -2.6221,
@@ -2316,7 +2316,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Outras Áreas não Vegetadas, Apicum e Restinga Herbácea esparsa. O areal (Pampa) pode lembrar o solo exposto de lavouras."
      ],
-     "pagina": 80,
+     "pagina": 49,
      "imagens": [
       {
        "src": "img/cerrado/praia_duna_e_areial/ex1_landsat_seco.jpg",
@@ -2351,7 +2351,7 @@ window.CHAVE = {
    "observacoes": [
     "Heterogeneidade e rugosidade alta com resposta baixa ao NDVI. Forma geralmente irregular e próxima de estradas bem definidas com manchas de tamanhos variados."
    ],
-   "pagina": 81,
+   "pagina": 50,
    "exemplos": [
     {
      "lat": -16.2658,
@@ -2366,7 +2366,7 @@ window.CHAVE = {
      "limitacao": [
       "Bairros muito arborizados, loteamentos não ocupados e pequenos núcleos rurais são difíceis de delimitar. Telhados e solo exposto podem ser confundidos com Mineração ou Outras Áreas não Vegetadas."
      ],
-     "pagina": 82,
+     "pagina": 50,
      "imagens": [
       {
        "src": "img/cerrado/area_urbana/ex1_landsat_seco.jpg",
@@ -2401,7 +2401,7 @@ window.CHAVE = {
    "observacoes": [
     "No cerrado geralmente serão encontradas áreas de mineração de grande porte com áreas muito grandes abertas."
    ],
-   "pagina": 83,
+   "pagina": 51,
    "exemplos": [
     {
      "lat": -19.8805,
@@ -2416,7 +2416,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Outras Áreas não Vegetadas, solo exposto e áreas urbanas em expansão. Pela legenda, a mineração subterrânea ou subaquática não é detectável."
      ],
-     "pagina": 84,
+     "pagina": 51,
      "imagens": [
       {
        "src": "img/cerrado/mineracao/ex1_landsat_seco.jpg",
@@ -2451,7 +2451,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente são áreas de caráter antrópico que podem responder de forma semelhante a solo exposto de forma homogênea, porém pode ser facilmente confundida com afloramento rochoso, areia, praia ou duna."
    ],
-   "pagina": 87,
+   "pagina": 53,
    "exemplos": [
     {
      "lat": -18.15866,
@@ -2466,7 +2466,7 @@ window.CHAVE = {
      "limitacao": [
       "É uma classe residual: reúne superfícies não vegetadas que não se encaixam nas demais. Por isso, confunde-se com Mineração, Área Urbanizada, Praia, Duna e Areal, Afloramento Rochoso e lavouras em solo exposto."
      ],
-     "pagina": 88,
+     "pagina": 53,
      "imagens": [
       {
        "src": "img/cerrado/outras_areas_nao_vegetadas/ex1_landsat_seco.jpg",
@@ -2506,7 +2506,7 @@ window.CHAVE = {
      "limitacao": [
       "É uma classe residual: reúne superfícies não vegetadas que não se encaixam nas demais. Por isso, confunde-se com Mineração, Área Urbanizada, Praia, Duna e Areal, Afloramento Rochoso e lavouras em solo exposto."
      ],
-     "pagina": 89,
+     "pagina": 54,
      "imagens": [
       {
        "src": "img/cerrado/outras_areas_nao_vegetadas/ex2_landsat_seco.jpg",
@@ -2541,7 +2541,7 @@ window.CHAVE = {
    "observacoes": [
     "NDVI abaixo de 0 e com mudança no fluxo hídrico conforme o período sazonal."
    ],
-   "pagina": 90,
+   "pagina": 55,
    "exemplos": [
     {
      "lat": -14.839366,
@@ -2556,7 +2556,7 @@ window.CHAVE = {
      "limitacao": [
       "A lâmina d'água varia entre seca e cheia. Rios estreitos (< 30 m) e lagos pequenos podem não aparecer. Água turva ou coberta por plantas aquáticas pode parecer solo ou vegetação."
      ],
-     "pagina": 91,
+     "pagina": 55,
      "imagens": [
       {
        "src": "img/cerrado/rio_lago_e_oceano/ex1_landsat_seco.jpg",
@@ -2591,7 +2591,7 @@ window.CHAVE = {
    "observacoes": [
     "Áreas fechadas como tanques para criação de peixes, geralmente em barragens artificiais podendo ter mais tanques próximos."
    ],
-   "pagina": 92,
+   "pagina": 56,
    "exemplos": [
     {
      "lat": -3.642245,
@@ -2606,7 +2606,7 @@ window.CHAVE = {
      "limitacao": [
       "Tanques escavados parecem pequenos reservatórios e açudes (Rio, Lago e Oceano) e salinas. Tanques pequenos ficam abaixo da resolução de 30 m. O formato retangular e o agrupamento dos tanques ajudam."
      ],
-     "pagina": 93,
+     "pagina": 56,
      "imagens": [
       {
        "src": "img/cerrado/aquicultura/ex1_landsat_seco.jpg",
@@ -2641,7 +2641,7 @@ window.CHAVE = {
    "observacoes": [
     "Dossel contínuo com possível influência de sazonalidade em algumas formações decíduas ou semidecíduas."
    ],
-   "pagina": 95,
+   "pagina": 58,
    "exemplos": [
     {
      "lat": -10.2827,
@@ -2656,7 +2656,7 @@ window.CHAVE = {
      "limitacao": [
       "O limite com a Formação Savânica é gradual (dossel mais aberto). Em florestas estacionais, a queda das folhas no período seco reduz o NDVI e pode lembrar savana. Florestas secundárias jovens, degradadas ou com corte seletivo são difíceis de separar da floresta madura na resolução de 10–30 m."
      ],
-     "pagina": 96,
+     "pagina": 58,
      "imagens": [
       {
        "src": "img/caatinga/formacao_florestal/ex1_landsat_seco.jpg",
@@ -2691,7 +2691,7 @@ window.CHAVE = {
    "observacoes": [
     "Tipo de vegetação com predomínio de espécies arbustivas e de porte baixo que não formam dossel."
    ],
-   "pagina": 97,
+   "pagina": 59,
    "exemplos": [
     {
      "lat": -8.7326,
@@ -2706,7 +2706,7 @@ window.CHAVE = {
      "limitacao": [
       "A densidade de árvores varia de forma contínua, por isso os limites com Formação Florestal e Formação Campestre são subjetivos. No período seco, a resposta se aproxima da de pastagem. Comparar as imagens de seca e de chuva e a série de NDVI."
      ],
-     "pagina": 98,
+     "pagina": 59,
      "imagens": [
       {
        "src": "img/caatinga/formacao_savanica/ex1_landsat_seco.jpg",
@@ -2741,7 +2741,7 @@ window.CHAVE = {
    "observacoes": [
     "Sempre próximo de zonas costeiras e tende a ter uma resposta de vermelho intenso que se difere da vegetação padrão. Geralmente associadas a outras classes como apicum, rios, lagos e oceanos."
    ],
-   "pagina": 99,
+   "pagina": 60,
    "exemplos": [
     {
      "lat": -3.724858,
@@ -2756,7 +2756,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundido com Floresta Alagável e Restinga Arbórea. Os limites com Apicum e com a água variam com a maré. Usar o contexto estuarino."
      ],
-     "pagina": 100,
+     "pagina": 60,
      "imagens": [
       {
        "src": "img/caatinga/mangue/ex1_landsat_seco.jpg",
@@ -2791,7 +2791,7 @@ window.CHAVE = {
    "observacoes": [
     "Pouca ou nenhuma presença de árvores, geralmente composta por arbustos e gramíneas de forma heterogênea. NDVI varia entre 0,2 e 0,5."
    ],
-   "pagina": 101,
+   "pagina": 61,
    "exemplos": [
     {
      "lat": -13.262857,
@@ -2806,7 +2806,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Pastagem, principalmente pastagem em campo nativo ou com gramíneas exóticas. A separação depende de sinais de manejo (cercas, bebedouros, talhões) e do histórico da área. Queimadas e senescência no período seco alteram a resposta espectral."
      ],
-     "pagina": 102,
+     "pagina": 61,
      "imagens": [
       {
        "src": "img/caatinga/formacao_campestre/ex1_landsat_seco.jpg",
@@ -2841,7 +2841,7 @@ window.CHAVE = {
    "observacoes": [
     "Formação específica da caatinga em que a formação da vegetação se adequou ao uso antrópico e chegou em equilíbrio."
    ],
-   "pagina": 103,
+   "pagina": 62,
    "exemplos": [
     {
      "lat": -9.7131,
@@ -2856,7 +2856,7 @@ window.CHAVE = {
      "limitacao": [
       "Os limites com Formação Savânica e Formação Campestre são graduais. No período seco a vegetação perde folhas e se aproxima da resposta de pastagem ou solo exposto."
      ],
-     "pagina": 104,
+     "pagina": 62,
      "imagens": [
       {
        "src": "img/caatinga/formacao_herbaceo_arbustiva/ex1_landsat_seco.jpg",
@@ -2891,7 +2891,7 @@ window.CHAVE = {
    "observacoes": [
     "Vegetação herbácea e arbustiva que se encontra na areia."
    ],
-   "pagina": 105,
+   "pagina": 63,
    "exemplos": [
     {
      "lat": -4.13681,
@@ -2906,7 +2906,7 @@ window.CHAVE = {
      "limitacao": [
       "Quando a cobertura é esparsa, confunde-se com Formação Campestre e com Praia, Duna e Areal. Depende do contexto costeiro (cordões arenosos)."
      ],
-     "pagina": 106,
+     "pagina": 63,
      "imagens": [
       {
        "src": "img/caatinga/restinga_herbacea/ex1_landsat_seco.jpg",
@@ -2946,7 +2946,7 @@ window.CHAVE = {
      "limitacao": [
       "Quando a cobertura é esparsa, confunde-se com Formação Campestre e com Praia, Duna e Areal. Depende do contexto costeiro (cordões arenosos)."
      ],
-     "pagina": 107,
+     "pagina": 64,
      "imagens": [
       {
        "src": "img/caatinga/restinga_herbacea/ex2_landsat_seco.jpg",
@@ -2981,7 +2981,7 @@ window.CHAVE = {
    "observacoes": [
     "Variando entre tons de cinza, azul ou roxo em composições falsa cor, está ligado a zonas de mangue, com salinidade alta e pouca vegetação."
    ],
-   "pagina": 108,
+   "pagina": 65,
    "exemplos": [
     {
      "lat": -3.205388,
@@ -2996,7 +2996,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Praia, Duna e Areal, Outras Áreas não Vegetadas, salinas e tanques de aquicultura. Os limites com o mangue e com a água variam com a maré."
      ],
-     "pagina": 109,
+     "pagina": 65,
      "imagens": [
       {
        "src": "img/caatinga/apicum/ex1_landsat_seco.jpg",
@@ -3031,7 +3031,7 @@ window.CHAVE = {
    "observacoes": [
     "Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno. Pode apresentar vegetação rupestre."
    ],
-   "pagina": 110,
+   "pagina": 66,
    "exemplos": [
     {
      "lat": -11.160938,
@@ -3047,7 +3047,7 @@ window.CHAVE = {
      "limitacao": [
       "Afloramentos pequenos ou entremeados de vegetação ficam abaixo da resolução de 30 m e se misturam com Formação Campestre ou Savânica. A rocha exposta pode lembrar solo exposto ou Outras Áreas não Vegetadas."
      ],
-     "pagina": 111,
+     "pagina": 66,
      "imagens": [
       {
        "src": "img/caatinga/afloramento_rochoso/ex1_landsat_seco.jpg",
@@ -3082,7 +3082,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo."
    ],
-   "pagina": 112,
+   "pagina": 67,
    "exemplos": [
     {
      "lat": -9.8354,
@@ -3097,7 +3097,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
      ],
-     "pagina": 113,
+     "pagina": 67,
      "imagens": [
       {
        "src": "img/caatinga/pastagem/ex1_landsat_seco.jpg",
@@ -3137,7 +3137,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
      ],
-     "pagina": 114,
+     "pagina": 68,
      "imagens": [
       {
        "src": "img/caatinga/pastagem/ex2_landsat_seco.jpg",
@@ -3172,7 +3172,7 @@ window.CHAVE = {
    "observacoes": [
     "Formato regular, homogênea e os picos podem variar de acordo com os cultivos que forem feitos, variando de 0,2 a 0,7 nos valores de NDVI."
    ],
-   "pagina": 115,
+   "pagina": 69,
    "exemplos": [
     {
      "lat": -5.192677,
@@ -3187,7 +3187,7 @@ window.CHAVE = {
      "limitacao": [
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 116,
+     "pagina": 69,
      "imagens": [
       {
        "src": "img/caatinga/cultivo_temporario/ex1_landsat_seco.jpg",
@@ -3227,7 +3227,7 @@ window.CHAVE = {
      "limitacao": [
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 117,
+     "pagina": 70,
      "imagens": [
       {
        "src": "img/caatinga/cultivo_temporario/ex2_landsat_seco.jpg",
@@ -3268,7 +3268,7 @@ window.CHAVE = {
      "limitacao": [
       "A separação de outras lavouras temporárias e de pastagem depende do ciclo longo (colheita anual e rebrota) na série de NDVI. Áreas em reforma ou recém-colhidas parecem solo exposto."
      ],
-     "pagina": 118,
+     "pagina": 71,
      "imagens": [
       {
        "src": "img/caatinga/cultivo_temporario/ex3_landsat_seco.jpg",
@@ -3310,7 +3310,7 @@ window.CHAVE = {
       "Para identificar o tipo de cultivo é necessário usar mais de duas imagens por ano.",
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 119,
+     "pagina": 72,
      "imagens": [
       {
        "src": "img/caatinga/cultivo_temporario/ex4_landsat_seco.jpg",
@@ -3345,7 +3345,7 @@ window.CHAVE = {
    "observacoes": [
     "Podem apresentar também tonalidades menos vibrantes, pouco mais intenso do que uma pastagem cultivada."
    ],
-   "pagina": 120,
+   "pagina": 73,
    "exemplos": [
     {
      "lat": -12.41564,
@@ -3361,7 +3361,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundida com Silvicultura e com Formação Savânica ou Florestal (pomares adultos, café sombreado, dendê), e com Pastagem nas fases iniciais. As linhas de plantio geralmente só aparecem em imagens de alta resolução."
      ],
-     "pagina": 121,
+     "pagina": 73,
      "imagens": [
       {
        "src": "img/caatinga/cultivo_perene/ex1_landsat_seco.jpg",
@@ -3401,7 +3401,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundida com Silvicultura e com Formação Savânica ou Florestal (pomares adultos, café sombreado, dendê), e com Pastagem nas fases iniciais. As linhas de plantio geralmente só aparecem em imagens de alta resolução."
      ],
-     "pagina": 122,
+     "pagina": 74,
      "imagens": [
       {
        "src": "img/caatinga/cultivo_perene/ex2_landsat_seco.jpg",
@@ -3442,7 +3442,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundido com Citrus, outras lavouras perenes, Silvicultura jovem e Formação Savânica. As linhas de plantio geralmente só aparecem em imagens de alta resolução."
      ],
-     "pagina": 123,
+     "pagina": 75,
      "imagens": [
       {
        "src": "img/caatinga/cultivo_perene/ex3_landsat_seco.jpg",
@@ -3477,7 +3477,7 @@ window.CHAVE = {
    "observacoes": [
     "Resposta semelhante a vegetação padrão entretanto é homogênea e plantada de forma padronizada com altura maior do que a vegetação natural."
    ],
-   "pagina": 124,
+   "pagina": 76,
    "exemplos": [
     {
      "lat": -13.186961,
@@ -3492,7 +3492,7 @@ window.CHAVE = {
      "limitacao": [
       "Plantios jovens ou recém-cortados parecem pastagem ou solo exposto. Plantios adultos parecem floresta. Usar o formato dos talhões, os carreadores e a série histórica (corte e rebrota)."
      ],
-     "pagina": 125,
+     "pagina": 76,
      "imagens": [
       {
        "src": "img/caatinga/silvicultura/ex1_landsat_seco.jpg",
@@ -3527,7 +3527,7 @@ window.CHAVE = {
    "observacoes": [
     "Resposta entre tons de violeta e branco nas imagens falsa cor. Geralmente localizadas próximas a costa litorânea e recursos hídricos."
    ],
-   "pagina": 126,
+   "pagina": 77,
    "exemplos": [
     {
      "lat": -4.13974,
@@ -3542,7 +3542,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Outras Áreas não Vegetadas, Apicum e Restinga Herbácea esparsa. O areal (Pampa) pode lembrar o solo exposto de lavouras."
      ],
-     "pagina": 127,
+     "pagina": 77,
      "imagens": [
       {
        "src": "img/caatinga/praia_duna_e_areial/ex1_landsat_seco.jpg",
@@ -3577,7 +3577,7 @@ window.CHAVE = {
    "observacoes": [
     "Heterogeneidade e rugosidade alta com resposta baixa ao NDVI. Forma geralmente irregular e próxima de estradas bem definidas com manchas de tamanhos variados."
    ],
-   "pagina": 128,
+   "pagina": 78,
    "exemplos": [
     {
      "lat": -9.37733,
@@ -3592,7 +3592,7 @@ window.CHAVE = {
      "limitacao": [
       "Bairros muito arborizados, loteamentos não ocupados e pequenos núcleos rurais são difíceis de delimitar. Telhados e solo exposto podem ser confundidos com Mineração ou Outras Áreas não Vegetadas."
      ],
-     "pagina": 129,
+     "pagina": 78,
      "imagens": [
       {
        "src": "img/caatinga/area_urbana/ex1_landsat_seco.jpg",
@@ -3627,7 +3627,7 @@ window.CHAVE = {
    "observacoes": [
     "Na Caatinga geralmente serão encontradas áreas de mineração de grande porte com áreas grandes abertas."
    ],
-   "pagina": 130,
+   "pagina": 79,
    "exemplos": [
     {
      "lat": -11.450972,
@@ -3642,7 +3642,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Outras Áreas não Vegetadas, solo exposto e áreas urbanas em expansão. Pela legenda, a mineração subterrânea ou subaquática não é detectável."
      ],
-     "pagina": 131,
+     "pagina": 79,
      "imagens": [
       {
        "src": "img/caatinga/mineracao/ex1_landsat_seco.jpg",
@@ -3677,7 +3677,7 @@ window.CHAVE = {
    "observacoes": [
     "Sistema de energia sustentável. Possível observar o padrão de alinhamento das placas."
    ],
-   "pagina": 132,
+   "pagina": 80,
    "exemplos": [
     {
      "lat": -9.6985,
@@ -3692,7 +3692,7 @@ window.CHAVE = {
      "limitacao": [
       "Pela legenda, a classe considera instalações de médio a grande porte voltadas à comercialização da energia: geração distribuída (telhados) e instalações pequenas não entram. Na resolução de 30 m, os painéis podem ser confundidos com Outras Áreas não Vegetadas ou área urbana."
      ],
-     "pagina": 133,
+     "pagina": 80,
      "imagens": [
       {
        "src": "img/caatinga/usina_fotovoltaica/ex1_landsat_seco.jpg",
@@ -3727,7 +3727,7 @@ window.CHAVE = {
    "observacoes": [
     "É possível observar linhas com largura variando (entre pontos sem e com turbinas eólicas) o que torna possível observar em composição falsa cor. O sombreamento causado pela turbina também torna possível identificar o padrão."
    ],
-   "pagina": 134,
+   "pagina": 81,
    "exemplos": [
     {
      "lat": -4.7385,
@@ -3742,7 +3742,7 @@ window.CHAVE = {
      "limitacao": [
       "Classe beta na Coleção 11. As torres são pequenas demais para a resolução de 10–30 m; o que aparece são as estradas de acesso e as bases. A área entre as torres mantém a cobertura original (vegetação, pastagem ou lavoura). Usar imagens de alta resolução."
      ],
-     "pagina": 135,
+     "pagina": 81,
      "imagens": [
       {
        "src": "img/caatinga/parque_eolico/ex1_landsat_seco.jpg",
@@ -3777,7 +3777,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente são áreas de caráter antrópico que podem responder de forma semelhante a solo exposto de forma homogênea, porém pode ser facilmente confundida com afloramento rochoso, areia, praia ou duna."
    ],
-   "pagina": 136,
+   "pagina": 82,
    "exemplos": [
     {
      "lat": -8.948477,
@@ -3792,7 +3792,7 @@ window.CHAVE = {
      "limitacao": [
       "É uma classe residual: reúne superfícies não vegetadas que não se encaixam nas demais. Por isso, confunde-se com Mineração, Área Urbanizada, Praia, Duna e Areal, Afloramento Rochoso e lavouras em solo exposto."
      ],
-     "pagina": 137,
+     "pagina": 82,
      "imagens": [
       {
        "src": "img/caatinga/outras_areas_nao_vegetadas/ex1_landsat_seco.jpg",
@@ -3832,7 +3832,7 @@ window.CHAVE = {
      "limitacao": [
       "É uma classe residual: reúne superfícies não vegetadas que não se encaixam nas demais. Por isso, confunde-se com Mineração, Área Urbanizada, Praia, Duna e Areal, Afloramento Rochoso e lavouras em solo exposto."
      ],
-     "pagina": 138,
+     "pagina": 83,
      "imagens": [
       {
        "src": "img/caatinga/outras_areas_nao_vegetadas/ex2_landsat_seco.jpg",
@@ -3867,7 +3867,7 @@ window.CHAVE = {
    "observacoes": [
     "Curso hídrico de fluxo contínuo com a borda composta por uma variação de espécies arbustivas e florestais."
    ],
-   "pagina": 139,
+   "pagina": 84,
    "exemplos": [
     {
      "lat": -9.932553,
@@ -3882,7 +3882,7 @@ window.CHAVE = {
      "limitacao": [
       "A lâmina d'água varia entre seca e cheia. Rios estreitos (< 30 m) e lagos pequenos podem não aparecer. Água turva ou coberta por plantas aquáticas pode parecer solo ou vegetação."
      ],
-     "pagina": 140,
+     "pagina": 84,
      "imagens": [
       {
        "src": "img/caatinga/rio_lago_e_oceano/ex1_landsat_seco.jpg",
@@ -3917,7 +3917,7 @@ window.CHAVE = {
    "observacoes": [
     "Áreas fechadas como tanques para criação de peixes, geralmente em barragens artificiais podendo ter mais tanques próximos."
    ],
-   "pagina": 141,
+   "pagina": 85,
    "exemplos": [
     {
      "lat": -4.981664,
@@ -3932,7 +3932,7 @@ window.CHAVE = {
      "limitacao": [
       "Tanques escavados parecem pequenos reservatórios e açudes (Rio, Lago e Oceano) e salinas. Tanques pequenos ficam abaixo da resolução de 30 m. O formato retangular e o agrupamento dos tanques ajudam."
      ],
-     "pagina": 142,
+     "pagina": 85,
      "imagens": [
       {
        "src": "img/caatinga/aquicultura/ex1_landsat_seco.jpg",
@@ -3967,7 +3967,7 @@ window.CHAVE = {
    "observacoes": [
     "Formação florestal de copa alta com resposta constantemente alta e em parte das florestas não tem perda folha."
    ],
-   "pagina": 144,
+   "pagina": 87,
    "exemplos": [
     {
      "lat": -6.71115,
@@ -3982,7 +3982,7 @@ window.CHAVE = {
      "limitacao": [
       "O limite com a Formação Savânica é gradual (dossel mais aberto). Em florestas estacionais, a queda das folhas no período seco reduz o NDVI e pode lembrar savana. Florestas secundárias jovens, degradadas ou com corte seletivo são difíceis de separar da floresta madura na resolução de 10–30 m."
      ],
-     "pagina": 145,
+     "pagina": 87,
      "imagens": [
       {
        "src": "img/mata_atlantica/formacao_florestal/ex1_landsat_seco.jpg",
@@ -4017,7 +4017,7 @@ window.CHAVE = {
    "observacoes": [
     "Presença de vegetação herbácea e arbustiva maior com densidade de árvores, não fecha copas altas e pode variar densidade do componente florestal. Resposta variando entre 0,4 e 0,6 no NDVI."
    ],
-   "pagina": 146,
+   "pagina": 88,
    "exemplos": [
     {
      "lat": -5.601464,
@@ -4032,7 +4032,7 @@ window.CHAVE = {
      "limitacao": [
       "A densidade de árvores varia de forma contínua, por isso os limites com Formação Florestal e Formação Campestre são subjetivos. No período seco, a resposta se aproxima da de pastagem. Comparar as imagens de seca e de chuva e a série de NDVI."
      ],
-     "pagina": 147,
+     "pagina": 88,
      "imagens": [
       {
        "src": "img/mata_atlantica/formacao_savanica/ex1_landsat_seco.jpg",
@@ -4067,7 +4067,7 @@ window.CHAVE = {
    "observacoes": [
     "Sempre próximo de zonas costeiras e tende a ter uma resposta de vermelho intenso que se difere da vegetação padrão. Geralmente associadas a outras classes como apicum, rios, lagos e oceanos."
    ],
-   "pagina": 148,
+   "pagina": 89,
    "exemplos": [
     {
      "lat": -7.378189,
@@ -4082,7 +4082,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundido com Floresta Alagável e Restinga Arbórea. Os limites com Apicum e com a água variam com a maré. Usar o contexto estuarino."
      ],
-     "pagina": 149,
+     "pagina": 89,
      "imagens": [
       {
        "src": "img/mata_atlantica/mangue/ex1_landsat_seco.jpg",
@@ -4117,7 +4117,7 @@ window.CHAVE = {
    "observacoes": [
     "Formações florestais que se estabelecem sobre solos arenosos ou sobre dunas na zona costeira."
    ],
-   "pagina": 150,
+   "pagina": 90,
    "exemplos": [
     {
      "lat": -24.593241,
@@ -4132,7 +4132,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundida com Formação Florestal e com Mangue. A separação depende do contexto (cordões arenosos costeiros) mais do que da resposta espectral."
      ],
-     "pagina": 151,
+     "pagina": 90,
      "imagens": [
       {
        "src": "img/mata_atlantica/restinga_arborea/ex1_landsat_seco.jpg",
@@ -4167,7 +4167,7 @@ window.CHAVE = {
    "observacoes": [
     "Relevo montanhoso e altas altitudes, uma das características da Mata Atlântica. NDVI médio, típico de gramínea."
    ],
-   "pagina": 152,
+   "pagina": 91,
    "exemplos": [
     {
      "lat": -21.456896,
@@ -4182,7 +4182,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Pastagem, principalmente pastagem em campo nativo ou com gramíneas exóticas. A separação depende de sinais de manejo (cercas, bebedouros, talhões) e do histórico da área. Queimadas e senescência no período seco alteram a resposta espectral."
      ],
-     "pagina": 153,
+     "pagina": 91,
      "imagens": [
       {
        "src": "img/mata_atlantica/formacao_campestre/ex1_landsat_seco.jpg",
@@ -4217,7 +4217,7 @@ window.CHAVE = {
    "observacoes": [
     "Área que sazonalmente sofre alagamento ou se encontra alagada quase o ano inteiro."
    ],
-   "pagina": 154,
+   "pagina": 92,
    "exemplos": [
     {
      "lat": -15.95635,
@@ -4232,7 +4232,7 @@ window.CHAVE = {
      "limitacao": [
       "A inundação é sazonal: no período seco a área pode parecer Formação Campestre ou Pastagem e, na cheia, água. Comparar as imagens de seca e de chuva."
      ],
-     "pagina": 155,
+     "pagina": 92,
      "imagens": [
       {
        "src": "img/mata_atlantica/campo_alagado_e_area_pantanosa/ex1_landsat_seco.jpg",
@@ -4267,7 +4267,7 @@ window.CHAVE = {
    "observacoes": [
     "Vegetação herbácea e arbustiva que se encontra em região de areial."
    ],
-   "pagina": 156,
+   "pagina": 93,
    "exemplos": [
     {
      "lat": -5.258942,
@@ -4282,7 +4282,7 @@ window.CHAVE = {
      "limitacao": [
       "Quando a cobertura é esparsa, confunde-se com Formação Campestre e com Praia, Duna e Areal. Depende do contexto costeiro (cordões arenosos)."
      ],
-     "pagina": 157,
+     "pagina": 93,
      "imagens": [
       {
        "src": "img/mata_atlantica/restinga_herbacea/ex1_landsat_seco.jpg",
@@ -4317,7 +4317,7 @@ window.CHAVE = {
    "observacoes": [
     "Coloração indicativa de ausência de vegetação e presença de umidade. NDVI baixo e constante."
    ],
-   "pagina": 158,
+   "pagina": 94,
    "exemplos": [
     {
      "lat": -7.68037446,
@@ -4332,7 +4332,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Praia, Duna e Areal, Outras Áreas não Vegetadas, salinas e tanques de aquicultura. Os limites com o mangue e com a água variam com a maré."
      ],
-     "pagina": 159,
+     "pagina": 94,
      "imagens": [
       {
        "src": "img/mata_atlantica/apicum/ex1_landsat_seco.jpg",
@@ -4367,7 +4367,7 @@ window.CHAVE = {
    "observacoes": [
     "Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno. Pode apresentar vegetação rupestre."
    ],
-   "pagina": 160,
+   "pagina": 95,
    "exemplos": [
     {
      "lat": -18.3555,
@@ -4383,7 +4383,7 @@ window.CHAVE = {
      "limitacao": [
       "Afloramentos pequenos ou entremeados de vegetação ficam abaixo da resolução de 30 m e se misturam com Formação Campestre ou Savânica. A rocha exposta pode lembrar solo exposto ou Outras Áreas não Vegetadas."
      ],
-     "pagina": 161,
+     "pagina": 95,
      "imagens": [
       {
        "src": "img/mata_atlantica/afloramento_rochoso/ex1_landsat_seco.jpg",
@@ -4418,7 +4418,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente apresentam forma geométrica, proximidade com bebedouros e manejo."
    ],
-   "pagina": 162,
+   "pagina": 96,
    "exemplos": [
     {
      "lat": -8.39774,
@@ -4433,7 +4433,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
      ],
-     "pagina": 163,
+     "pagina": 96,
      "imagens": [
       {
        "src": "img/mata_atlantica/pastagem/ex1_landsat_seco.jpg",
@@ -4468,7 +4468,7 @@ window.CHAVE = {
    "observacoes": [
     "Formato regular, homogênea e os picos podem variar de acordo com os cultivos que forem feitos, variando de 0,2 a 0,7 nos valores de NDVI."
    ],
-   "pagina": 164,
+   "pagina": 97,
    "exemplos": [
     {
      "lat": -7.019031,
@@ -4483,7 +4483,7 @@ window.CHAVE = {
      "limitacao": [
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 165,
+     "pagina": 97,
      "imagens": [
       {
        "src": "img/mata_atlantica/cultivo_temporario/ex1_landsat_seco.jpg",
@@ -4524,7 +4524,7 @@ window.CHAVE = {
      "limitacao": [
       "A separação de outras lavouras temporárias e de pastagem depende do ciclo longo (colheita anual e rebrota) na série de NDVI. Áreas em reforma ou recém-colhidas parecem solo exposto."
      ],
-     "pagina": 166,
+     "pagina": 98,
      "imagens": [
       {
        "src": "img/mata_atlantica/cultivo_temporario/ex2_landsat_seco.jpg",
@@ -4566,7 +4566,7 @@ window.CHAVE = {
       "Para identificar o tipo de cultivo é necessário usar mais de duas imagens por ano.",
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 167,
+     "pagina": 99,
      "imagens": [
       {
        "src": "img/mata_atlantica/cultivo_temporario/ex3_landsat_seco.jpg",
@@ -4607,7 +4607,7 @@ window.CHAVE = {
      "limitacao": [
       "O arroz irrigado por inundação pode parecer água ou Campo Alagado no início do ciclo. O arroz de sequeiro é difícil de separar das outras lavouras temporárias sem informação de campo."
      ],
-     "pagina": 168,
+     "pagina": 100,
      "imagens": [
       {
        "src": "img/mata_atlantica/cultivo_temporario/ex4_landsat_seco.jpg",
@@ -4642,7 +4642,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente tem período maior do que de uma lavoura temporária e a resposta se torna mais constante. Costuma ter tonalidade mais clara do que uma silvicultura."
    ],
-   "pagina": 169,
+   "pagina": 101,
    "exemplos": [
     {
      "lat": -5.58043,
@@ -4657,7 +4657,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundida com Silvicultura e com Formação Savânica ou Florestal (pomares adultos, café sombreado, dendê), e com Pastagem nas fases iniciais. As linhas de plantio geralmente só aparecem em imagens de alta resolução."
      ],
-     "pagina": 170,
+     "pagina": 101,
      "imagens": [
       {
        "src": "img/mata_atlantica/cultivo_perene/ex1_landsat_seco.jpg",
@@ -4698,7 +4698,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundido com Citrus, outras lavouras perenes, Silvicultura jovem e Formação Savânica. As linhas de plantio geralmente só aparecem em imagens de alta resolução."
      ],
-     "pagina": 171,
+     "pagina": 102,
      "imagens": [
       {
        "src": "img/mata_atlantica/cultivo_perene/ex2_landsat_seco.jpg",
@@ -4739,7 +4739,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundido com Café, outras lavouras perenes e Silvicultura jovem. As linhas de plantio geralmente só aparecem em imagens de alta resolução."
      ],
-     "pagina": 172,
+     "pagina": 103,
      "imagens": [
       {
        "src": "img/mata_atlantica/cultivo_perene/ex3_landsat_seco.jpg",
@@ -4774,7 +4774,7 @@ window.CHAVE = {
    "observacoes": [
     "Delimitação com textura lisa (para este nível de detalhe da imagem) e homogênea; ver a diferença em relação à formação florestal ao lado. NDVI baixo com aumento para acima de 0,8, indicando o cultivo de espécie arbórea. Esse formato de silvicultura em meio a formações florestais é comum no bioma Mata Atlântica."
    ],
-   "pagina": 173,
+   "pagina": 104,
    "exemplos": [
     {
      "lat": -12.18596564,
@@ -4789,7 +4789,7 @@ window.CHAVE = {
      "limitacao": [
       "Plantios jovens ou recém-cortados parecem pastagem ou solo exposto. Plantios adultos parecem floresta. Usar o formato dos talhões, os carreadores e a série histórica (corte e rebrota)."
      ],
-     "pagina": 174,
+     "pagina": 104,
      "imagens": [
       {
        "src": "img/mata_atlantica/silvicultura/ex1_landsat_seco.jpg",
@@ -4830,7 +4830,7 @@ window.CHAVE = {
      "limitacao": [
       "Plantios jovens ou recém-cortados parecem pastagem ou solo exposto. Plantios adultos parecem floresta. Usar o formato dos talhões, os carreadores e a série histórica (corte e rebrota)."
      ],
-     "pagina": 175,
+     "pagina": 105,
      "imagens": [
       {
        "src": "img/mata_atlantica/silvicultura/ex2_landsat_seco.jpg",
@@ -4865,7 +4865,7 @@ window.CHAVE = {
    "observacoes": [
     "Resposta entre tons de violeta e branco nas imagens falsa cor. Geralmente localizadas próximas a costa litorânea e recursos hídricos."
    ],
-   "pagina": 176,
+   "pagina": 106,
    "exemplos": [
     {
      "lat": -12.323192,
@@ -4880,7 +4880,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Outras Áreas não Vegetadas, Apicum e Restinga Herbácea esparsa. O areal (Pampa) pode lembrar o solo exposto de lavouras."
      ],
-     "pagina": 177,
+     "pagina": 106,
      "imagens": [
       {
        "src": "img/mata_atlantica/praia_duna_e_areial/ex1_landsat_seco.jpg",
@@ -4915,7 +4915,7 @@ window.CHAVE = {
    "observacoes": [
     "Heterogeneidade e rugosidade alta com resposta baixa ao NDVI. Forma geralmente irregular e próxima de estradas bem definidas com manchas de tamanhos variados."
    ],
-   "pagina": 178,
+   "pagina": 107,
    "exemplos": [
     {
      "lat": -21.795433,
@@ -4930,7 +4930,7 @@ window.CHAVE = {
      "limitacao": [
       "Bairros muito arborizados, loteamentos não ocupados e pequenos núcleos rurais são difíceis de delimitar. Telhados e solo exposto podem ser confundidos com Mineração ou Outras Áreas não Vegetadas."
      ],
-     "pagina": 179,
+     "pagina": 107,
      "imagens": [
       {
        "src": "img/mata_atlantica/area_urbana/ex1_landsat_seco.jpg",
@@ -4965,7 +4965,7 @@ window.CHAVE = {
    "observacoes": [
     "NDVI abaixo de 0,15 aponta ausência de vegetação. Manchas de solo exposto e lagoas próximas indicam a atividade de mineração."
    ],
-   "pagina": 180,
+   "pagina": 108,
    "exemplos": [
     {
      "lat": -23.657,
@@ -4980,7 +4980,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Outras Áreas não Vegetadas, solo exposto e áreas urbanas em expansão. Pela legenda, a mineração subterrânea ou subaquática não é detectável."
      ],
-     "pagina": 181,
+     "pagina": 108,
      "imagens": [
       {
        "src": "img/mata_atlantica/mineracao/ex1_landsat_seco.jpg",
@@ -5015,7 +5015,7 @@ window.CHAVE = {
    "observacoes": [
     "É possível observar linhas com largura variando (entre pontos sem e com turbinas eólicas) o que torna possível observar em composição falsa cor. O sombreamento causado pela turbina também torna possível identificar o padrão."
    ],
-   "pagina": 182,
+   "pagina": 109,
    "exemplos": [
     {
      "lat": -6.567678,
@@ -5030,7 +5030,7 @@ window.CHAVE = {
      "limitacao": [
       "Classe beta na Coleção 11. As torres são pequenas demais para a resolução de 10–30 m; o que aparece são as estradas de acesso e as bases. A área entre as torres mantém a cobertura original (vegetação, pastagem ou lavoura). Usar imagens de alta resolução."
      ],
-     "pagina": 183,
+     "pagina": 109,
      "imagens": [
       {
        "src": "img/mata_atlantica/parque_eolico/ex1_landsat_seco.jpg",
@@ -5065,7 +5065,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente são áreas de caráter antrópico que podem responder de forma semelhante a solo exposto de forma homogênea, porém pode ser facilmente confundida com afloramento rochoso, areia, praia ou duna."
    ],
-   "pagina": 184,
+   "pagina": 110,
    "exemplos": [
     {
      "lat": -20.543164,
@@ -5080,7 +5080,7 @@ window.CHAVE = {
      "limitacao": [
       "É uma classe residual: reúne superfícies não vegetadas que não se encaixam nas demais. Por isso, confunde-se com Mineração, Área Urbanizada, Praia, Duna e Areal, Afloramento Rochoso e lavouras em solo exposto."
      ],
-     "pagina": 185,
+     "pagina": 110,
      "imagens": [
       {
        "src": "img/mata_atlantica/outras_areas_nao_vegetadas/ex1_landsat_seco.jpg",
@@ -5115,7 +5115,7 @@ window.CHAVE = {
    "observacoes": [
     "Apresenta valores de NDVI menores que 0."
    ],
-   "pagina": 186,
+   "pagina": 111,
    "exemplos": [
     {
      "lat": -22.826497,
@@ -5130,7 +5130,7 @@ window.CHAVE = {
      "limitacao": [
       "A lâmina d'água varia entre seca e cheia. Rios estreitos (< 30 m) e lagos pequenos podem não aparecer. Água turva ou coberta por plantas aquáticas pode parecer solo ou vegetação."
      ],
-     "pagina": 187,
+     "pagina": 111,
      "imagens": [
       {
        "src": "img/mata_atlantica/rio_lago_e_oceano/ex1_landsat_seco.jpg",
@@ -5165,7 +5165,7 @@ window.CHAVE = {
    "observacoes": [
     "Área referente a atividades aquícolas."
    ],
-   "pagina": 188,
+   "pagina": 112,
    "exemplos": [
     {
      "lat": -13.352748,
@@ -5180,7 +5180,7 @@ window.CHAVE = {
      "limitacao": [
       "Tanques escavados parecem pequenos reservatórios e açudes (Rio, Lago e Oceano) e salinas. Tanques pequenos ficam abaixo da resolução de 30 m. O formato retangular e o agrupamento dos tanques ajudam."
      ],
-     "pagina": 189,
+     "pagina": 112,
      "imagens": [
       {
        "src": "img/mata_atlantica/aquicultura/ex1_landsat_seco.jpg",
@@ -5215,7 +5215,7 @@ window.CHAVE = {
    "observacoes": [
     "NDVI alto (0,9) e baixa variação por sazonalidade."
    ],
-   "pagina": 191,
+   "pagina": 114,
    "exemplos": [
     {
      "lat": -17.480936,
@@ -5230,7 +5230,7 @@ window.CHAVE = {
      "limitacao": [
       "O limite com a Formação Savânica é gradual (dossel mais aberto). Em florestas estacionais, a queda das folhas no período seco reduz o NDVI e pode lembrar savana. Florestas secundárias jovens, degradadas ou com corte seletivo são difíceis de separar da floresta madura na resolução de 10–30 m."
      ],
-     "pagina": 192,
+     "pagina": 114,
      "imagens": [
       {
        "src": "img/pantanal/formacao_florestal/ex1_landsat_seco.jpg",
@@ -5265,7 +5265,7 @@ window.CHAVE = {
    "observacoes": [
     "Presença de vegetação herbácea e arbustiva maior com densidade de árvores, não fecha copas altas e pode variar densidade do componente florestal. Resposta variando entre 0,4 e 0,6 no NDVI."
    ],
-   "pagina": 193,
+   "pagina": 115,
    "exemplos": [
     {
      "lat": -18.141329,
@@ -5280,7 +5280,7 @@ window.CHAVE = {
      "limitacao": [
       "A densidade de árvores varia de forma contínua, por isso os limites com Formação Florestal e Formação Campestre são subjetivos. No período seco, a resposta se aproxima da de pastagem. Comparar as imagens de seca e de chuva e a série de NDVI."
      ],
-     "pagina": 194,
+     "pagina": 115,
      "imagens": [
       {
        "src": "img/pantanal/formacao_savanica/ex1_landsat_seco.jpg",
@@ -5315,7 +5315,7 @@ window.CHAVE = {
    "observacoes": [
     "Vegetação com influência do nível freático."
    ],
-   "pagina": 195,
+   "pagina": 116,
    "exemplos": [
     {
      "lat": -19.827119,
@@ -5330,7 +5330,7 @@ window.CHAVE = {
      "limitacao": [
       "Classe beta na Coleção 11. Separa-se da Formação Savânica pelo regime de inundação, pouco visível sob as copas, e do Campo Alagado pela presença de árvores. Comparar as imagens de cheia e de seca."
      ],
-     "pagina": 196,
+     "pagina": 116,
      "imagens": [
       {
        "src": "img/pantanal/savana_alagada/ex1_landsat_seco.jpg",
@@ -5365,7 +5365,7 @@ window.CHAVE = {
    "observacoes": [
     "Pouca ou nenhuma presença de árvores, geralmente composta por gramíneas e arbustos de forma heterogênea. NDVI varia entre 0,2 e 0,5."
    ],
-   "pagina": 197,
+   "pagina": 117,
    "exemplos": [
     {
      "lat": -18.994711,
@@ -5381,7 +5381,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Pastagem, principalmente pastagem em campo nativo ou com gramíneas exóticas. A separação depende de sinais de manejo (cercas, bebedouros, talhões) e do histórico da área. Queimadas e senescência no período seco alteram a resposta espectral."
      ],
-     "pagina": 198,
+     "pagina": 117,
      "imagens": [
       {
        "src": "img/pantanal/formacao_campestre/ex1_landsat_seco.jpg",
@@ -5416,7 +5416,7 @@ window.CHAVE = {
    "observacoes": [
     "Vegetação com influência do nível freático."
    ],
-   "pagina": 199,
+   "pagina": 118,
    "exemplos": [
     {
      "lat": -18.5527,
@@ -5431,7 +5431,7 @@ window.CHAVE = {
      "limitacao": [
       "A inundação é sazonal: no período seco a área pode parecer Formação Campestre ou Pastagem e, na cheia, água. Comparar as imagens de seca e de chuva."
      ],
-     "pagina": 200,
+     "pagina": 118,
      "imagens": [
       {
        "src": "img/pantanal/campo_alagado_e_area_pantanosa/ex1_landsat_seco.jpg",
@@ -5466,7 +5466,7 @@ window.CHAVE = {
    "observacoes": [
     "A Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno. Pode apresentar vegetação rupestre."
    ],
-   "pagina": 201,
+   "pagina": 119,
    "exemplos": [
     {
      "lat": -17.898081,
@@ -5482,7 +5482,7 @@ window.CHAVE = {
      "limitacao": [
       "Afloramentos pequenos ou entremeados de vegetação ficam abaixo da resolução de 30 m e se misturam com Formação Campestre ou Savânica. A rocha exposta pode lembrar solo exposto ou Outras Áreas não Vegetadas."
      ],
-     "pagina": 202,
+     "pagina": 119,
      "imagens": [
       {
        "src": "img/pantanal/afloramento_rochoso/ex1_landsat_seco.jpg",
@@ -5517,7 +5517,7 @@ window.CHAVE = {
    "observacoes": [
     "Delimitação que indica que houve desmatamento da vegetação nativa. Manchas características de áreas que sofrem alagamento, típicas do bioma Pantanal. Solo exposto em regiões de alagamento em que a gramínea exótica não sobrevive. Bebedouros para gado. NDVI médio, típico de gramínea."
    ],
-   "pagina": 203,
+   "pagina": 120,
    "exemplos": [
     {
      "lat": -21.82170035,
@@ -5532,7 +5532,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
      ],
-     "pagina": 204,
+     "pagina": 120,
      "imagens": [
       {
        "src": "img/pantanal/pastagem/ex1_landsat_seco.jpg",
@@ -5572,7 +5572,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Formação Campestre e Savânica (pastagem em vegetação nativa aberta), com Lavoura Temporária (rotação ou integração lavoura-pecuária) e com Mosaico de Usos. Pastagens degradadas, com solo exposto, podem parecer Outras Áreas não Vegetadas."
      ],
-     "pagina": 205,
+     "pagina": 121,
      "imagens": [
       {
        "src": "img/pantanal/pastagem/ex2_landsat_seco.jpg",
@@ -5607,7 +5607,7 @@ window.CHAVE = {
    "observacoes": [
     "Formato regular, homogênea e os picos podem variar de acordo com os cultivos que forem feitos, variando de 0,2 a 0,8 nos valores de NDVI."
    ],
-   "pagina": 206,
+   "pagina": 122,
    "exemplos": [
     {
      "lat": -16.144538,
@@ -5622,7 +5622,7 @@ window.CHAVE = {
      "limitacao": [
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 207,
+     "pagina": 122,
      "imagens": [
       {
        "src": "img/pantanal/cultivo_temporario/ex1_landsat_seco.jpg",
@@ -5664,7 +5664,7 @@ window.CHAVE = {
       "Para identificar o tipo de cultivo é necessário usar mais de duas imagens por ano.",
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 208,
+     "pagina": 123,
      "imagens": [
       {
        "src": "img/pantanal/cultivo_temporario/ex2_landsat_seco.jpg",
@@ -5705,7 +5705,7 @@ window.CHAVE = {
      "limitacao": [
       "O arroz irrigado por inundação pode parecer água ou Campo Alagado no início do ciclo. O arroz de sequeiro é difícil de separar das outras lavouras temporárias sem informação de campo."
      ],
-     "pagina": 209,
+     "pagina": 124,
      "imagens": [
       {
        "src": "img/pantanal/cultivo_temporario/ex3_landsat_seco.jpg",
@@ -5740,7 +5740,7 @@ window.CHAVE = {
    "observacoes": [
     "Resposta semelhante a vegetação de formação florestal, entretanto é homogênea e plantada de forma padronizada com altura maior do que a vegetação natural."
    ],
-   "pagina": 210,
+   "pagina": 125,
    "exemplos": [
     {
      "lat": -16.000801,
@@ -5755,7 +5755,7 @@ window.CHAVE = {
      "limitacao": [
       "Plantios jovens ou recém-cortados parecem pastagem ou solo exposto. Plantios adultos parecem floresta. Usar o formato dos talhões, os carreadores e a série histórica (corte e rebrota)."
      ],
-     "pagina": 211,
+     "pagina": 125,
      "imagens": [
       {
        "src": "img/pantanal/silvicultura/ex1_landsat_seco.jpg",
@@ -5790,7 +5790,7 @@ window.CHAVE = {
    "observacoes": [
     "Área com a presença de construções e índice de NDVI baixo."
    ],
-   "pagina": 212,
+   "pagina": 126,
    "exemplos": [
     {
      "lat": -16.095833,
@@ -5805,7 +5805,7 @@ window.CHAVE = {
      "limitacao": [
       "Bairros muito arborizados, loteamentos não ocupados e pequenos núcleos rurais são difíceis de delimitar. Telhados e solo exposto podem ser confundidos com Mineração ou Outras Áreas não Vegetadas."
      ],
-     "pagina": 213,
+     "pagina": 126,
      "imagens": [
       {
        "src": "img/pantanal/area_urbana/ex1_landsat_seco.jpg",
@@ -5840,7 +5840,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente serão encontradas áreas de mineração de grande porte com áreas muito grandes abertas."
    ],
-   "pagina": 214,
+   "pagina": 127,
    "exemplos": [
     {
      "lat": -19.211708,
@@ -5855,7 +5855,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Outras Áreas não Vegetadas, solo exposto e áreas urbanas em expansão. Pela legenda, a mineração subterrânea ou subaquática não é detectável."
      ],
-     "pagina": 215,
+     "pagina": 127,
      "imagens": [
       {
        "src": "img/pantanal/mineracao/ex1_landsat_seco.jpg",
@@ -5890,7 +5890,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente são áreas de caráter antrópico que podem responder de forma semelhante a solo exposto de forma homogênea, porém pode ser facilmente confundida com afloramento rochoso, areia, praia ou duna."
    ],
-   "pagina": 216,
+   "pagina": 128,
    "exemplos": [
     {
      "lat": -18.806,
@@ -5905,7 +5905,7 @@ window.CHAVE = {
      "limitacao": [
       "É uma classe residual: reúne superfícies não vegetadas que não se encaixam nas demais. Por isso, confunde-se com Mineração, Área Urbanizada, Praia, Duna e Areal, Afloramento Rochoso e lavouras em solo exposto."
      ],
-     "pagina": 217,
+     "pagina": 128,
      "imagens": [
       {
        "src": "img/pantanal/outras_areas_nao_vegetadas/ex1_landsat_seco.jpg",
@@ -5940,7 +5940,7 @@ window.CHAVE = {
    "observacoes": [
     "Em cursos hídricos perenes, a sazonalidade pode influenciar na presença da água."
    ],
-   "pagina": 218,
+   "pagina": 129,
    "exemplos": [
     {
      "lat": -16.5188,
@@ -5955,7 +5955,7 @@ window.CHAVE = {
      "limitacao": [
       "A lâmina d'água varia entre seca e cheia. Rios estreitos (< 30 m) e lagos pequenos podem não aparecer. Água turva ou coberta por plantas aquáticas pode parecer solo ou vegetação."
      ],
-     "pagina": 219,
+     "pagina": 129,
      "imagens": [
       {
        "src": "img/pantanal/rio_lago_e_oceano/ex1_landsat_seco.jpg",
@@ -5990,7 +5990,7 @@ window.CHAVE = {
    "observacoes": [
     "Formação densa de vegetação de copa fechada, podendo estar sujeita a resposta sazonal."
    ],
-   "pagina": 221,
+   "pagina": 131,
    "exemplos": [
     {
      "lat": -31.9515,
@@ -6005,7 +6005,7 @@ window.CHAVE = {
      "limitacao": [
       "O limite com a Formação Savânica é gradual (dossel mais aberto). Em florestas estacionais, a queda das folhas no período seco reduz o NDVI e pode lembrar savana. Florestas secundárias jovens, degradadas ou com corte seletivo são difíceis de separar da floresta madura na resolução de 10–30 m."
      ],
-     "pagina": 222,
+     "pagina": 131,
      "imagens": [
       {
        "src": "img/pampa/formacao_florestal/ex1_landsat_seco.jpg",
@@ -6040,7 +6040,7 @@ window.CHAVE = {
    "observacoes": [
     "Formações florestais que se estabelecem sobre solos arenosos ou sobre dunas na zona costeira."
    ],
-   "pagina": 223,
+   "pagina": 132,
    "exemplos": [
     {
      "lat": -30.446549,
@@ -6055,7 +6055,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundida com Formação Florestal e com Mangue. A separação depende do contexto (cordões arenosos costeiros) mais do que da resposta espectral."
      ],
-     "pagina": 224,
+     "pagina": 132,
      "imagens": [
       {
        "src": "img/pampa/restinga_arborea/ex1_landsat_seco.jpg",
@@ -6090,7 +6090,7 @@ window.CHAVE = {
    "observacoes": [
     "Pouca ou nenhuma presença de árvores, geralmente composta por arbustos e gramíneas de forma heterogênea. NDVI varia entre 0,2 e 0,5."
    ],
-   "pagina": 225,
+   "pagina": 133,
    "exemplos": [
     {
      "lat": -30.898,
@@ -6105,7 +6105,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Pastagem, principalmente pastagem em campo nativo ou com gramíneas exóticas. A separação depende de sinais de manejo (cercas, bebedouros, talhões) e do histórico da área. Queimadas e senescência no período seco alteram a resposta espectral."
      ],
-     "pagina": 226,
+     "pagina": 133,
      "imagens": [
       {
        "src": "img/pampa/formacao_campestre/ex1_landsat_seco.jpg",
@@ -6140,7 +6140,7 @@ window.CHAVE = {
    "observacoes": [
     "Área pantanosa. Não são considerados os campos com alagamentos sazonais nem os campos úmidos."
    ],
-   "pagina": 227,
+   "pagina": 134,
    "exemplos": [
     {
      "lat": -32.106737,
@@ -6155,7 +6155,7 @@ window.CHAVE = {
      "limitacao": [
       "No Pampa, a classe corresponde a áreas pantanosas (banhados). Campos com alagamento sazonal e campos úmidos, que não entram nesta classe, podem ter resposta parecida; usar a permanência da água e da vegetação aquática nas imagens de seca e de chuva. Nas bordas, o limite com a água de lagoas e reservatórios varia com o nível da água."
      ],
-     "pagina": 228,
+     "pagina": 134,
      "imagens": [
       {
        "src": "img/pampa/campo_alagado_e_area_pantanosa/ex1_landsat_seco.jpg",
@@ -6190,7 +6190,7 @@ window.CHAVE = {
    "observacoes": [
     "Vegetação herbácea adaptada à água salobra que se estabelece nas margens de águas estuarinas da zona costeira."
    ],
-   "pagina": 229,
+   "pagina": 135,
    "exemplos": [
     {
      "lat": -31.941482,
@@ -6205,7 +6205,7 @@ window.CHAVE = {
      "limitacao": [
       "Classe beta na Coleção 11. Confunde-se com Campo Alagado e Área Pantanosa e com Restinga Herbácea. Os limites com a água variam com a maré; usar o contexto estuarino ou lagunar."
      ],
-     "pagina": 230,
+     "pagina": 135,
      "imagens": [
       {
        "src": "img/pampa/marisma/ex1_landsat_seco.jpg",
@@ -6240,7 +6240,7 @@ window.CHAVE = {
    "observacoes": [
     "Vegetação herbácea e arbustiva que se encontra na areia."
    ],
-   "pagina": 231,
+   "pagina": 136,
    "exemplos": [
     {
      "lat": -30.36912,
@@ -6255,7 +6255,7 @@ window.CHAVE = {
      "limitacao": [
       "Quando a cobertura é esparsa, confunde-se com Formação Campestre e com Praia, Duna e Areal. Depende do contexto costeiro (cordões arenosos)."
      ],
-     "pagina": 232,
+     "pagina": 136,
      "imagens": [
       {
        "src": "img/pampa/restinga_herbacea/ex1_landsat_seco.jpg",
@@ -6290,7 +6290,7 @@ window.CHAVE = {
    "observacoes": [
     "Rocha exposta tende a apresentar características de rugosidade e relevo diferentes do entorno. Pode apresentar vegetação rupestre."
    ],
-   "pagina": 233,
+   "pagina": 137,
    "exemplos": [
     {
      "lat": -30.830174,
@@ -6306,7 +6306,7 @@ window.CHAVE = {
      "limitacao": [
       "Afloramentos pequenos ou entremeados de vegetação ficam abaixo da resolução de 30 m e se misturam com Formação Campestre ou Savânica. A rocha exposta pode lembrar solo exposto ou Outras Áreas não Vegetadas."
      ],
-     "pagina": 234,
+     "pagina": 137,
      "imagens": [
       {
        "src": "img/pampa/afloramento_rochoso/ex1_landsat_seco.jpg",
@@ -6341,7 +6341,7 @@ window.CHAVE = {
    "observacoes": [
     "Formato regular, homogênea e os picos podem variar de acordo com os cultivos que forem feitos, variando de 0,2 a 0,8 nos valores de NDVI."
    ],
-   "pagina": 235,
+   "pagina": 138,
    "exemplos": [
     {
      "lat": -29.982,
@@ -6356,7 +6356,7 @@ window.CHAVE = {
      "limitacao": [
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 236,
+     "pagina": 138,
      "imagens": [
       {
        "src": "img/pampa/cultivo_temporario/ex1_landsat_seco.jpg",
@@ -6396,7 +6396,7 @@ window.CHAVE = {
      "limitacao": [
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 237,
+     "pagina": 139,
      "imagens": [
       {
        "src": "img/pampa/cultivo_temporario/ex2_landsat_seco.jpg",
@@ -6438,7 +6438,7 @@ window.CHAVE = {
       "Para identificar o tipo de cultivo é necessário usar mais de duas imagens por ano.",
       "Na entressafra, o solo exposto ou a palhada parecem pastagem degradada ou solo exposto. A identificação depende do calendário agrícola, visível na série de NDVI (ciclos de plantio e colheita)."
      ],
-     "pagina": 238,
+     "pagina": 140,
      "imagens": [
       {
        "src": "img/pampa/cultivo_temporario/ex3_landsat_seco.jpg",
@@ -6479,7 +6479,7 @@ window.CHAVE = {
      "limitacao": [
       "O arroz irrigado por inundação pode parecer água ou Campo Alagado no início do ciclo. O arroz de sequeiro é difícil de separar das outras lavouras temporárias sem informação de campo."
      ],
-     "pagina": 239,
+     "pagina": 141,
      "imagens": [
       {
        "src": "img/pampa/cultivo_temporario/ex4_landsat_seco.jpg",
@@ -6514,7 +6514,7 @@ window.CHAVE = {
    "observacoes": [
     "Cultivo maior que o de 1 ano, sem reforma de talhão frequente, plantio seguindo linhas e padronizado."
    ],
-   "pagina": 240,
+   "pagina": 142,
    "exemplos": [
     {
      "lat": -29.928513,
@@ -6529,7 +6529,7 @@ window.CHAVE = {
      "limitacao": [
       "Pode ser confundida com Silvicultura e com Formação Savânica ou Florestal (pomares adultos, café sombreado, dendê), e com Pastagem nas fases iniciais. As linhas de plantio geralmente só aparecem em imagens de alta resolução."
      ],
-     "pagina": 241,
+     "pagina": 142,
      "imagens": [
       {
        "src": "img/pampa/cultivo_perene/ex1_landsat_seco.jpg",
@@ -6564,7 +6564,7 @@ window.CHAVE = {
    "observacoes": [
     "Delimitação com textura lisa (para este nível de detalhe da imagem) e homogênea; ver a diferença em relação à formação florestal ao lado. NDVI baixo com aumento para acima de 0,8, indicando o cultivo de espécie arbórea. Esse formato de silvicultura em meio a formações florestais é comum no bioma Mata Atlântica."
    ],
-   "pagina": 242,
+   "pagina": 143,
    "exemplos": [
     {
      "lat": -30.175486,
@@ -6579,7 +6579,7 @@ window.CHAVE = {
      "limitacao": [
       "Plantios jovens ou recém-cortados parecem pastagem ou solo exposto. Plantios adultos parecem floresta. Usar o formato dos talhões, os carreadores e a série histórica (corte e rebrota)."
      ],
-     "pagina": 243,
+     "pagina": 143,
      "imagens": [
       {
        "src": "img/pampa/silvicultura/ex1_landsat_seco.jpg",
@@ -6614,7 +6614,7 @@ window.CHAVE = {
    "observacoes": [
     "Resposta entre tons de violeta e branco nas imagens falsa cor. Geralmente localizadas próximas a costa litorânea e recursos hídricos."
    ],
-   "pagina": 244,
+   "pagina": 144,
    "exemplos": [
     {
      "lat": -30.37574,
@@ -6629,7 +6629,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Outras Áreas não Vegetadas, Apicum e Restinga Herbácea esparsa. O areal (Pampa) pode lembrar o solo exposto de lavouras."
      ],
-     "pagina": 245,
+     "pagina": 144,
      "imagens": [
       {
        "src": "img/pampa/praia_duna_e_areial/ex1_landsat_seco.jpg",
@@ -6664,7 +6664,7 @@ window.CHAVE = {
    "observacoes": [
     "Heterogeneidade e rugosidade alta com resposta baixa ao NDVI. Forma geralmente irregular e próxima de estradas bem definidas com manchas de tamanhos variados."
    ],
-   "pagina": 246,
+   "pagina": 145,
    "exemplos": [
     {
      "lat": -31.7722,
@@ -6679,7 +6679,7 @@ window.CHAVE = {
      "limitacao": [
       "Bairros muito arborizados, loteamentos não ocupados e pequenos núcleos rurais são difíceis de delimitar. Telhados e solo exposto podem ser confundidos com Mineração ou Outras Áreas não Vegetadas."
      ],
-     "pagina": 247,
+     "pagina": 145,
      "imagens": [
       {
        "src": "img/pampa/area_urbana/ex1_landsat_seco.jpg",
@@ -6714,7 +6714,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente serão encontradas áreas de mineração de grande porte com áreas muito grandes abertas."
    ],
-   "pagina": 248,
+   "pagina": 146,
    "exemplos": [
     {
      "lat": -31.586689,
@@ -6729,7 +6729,7 @@ window.CHAVE = {
      "limitacao": [
       "Confunde-se com Outras Áreas não Vegetadas, solo exposto e áreas urbanas em expansão. Pela legenda, a mineração subterrânea ou subaquática não é detectável."
      ],
-     "pagina": 249,
+     "pagina": 146,
      "imagens": [
       {
        "src": "img/pampa/mineracao/ex1_landsat_seco.jpg",
@@ -6764,7 +6764,7 @@ window.CHAVE = {
    "observacoes": [
     "É possível observar linhas com largura variando (entre pontos sem e com turbinas eólicas) o que torna possível observar em composição falsa cor. O sombreamento causado pela turbina também torna possível identificar o padrão."
    ],
-   "pagina": 250,
+   "pagina": 147,
    "exemplos": [
     {
      "lat": -29.942209,
@@ -6779,7 +6779,7 @@ window.CHAVE = {
      "limitacao": [
       "Classe beta na Coleção 11. As torres são pequenas demais para a resolução de 10–30 m; o que aparece são as estradas de acesso e as bases. A área entre as torres mantém a cobertura original (vegetação, pastagem ou lavoura). Usar imagens de alta resolução."
      ],
-     "pagina": 251,
+     "pagina": 147,
      "imagens": [
       {
        "src": "img/pampa/parque_eolico/ex1_landsat_seco.jpg",
@@ -6814,7 +6814,7 @@ window.CHAVE = {
    "observacoes": [
     "Geralmente são áreas de caráter antrópico que podem responder de forma semelhante a solo exposto de forma homogênea, porém pode ser facilmente confundida com afloramento rochoso, areia, praia ou duna."
    ],
-   "pagina": 252,
+   "pagina": 148,
    "exemplos": [
     {
      "lat": -30.220108,
@@ -6829,7 +6829,7 @@ window.CHAVE = {
      "limitacao": [
       "É uma classe residual: reúne superfícies não vegetadas que não se encaixam nas demais. Por isso, confunde-se com Mineração, Área Urbanizada, Praia, Duna e Areal, Afloramento Rochoso e lavouras em solo exposto."
      ],
-     "pagina": 253,
+     "pagina": 148,
      "imagens": [
       {
        "src": "img/pampa/outras_areas_nao_vegetadas/ex1_landsat_seco.jpg",
@@ -6864,7 +6864,7 @@ window.CHAVE = {
    "observacoes": [
     "Valores de NDVI podem chegar abaixo de 0."
    ],
-   "pagina": 254,
+   "pagina": 149,
    "exemplos": [
     {
      "lat": -29.7683,
@@ -6879,7 +6879,7 @@ window.CHAVE = {
      "limitacao": [
       "A lâmina d'água varia entre seca e cheia. Rios estreitos (< 30 m) e lagos pequenos podem não aparecer. Água turva ou coberta por plantas aquáticas pode parecer solo ou vegetação."
      ],
-     "pagina": 255,
+     "pagina": 149,
      "imagens": [
       {
        "src": "img/pampa/rio_lago_e_oceano/ex1_landsat_seco.jpg",
@@ -6914,7 +6914,7 @@ window.CHAVE = {
    "observacoes": [
     "Presença de delimitação dos tanques com NDVI mais próximo de zero. Pode haver alguma interferência de vegetação entre os tanques."
    ],
-   "pagina": 256,
+   "pagina": 150,
    "exemplos": [
     {
      "lat": -29.993878,
@@ -6929,7 +6929,7 @@ window.CHAVE = {
      "limitacao": [
       "Tanques escavados parecem pequenos reservatórios e açudes (Rio, Lago e Oceano) e salinas. Tanques pequenos ficam abaixo da resolução de 30 m. O formato retangular e o agrupamento dos tanques ajudam."
      ],
-     "pagina": 257,
+     "pagina": 150,
      "imagens": [
       {
        "src": "img/pampa/aquicultura/ex1_landsat_seco.jpg",
@@ -6962,7 +6962,7 @@ window.CHAVE = {
    "descricao": "Empreendimentos destinados à geração de energia elétrica a partir da força dos ventos, compostos por múltiplos aerogeradores instalados em uma área planejada, terrestre ou marítima, com interligação ao sistema de transmissão elétrica (Resolução Normativa ANEEL nº 1.071, de 29 de agosto de 2023).",
    "fonte": "legenda",
    "observacoes": [],
-   "pagina": 85,
+   "pagina": 52,
    "exemplos": [
     {
      "lat": -2.660124,
@@ -6977,7 +6977,7 @@ window.CHAVE = {
      "limitacao": [
       "Classe beta na Coleção 11. As torres são pequenas demais para a resolução de 10–30 m; o que aparece são as estradas de acesso e as bases. A área entre as torres mantém a cobertura original (vegetação, pastagem ou lavoura). Usar imagens de alta resolução."
      ],
-     "pagina": 86,
+     "pagina": 52,
      "imagens": [
       {
        "src": "img/cerrado/parque_eolico/ex1_landsat_seco.jpg",
@@ -7249,6 +7249,7 @@ window.CHAVE = {
   "Vegetação herbácea adaptada à água salobra que se estabelece nas margens de águas estuarinas da zona costeira.": "Herbaceous vegetation adapted to brackish water, established along the margins of estuarine waters in the coastal zone.",
   "Vegetação herbácea que se estabelece sobre solos arenosos ou sobre dunas na zona costeira.": "Herbaceous vegetation established on sandy soils or dunes in the coastal zone.",
   "Rochas naturalmente expostas na superfície terrestre sem cobertura de solo, muitas vezes com presença parcial de vegetação rupícola.": "Naturally exposed rocks on the land surface without soil cover, often with the partial presence of rupicolous vegetation.",
-  "Classe mista que contempla áreas naturais e áreas antropizadas. As áreas naturais incluem superfícies arenosas como as praias fluviais e os areais. As áreas antropizadas incluem áreas de solo exposto e superfícies não permeáveis (infra-estrutura, expansão urbana ou mineração).": "Mixed class that includes both natural and anthropogenic areas. Natural areas include sandy surfaces such as river beaches and sandy areas. Anthropogenic areas include exposed soil and non-permeable surfaces (infrastructure, urban expansion, or mining)."
+  "Classe mista que contempla áreas naturais e áreas antropizadas. As áreas naturais incluem superfícies arenosas como as praias fluviais e os areais. As áreas antropizadas incluem áreas de solo exposto e superfícies não permeáveis (infra-estrutura, expansão urbana ou mineração).": "Mixed class that includes both natural and anthropogenic areas. Natural areas include sandy surfaces such as river beaches and sandy areas. Anthropogenic areas include exposed soil and non-permeable surfaces (infrastructure, urban expansion, or mining).",
+  "A Chave de Interpretação Visual para Imagens de Satélite – Interpretando o Brasil foi elaborada a partir da análise de imagens dos satélites Landsat e Sentinel-2. A metodologia consistiu na avaliação do comportamento espectral e dos índices de vegetação das diferentes classes de uso e cobertura da terra no Brasil e em seus biomas, considerando tanto o período seco quanto o período chuvoso. Para cada classe temática, apresenta-se a descrição do alvo, contemplando seu contexto espacial, suas características vegetacionais e os principais padrões de interpretação, como coloração, tonalidade, textura e variação sazonal.": "The Visual Interpretation Criteria for Satellite Images – Interpreting Brazil were developed from the analysis of Landsat and Sentinel-2 satellite images. The methodology consisted of evaluating the spectral behavior and vegetation indices of the different land use and land cover classes in Brazil and its biomes, considering both the dry and the rainy season. For each thematic class, a description of the target is presented, covering its spatial context, its vegetation characteristics and the main interpretation patterns, such as color, tone, texture and seasonal variation."
  }
 };
